@@ -226,8 +226,9 @@
   "title": "Salar de Uyuni",
   "lat": -20.2043,
   "lon": -67.5914,
-  "status": "todo",
-  "located": true
+  "status": "done",
+  "located": true,
+  "no": 24
  },
  {
   "slug": "dead_sea",

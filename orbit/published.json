@@ -251,5 +251,16 @@
   "due": "2026-12-01T09:00:00.000Z",
   "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_lake_retba.mp4",
   "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_lake_retba_tiktok.mp4"
+ },
+ "salar_de_uyuni": {
+  "no": 24,
+  "services": [
+   "tiktok",
+   "youtube",
+   "instagram"
+  ],
+  "due": "2026-12-02T09:00:00.000Z",
+  "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_salar_de_uyuni.mp4",
+  "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_salar_de_uyuni_tiktok.mp4"
  }
 }
