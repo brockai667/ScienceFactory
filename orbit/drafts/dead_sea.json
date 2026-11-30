@@ -1,0 +1,541 @@
+{
+ "draft": {
+  "title": "Dead Sea",
+  "feature_km": 50,
+  "hooks": [
+   {
+    "text": "This lake sits fifty kilometres long and is the lowest place on Earth.",
+    "title": "LOWEST LAND"
+   },
+   {
+    "text": "This lake lies four hundred metres below sea level, the deepest point on land.",
+    "title": "DEEPEST BELOW"
+   },
+   {
+    "text": "These salty waters are nine point six times saltier than the ocean.",
+    "title": "SUPER SALTY"
+   }
+  ],
+  "beats": [
+   {
+    "text": "These salty waters are nine point six times saltier than the ocean.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It is the Dead Sea, bordered by Jordan and Israel.",
+    "overlay": null,
+    "react": null,
+    "photo": {
+     "index": 0,
+     "label": "Dead Sea",
+     "on": "Dead"
+    }
+   },
+   {
+    "text": "Its northern basin is fifteen kilometres wide at its widest point.",
+    "overlay": {
+     "type": "ruler",
+     "on": "fifteen",
+     "label": "15 KM"
+    },
+    "react": {
+     "expr": "surprised",
+     "on": "fifteen"
+    },
+    "photo": null
+   },
+   {
+    "text": "Depth reaches three hundred four metres, the hypersaline lake.",
+    "overlay": {
+     "type": "stamp",
+     "on": "three",
+     "label": "304 METRES"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Salinity thirty four point two percent makes you float effortlessly.",
+    "overlay": {
+     "type": "highlight",
+     "on": "float"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Since nineteen thirty its area fell to six hundred five kilometres.",
+    "overlay": {
+     "type": "stamp",
+     "on": "six",
+     "label": "605 KM"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Its surface is four hundred thirty nine metres below sea level, the elevation on Earth.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "question": [
+   "WOULD YOU",
+   "FLOAT HERE?"
+  ],
+  "description": "This lake sits fifty kilometres long and is the lowest place on Earth. The Dead Sea lies on the border of Jordan and Israel, the world’s saltiest lake.",
+  "hashtags": [
+   "#DeadSea",
+   "#Jordan",
+   "#Israel",
+   "#SaltLake",
+   "#LowestPlace"
+  ],
+  "hook_title": "SUPER SALTY",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Dead Sea by David Shankbone.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Dead_Sea_by_David_Shankbone.jpg/1920px-Dead_Sea_by_David_Shankbone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Dead Sea",
+   "credit": "David Shankbone, CC BY-SA 3.0",
+   "file": "photos/dead_sea/p0.jpg"
+  },
+  {
+   "name": "File:PikiWiki Israel 16113 Dead sea.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/PikiWiki_Israel_16113_Dead_sea.JPG/1920px-PikiWiki_Israel_16113_Dead_sea.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Dead sea , Geography of Israel",
+   "credit": "רז אייזקס, CC BY 2.5"
+  },
+  {
+   "name": "File:PikiWiki Israel 16121 Dead sea.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/PikiWiki_Israel_16121_Dead_sea.JPG/1920px-PikiWiki_Israel_16121_Dead_sea.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Dead sea , Geology of Israel",
+   "credit": "רז אייזקס, CC BY 2.5"
+  },
+  {
+   "name": "File:Moshe Ganbash - Shiviti - Google Art Project.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Moshe_Ganbash_-_Shiviti_-_Google_Art_Project.jpg/1920px-Moshe_Ganbash_-_Shiviti_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Moshe Ganbash - Shiviti - Google Art Project",
+   "credit": "Moshe Ganbash Details on Google Art Proj"
+  },
+  {
+   "name": "File:Dead Sea salt formation (Aerial view, 2007).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Dead_Sea_salt_formation_%28Aerial_view%2C_2007%29.jpg/1920px-Dead_Sea_salt_formation_%28Aerial_view%2C_2007%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Crater-like salt formation near the Dead Sea surface shot from a helicopter at approximately 400 feet (120m).",
+   "credit": "Godot13, CC BY-SA 4.0"
+  },
+  {
+   "name": "File:Dead Sea from Jordan.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Dead_Sea_from_Jordan.JPG/1920px-Dead_Sea_from_Jordan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Dead Sea on the part of Jordan",
+   "credit": "Faris El-Gwely, CC BY-SA 3.0"
+  }
+ ],
+ "lat": 31.542,
+ "lon": 35.4914,
+ "shape": [
+  [
+   31.43448,
+   35.39141
+  ],
+  [
+   31.42551,
+   35.39921
+  ],
+  [
+   31.42014,
+   35.39559
+  ],
+  [
+   31.40898,
+   35.40856
+  ],
+  [
+   31.40074,
+   35.40125
+  ],
+  [
+   31.38896,
+   35.42228
+  ],
+  [
+   31.37549,
+   35.41302
+  ],
+  [
+   31.37256,
+   35.4169
+  ],
+  [
+   31.35969,
+   35.41285
+  ],
+  [
+   31.34813,
+   35.42388
+  ],
+  [
+   31.33703,
+   35.41996
+  ],
+  [
+   31.33713,
+   35.41553
+  ],
+  [
+   31.3311,
+   35.42995
+  ],
+  [
+   31.32049,
+   35.43499
+  ],
+  [
+   31.32441,
+   35.4445
+  ],
+  [
+   31.33133,
+   35.44735
+  ],
+  [
+   31.33404,
+   35.45894
+  ],
+  [
+   31.35807,
+   35.46226
+  ],
+  [
+   31.36426,
+   35.47059
+  ],
+  [
+   31.37108,
+   35.47159
+  ],
+  [
+   31.37321,
+   35.48066
+  ],
+  [
+   31.39436,
+   35.49166
+  ],
+  [
+   31.38221,
+   35.51048
+  ],
+  [
+   31.36663,
+   35.52002
+  ],
+  [
+   31.3316,
+   35.51834
+  ],
+  [
+   31.32886,
+   35.52543
+  ],
+  [
+   31.3421,
+   35.5323
+  ],
+  [
+   31.34435,
+   35.54107
+  ],
+  [
+   31.37262,
+   35.54304
+  ],
+  [
+   31.38048,
+   35.54879
+  ],
+  [
+   31.39568,
+   35.54539
+  ],
+  [
+   31.41243,
+   35.56115
+  ],
+  [
+   31.44134,
+   35.56693
+  ],
+  [
+   31.45162,
+   35.56186
+  ],
+  [
+   31.45937,
+   35.57084
+  ],
+  [
+   31.46705,
+   35.5623
+  ],
+  [
+   31.4734,
+   35.57485
+  ],
+  [
+   31.48557,
+   35.57135
+  ],
+  [
+   31.50241,
+   35.55781
+  ],
+  [
+   31.56274,
+   35.55254
+  ],
+  [
+   31.61986,
+   35.56353
+  ],
+  [
+   31.63055,
+   35.57329
+  ],
+  [
+   31.68108,
+   35.57295
+  ],
+  [
+   31.73916,
+   35.5911
+  ],
+  [
+   31.75686,
+   35.58022
+  ],
+  [
+   31.75912,
+   35.56249
+  ],
+  [
+   31.75577,
+   35.5557
+  ],
+  [
+   31.76367,
+   35.50665
+  ],
+  [
+   31.71702,
+   35.48279
+  ],
+  [
+   31.69634,
+   35.45299
+  ],
+  [
+   31.68284,
+   35.44895
+  ],
+  [
+   31.67787,
+   35.45384
+  ],
+  [
+   31.67608,
+   35.44953
+  ],
+  [
+   31.66941,
+   35.45179
+  ],
+  [
+   31.66043,
+   35.44545
+  ],
+  [
+   31.65387,
+   35.44673
+  ],
+  [
+   31.65395,
+   35.44258
+  ],
+  [
+   31.64232,
+   35.43946
+  ],
+  [
+   31.63721,
+   35.43118
+  ],
+  [
+   31.62494,
+   35.43516
+  ],
+  [
+   31.6186,
+   35.42401
+  ],
+  [
+   31.6108,
+   35.41809
+  ],
+  [
+   31.60587,
+   35.42253
+  ],
+  [
+   31.60057,
+   35.41378
+  ],
+  [
+   31.58505,
+   35.41186
+  ],
+  [
+   31.5667,
+   35.41969
+  ],
+  [
+   31.5532,
+   35.41261
+  ],
+  [
+   31.54911,
+   35.40368
+  ],
+  [
+   31.54145,
+   35.40765
+  ],
+  [
+   31.53671,
+   35.4025
+  ],
+  [
+   31.53028,
+   35.40654
+  ],
+  [
+   31.52897,
+   35.40149
+  ],
+  [
+   31.52338,
+   35.40347
+  ],
+  [
+   31.51445,
+   35.39762
+  ],
+  [
+   31.45927,
+   35.40054
+  ],
+  [
+   31.43816,
+   35.39725
+  ],
+  [
+   31.43448,
+   35.39141
+  ]
+ ],
+ "scale": {
+  "city": {
+   "name": "WASHINGTON D.C.",
+   "area_km2": 176.3,
+   "span_km": 22.6,
+   "poly_km": [
+    [
+     -6.274,
+     6.483
+    ],
+    [
+     -4.368,
+     3.614
+    ],
+    [
+     -1.848,
+     2.723
+    ],
+    [
+     -1.013,
+     0.543
+    ],
+    [
+     -0.227,
+     -0.474
+    ],
+    [
+     0.154,
+     -0.019
+    ],
+    [
+     0.7,
+     -0.711
+    ],
+    [
+     0.83,
+     -1.256
+    ],
+    [
+     0.425,
+     -1.349
+    ],
+    [
+     0.805,
+     -1.363
+    ],
+    [
+     1.421,
+     -2.87
+    ],
+    [
+     1.115,
+     -3.944
+    ],
+    [
+     0.094,
+     -3.817
+    ],
+    [
+     0.383,
+     -4.923
+    ],
+    [
+     0.825,
+     -5.012
+    ],
+    [
+     0.733,
+     -9.298
+    ],
+    [
+     11.962,
+     1.895
+    ],
+    [
+     0.557,
+     13.296
+    ],
+    [
+     -6.274,
+     6.483
+    ]
+   ]
+  },
+  "say": "Washington D.C.",
+  "on": "Washington",
+  "fact": "Washington D.C. would fit inside it, and it is about two times as wide as Washington D.C."
+ },
+ "next": null,
+ "v2": true
+}

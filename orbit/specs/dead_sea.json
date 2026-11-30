@@ -1,0 +1,456 @@
+{
+ "title": "Dead Sea",
+ "coords": "31.5420 N, 35.4914 E",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "music": "cine_616.mp3",
+ "start": {
+  "lat": 31.542,
+  "lon": 35.4914
+ },
+ "source": "https://en.wikipedia.org/wiki/Dead_Sea",
+ "feature_km": 50.0,
+ "hook": "SUPER SALTY",
+ "series_no": 25,
+ "v2": true,
+ "outro": "loop",
+ "outro_text": [
+  "WOULD YOU",
+  "FLOAT HERE?"
+ ],
+ "tail": 1.4,
+ "fly0": 1.3,
+ "description": "This lake sits fifty kilometres long and is the lowest place on Earth. The Dead Sea lies on the border of Jordan and Israel, the world’s saltiest lake. Would you float here? Imagery: Esri, Maxar, Earthstar Geographics. Photo: David Shankbone (CC BY-SA 3.0), Wikimedia Commons. Source: Wikipedia.",
+ "hashtags": [
+  "#deadsea",
+  "#jordan",
+  "#israel",
+  "#saltlake",
+  "#lowestplace",
+  "#satellite",
+  "#earthfromspace"
+ ],
+ "beats": [
+  {
+   "text": "These salty waters are nine point six times saltier than the ocean.",
+   "cam": {
+    "lat": 31.542,
+    "lon": 35.4914,
+    "z": 10.17
+   },
+   "rings": {
+    "lat": 31.542,
+    "lon": 35.4914,
+    "km": [
+     30.0
+    ],
+    "on": "salty"
+   }
+  },
+  {
+   "text": "It is the Dead Sea, bordered by Jordan and Israel.",
+   "cam": {
+    "lat": 31.5547,
+    "lon": 35.50631,
+    "z": 10.97
+   },
+   "photo": {
+    "file": "photos/dead_sea/p0.jpg",
+    "label": "DEAD SEA",
+    "credit": "David Shankbone, CC BY-SA 3.0",
+    "on": "Dead",
+    "dur": 2.4
+   }
+  },
+  {
+   "text": "Its northern basin is fifteen kilometres wide at its widest point.",
+   "cam": {
+    "lat": 31.55153,
+    "lon": 35.48022,
+    "z": 10.77
+   },
+   "ruler": {
+    "lat": 31.542,
+    "lon": 35.4914,
+    "km": 15.0,
+    "label": "15 KM",
+    "on": "fifteen"
+   },
+   "react": {
+    "expr": "surprised",
+    "on": "fifteen",
+    "dur": 1.3
+   }
+  },
+  {
+   "text": "Depth reaches three hundred four metres, the hypersaline lake.",
+   "cam": {
+    "lat": 31.43119,
+    "lon": 35.4914,
+    "z": 11.57
+   },
+   "stamp": {
+    "label": "304 METRES",
+    "on": "three"
+   },
+   "fx": [
+    {
+     "kind": "depth",
+     "on": "depth",
+     "n": 304,
+     "unit": "M"
+    }
+   ]
+  },
+  {
+   "text": "Salinity thirty four point two percent makes you float effortlessly.",
+   "cam": {
+    "lat": 31.53247,
+    "lon": 35.48022,
+    "z": 10.67
+   },
+   "highlight": {
+    "on": "float"
+   }
+  },
+  {
+   "text": "Since nineteen thirty its area fell to six hundred five kilometres.",
+   "cam": {
+    "lat": 31.61115,
+    "lon": 35.4914,
+    "z": 12.37
+   },
+   "stamp": {
+    "label": "605 KM",
+    "on": "six"
+   }
+  },
+  {
+   "text": "Its surface is four hundred thirty nine metres below sea level, the elevation on Earth.",
+   "cam": {
+    "lat": 31.542,
+    "lon": 35.4914,
+    "z": 10.57
+   },
+   "moves": [
+    {
+     "lat": 31.542,
+     "lon": 35.4914,
+     "z": 9.57,
+     "on": "elevation",
+     "dur": 1.5
+    }
+   ]
+  }
+ ],
+ "shape": [
+  [
+   31.43448,
+   35.39141
+  ],
+  [
+   31.42551,
+   35.39921
+  ],
+  [
+   31.42014,
+   35.39559
+  ],
+  [
+   31.40898,
+   35.40856
+  ],
+  [
+   31.40074,
+   35.40125
+  ],
+  [
+   31.38896,
+   35.42228
+  ],
+  [
+   31.37549,
+   35.41302
+  ],
+  [
+   31.37256,
+   35.4169
+  ],
+  [
+   31.35969,
+   35.41285
+  ],
+  [
+   31.34813,
+   35.42388
+  ],
+  [
+   31.33703,
+   35.41996
+  ],
+  [
+   31.33713,
+   35.41553
+  ],
+  [
+   31.3311,
+   35.42995
+  ],
+  [
+   31.32049,
+   35.43499
+  ],
+  [
+   31.32441,
+   35.4445
+  ],
+  [
+   31.33133,
+   35.44735
+  ],
+  [
+   31.33404,
+   35.45894
+  ],
+  [
+   31.35807,
+   35.46226
+  ],
+  [
+   31.36426,
+   35.47059
+  ],
+  [
+   31.37108,
+   35.47159
+  ],
+  [
+   31.37321,
+   35.48066
+  ],
+  [
+   31.39436,
+   35.49166
+  ],
+  [
+   31.38221,
+   35.51048
+  ],
+  [
+   31.36663,
+   35.52002
+  ],
+  [
+   31.3316,
+   35.51834
+  ],
+  [
+   31.32886,
+   35.52543
+  ],
+  [
+   31.3421,
+   35.5323
+  ],
+  [
+   31.34435,
+   35.54107
+  ],
+  [
+   31.37262,
+   35.54304
+  ],
+  [
+   31.38048,
+   35.54879
+  ],
+  [
+   31.39568,
+   35.54539
+  ],
+  [
+   31.41243,
+   35.56115
+  ],
+  [
+   31.44134,
+   35.56693
+  ],
+  [
+   31.45162,
+   35.56186
+  ],
+  [
+   31.45937,
+   35.57084
+  ],
+  [
+   31.46705,
+   35.5623
+  ],
+  [
+   31.4734,
+   35.57485
+  ],
+  [
+   31.48557,
+   35.57135
+  ],
+  [
+   31.50241,
+   35.55781
+  ],
+  [
+   31.56274,
+   35.55254
+  ],
+  [
+   31.61986,
+   35.56353
+  ],
+  [
+   31.63055,
+   35.57329
+  ],
+  [
+   31.68108,
+   35.57295
+  ],
+  [
+   31.73916,
+   35.5911
+  ],
+  [
+   31.75686,
+   35.58022
+  ],
+  [
+   31.75912,
+   35.56249
+  ],
+  [
+   31.75577,
+   35.5557
+  ],
+  [
+   31.76367,
+   35.50665
+  ],
+  [
+   31.71702,
+   35.48279
+  ],
+  [
+   31.69634,
+   35.45299
+  ],
+  [
+   31.68284,
+   35.44895
+  ],
+  [
+   31.67787,
+   35.45384
+  ],
+  [
+   31.67608,
+   35.44953
+  ],
+  [
+   31.66941,
+   35.45179
+  ],
+  [
+   31.66043,
+   35.44545
+  ],
+  [
+   31.65387,
+   35.44673
+  ],
+  [
+   31.65395,
+   35.44258
+  ],
+  [
+   31.64232,
+   35.43946
+  ],
+  [
+   31.63721,
+   35.43118
+  ],
+  [
+   31.62494,
+   35.43516
+  ],
+  [
+   31.6186,
+   35.42401
+  ],
+  [
+   31.6108,
+   35.41809
+  ],
+  [
+   31.60587,
+   35.42253
+  ],
+  [
+   31.60057,
+   35.41378
+  ],
+  [
+   31.58505,
+   35.41186
+  ],
+  [
+   31.5667,
+   35.41969
+  ],
+  [
+   31.5532,
+   35.41261
+  ],
+  [
+   31.54911,
+   35.40368
+  ],
+  [
+   31.54145,
+   35.40765
+  ],
+  [
+   31.53671,
+   35.4025
+  ],
+  [
+   31.53028,
+   35.40654
+  ],
+  [
+   31.52897,
+   35.40149
+  ],
+  [
+   31.52338,
+   35.40347
+  ],
+  [
+   31.51445,
+   35.39762
+  ],
+  [
+   31.45927,
+   35.40054
+  ],
+  [
+   31.43816,
+   35.39725
+  ],
+  [
+   31.43448,
+   35.39141
+  ]
+ ]
+}

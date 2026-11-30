@@ -233,9 +233,11 @@
  {
   "slug": "dead_sea",
   "title": "Dead Sea",
-  "lat": 31.5,
-  "lon": 35.5,
-  "status": "todo"
+  "lat": 31.542,
+  "lon": 35.4914,
+  "status": "done",
+  "located": true,
+  "no": 25
  },
  {
   "slug": "aral_sea",
