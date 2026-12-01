@@ -244,21 +244,25 @@
   "title": "Aral Sea",
   "lat": 45,
   "lon": 60,
-  "status": "todo"
+  "status": "skip",
+  "why": "1/5 z orbitu (model: Plain ground, no distinct feature visible)"
  },
  {
   "slug": "lake_baikal",
   "title": "Lake Baikal",
   "lat": 53.5,
   "lon": 108,
-  "status": "todo"
+  "status": "skip",
+  "why": "2/5 z orbitu (model: Narrow water strip, mostly plain terrain)"
  },
  {
   "slug": "mount_roraima",
   "title": "Mount Roraima",
-  "lat": 5.14333333,
-  "lon": -60.7625,
-  "status": "todo"
+  "lat": 5.2105,
+  "lon": -60.6071,
+  "status": "done",
+  "located": true,
+  "no": 26
  },
  {
   "slug": "angel_falls",

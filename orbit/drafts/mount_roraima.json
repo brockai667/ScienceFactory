@@ -1,0 +1,145 @@
+{
+ "draft": {
+  "title": "Mount Roraima",
+  "feature_km": 5,
+  "hooks": [
+   {
+    "text": "This flat‑topped mountain rises over two thousand eight hundred ten meters.",
+    "title": "OVER TWO THOUSAND"
+   },
+   {
+    "text": "These towering cliffs drop a thousand metres to the jungle below.",
+    "title": "THOUSAND METRES"
+   },
+   {
+    "text": "This ancient sandstone plateau is over one point seven billion years old.",
+    "title": "1.7 BILLION YEARS"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This ancient sandstone plateau is over one point seven billion years old.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It is Mount Roraima, perched at the triple border of Venezuela, Brazil and Guyana.",
+    "overlay": null,
+    "react": null,
+    "photo": {
+     "index": 2,
+     "label": "CLEAR MORNING",
+     "on": "Mount"
+    }
+   },
+   {
+    "text": "The summit spans ten kilometres long and five kilometres wide.",
+    "overlay": {
+     "type": "ruler",
+     "on": "five",
+     "label": "5 KM"
+    },
+    "react": {
+     "expr": "surprised",
+     "on": "ten"
+    },
+    "photo": null
+   },
+   {
+    "text": "Sheer cliffs tower a thousand metres around the plateau.",
+    "overlay": {
+     "type": "stamp",
+     "on": "thousand",
+     "label": "1,000 METRES"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Rainfall carved a pseudo-karst surface home to many endemic plants.",
+    "overlay": {
+     "type": "highlight",
+     "on": "pseudo‑karst"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "British explorers first reached the summit in eighteen eighty-four.",
+    "overlay": {
+     "type": "stamp",
+     "on": "eighteen",
+     "label": "FIRST ASCENT"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Today only a fraction of its geology and life is understood.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "question": [
+   "WOULD YOU",
+   "CLIMB HERE?"
+  ],
+  "description": "This flat‑topped mountain rises over two thousand eight hundred ten meters. Mount Roraima sits at the triple border of Venezuela, Brazil and Guyana.",
+  "hashtags": [
+   "#MountRoraima",
+   "#Venezuela",
+   "#Brazil",
+   "#Guyana",
+   "#Tepui"
+  ],
+  "hook_title": "1.7 BILLION YEARS",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Brocchinia reducta (Roraima tepui).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Brocchinia_reducta_%28Roraima_tepui%29.jpg/1920px-Brocchinia_reducta_%28Roraima_tepui%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Brocchinia sp. on Roraima-Tepui, Venezuela (edited by uploader)",
+   "credit": "Christian Hummert, CC BY-SA 2.0 de"
+  },
+  {
+   "name": "File:Roraima vistaBase.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Roraima_vistaBase.JPG/1920px-Roraima_vistaBase.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Foto tomada en excursión al Roraima en el Estado Bolívar en Venezuela",
+   "credit": "Csar13, CC BY-SA 3.0"
+  },
+  {
+   "name": "File:Roraima3 (79).JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Roraima3_%2879%29.JPG/1920px-Roraima3_%2879%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Clear morning at Mount Roraima, as seen from the road leading there from Paraitepuy pemon community, in Gran Sabana Venezuela.",
+   "credit": "Paolo Costa Baldi, CC BY-SA 3.0",
+   "file": "photos/mount_roraima/p2.jpg"
+  },
+  {
+   "name": "File:Kukenan Tepuy at Sunset.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Kukenan_Tepuy_at_Sunset.jpg/1920px-Kukenan_Tepuy_at_Sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Kukenan Tepuy in Gran Sabana National Park, Venezuela. Photo taken from Tëk River Camp at 5:20 p.m. Tepuy height: 2700-2800 mts.",
+   "credit": "Paolo Costa Baldi, CC BY-SA 3.0"
+  },
+  {
+   "name": "File:Kukenan Roraima GS.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Kukenan_Roraima_GS.jpg/1920px-Kukenan_Roraima_GS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Morning view of Kukenan and Roraima tepuis, from Tëk river camp (river visible in the image), in Gran Sabana, Venezuela. Roraima tepui is actually some 100 mts ",
+   "credit": "Paolo Costa Baldi, CC BY-SA 3.0"
+  },
+  {
+   "name": "File:A Waterfall after the rain. Mount Roraima. Roraima Tepuy.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/A_Waterfall_after_the_rain._Mount_Roraima._Roraima_Tepuy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "A Waterfall after the rain, mount Roraima, Venezuela",
+   "credit": "Adalberto Jose Perez Lopez, CC BY 2.0"
+  }
+ ],
+ "lat": 5.2105,
+ "lon": -60.6071,
+ "shape": null,
+ "scale": null,
+ "next": null,
+ "v2": true
+}
