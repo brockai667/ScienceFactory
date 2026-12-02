@@ -269,14 +269,17 @@
   "title": "Angel Falls",
   "lat": 5.9675,
   "lon": -62.53555556,
-  "status": "todo"
+  "status": "skip",
+  "why": "1/5 z orbitu (model: Waterfall invisible at this scale.)"
  },
  {
   "slug": "tsingy_de_bemaraha_national_park",
   "title": "Tsingy de Bemaraha National Park",
-  "lat": -18.72,
-  "lon": 44.72,
-  "status": "todo"
+  "lat": -18.9133,
+  "lon": 44.8306,
+  "status": "done",
+  "located": true,
+  "no": 27
  },
  {
   "slug": "zhangjiajie_national_forest_park",

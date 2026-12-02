@@ -1,0 +1,482 @@
+{
+ "draft": {
+  "title": "TSINGY NEEDLES",
+  "feature_km": 1,
+  "hooks": [
+   {
+    "text": "These limestone needles are too sharp for anyone to walk barefoot.",
+    "title": "TOO SHARP"
+   },
+   {
+    "text": "These limestone needles rise up like a forest of spikes, impossible to walk barefoot.",
+    "title": "SPIKE FOREST"
+   },
+   {
+    "text": "These limestone needles form a jagged maze that no animal can cross without bridges.",
+    "title": "JAGGED MAZE"
+   }
+  ],
+  "beats": [
+   {
+    "text": "These limestone needles are too sharp for anyone to walk barefoot.",
+    "overlay": {
+     "type": "rings",
+     "on": "needles"
+    },
+    "react": {
+     "expr": "surprised",
+     "on": "needles"
+    },
+    "photo": null
+   },
+   {
+    "text": "It is Great Tsingy in northwest Madagascar, part of the park.",
+    "overlay": null,
+    "react": null,
+    "photo": {
+     "index": 0,
+     "label": "Great Tsingy view",
+     "on": "Great"
+    }
+   },
+   {
+    "text": "The park includes Great and Little Tsingy, a jagged karst maze.",
+    "overlay": {
+     "type": "stamp",
+     "on": "Little",
+     "label": "LITTLE TSINGY"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The Manambolo River flows through the park.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Groundwater eroded the plateau, forming caverns and fissures.",
+    "overlay": {
+     "type": "stamp",
+     "on": "caverns",
+     "label": "DEEP CAVERNS"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Each needle hosts a micro-ecosystem with summit, slope and base species.",
+    "overlay": {
+     "type": "stamp",
+     "on": "micro‑ecosystem",
+     "label": "UNIQUE ECOSYSTEM"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Tsingy means 'where one cannot walk barefoot' in Malagasy.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "question": [
+   "WILL YOU",
+   "CLIMB HERE?"
+  ],
+  "description": "These limestone needles are too sharp for anyone to walk barefoot. The Great Tsingy lies in northwest Madagascar and is part of Tsingy de Bemaraha National Park.",
+  "hashtags": [
+   "#TsingyDeBemaraha",
+   "#Madagascar",
+   "#Karst",
+   "#Limestone",
+   "#NaturePark"
+  ],
+  "hook_title": "TOO SHARP",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Tsingy - 124.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Tsingy_-_124.jpg/1920px-Tsingy_-_124.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "At the big Tsingy, Tsingy de Bemaraha Strict Nature Reserve, Madagascar",
+   "credit": "Olivier Lejade, CC BY-SA 2.0",
+   "file": "photos/tsingy_de_bemaraha_national_park/p0.jpg"
+  },
+  {
+   "name": "File:Tsingy - 191.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Tsingy_-_191.jpg/1920px-Tsingy_-_191.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "At the big Tsingy, Tsingy de Bemaraha Strict Nature Reserve, Madagascar",
+   "credit": "Olivier Lejade, CC BY-SA 2.0"
+  },
+  {
+   "name": "File:Tsingy - 105.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Tsingy_-_105.jpg/1920px-Tsingy_-_105.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "At the big Tsingy, Tsingy de Bemaraha Strict Nature Reserve, Madagascar",
+   "credit": "Olivier Lejade, CC BY-SA 2.0"
+  },
+  {
+   "name": "File:Tsingy - 058.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Tsingy_-_058.jpg/1920px-Tsingy_-_058.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "At the big Tsingy, Tsingy de Bemaraha Strict Nature Reserve, Madagascar",
+   "credit": "Olivier Lejade, CC BY-SA 2.0"
+  },
+  {
+   "name": "File:Tsingy - 166.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Tsingy_-_166.jpg/1920px-Tsingy_-_166.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "At the big Tsingy, Tsingy de Bemaraha Strict Nature Reserve, Madagascar",
+   "credit": "Olivier Lejade, CC BY-SA 2.0"
+  },
+  {
+   "name": "File:Tsingy - 173.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Tsingy_-_173.jpg/1920px-Tsingy_-_173.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "At the big Tsingy, Tsingy de Bemaraha Strict Nature Reserve, Madagascar",
+   "credit": "Olivier Lejade, CC BY-SA 2.0"
+  }
+ ],
+ "lat": -18.9133,
+ "lon": 44.8306,
+ "shape": [
+  [
+   -18.68565,
+   44.69812
+  ],
+  [
+   -18.69512,
+   44.70314
+  ],
+  [
+   -18.70736,
+   44.70029
+  ],
+  [
+   -18.71529,
+   44.7073
+  ],
+  [
+   -18.74419,
+   44.70104
+  ],
+  [
+   -18.75777,
+   44.71161
+  ],
+  [
+   -18.80625,
+   44.71612
+  ],
+  [
+   -18.82011,
+   44.72443
+  ],
+  [
+   -18.82675,
+   44.72263
+  ],
+  [
+   -18.85773,
+   44.73418
+  ],
+  [
+   -18.86605,
+   44.72453
+  ],
+  [
+   -18.86766,
+   44.72881
+  ],
+  [
+   -18.89186,
+   44.73265
+  ],
+  [
+   -18.90794,
+   44.72513
+  ],
+  [
+   -18.92128,
+   44.73432
+  ],
+  [
+   -19.05214,
+   44.77534
+  ],
+  [
+   -19.11497,
+   44.81645
+  ],
+  [
+   -19.14381,
+   44.81169
+  ],
+  [
+   -19.16033,
+   44.81941
+  ],
+  [
+   -19.16732,
+   44.83434
+  ],
+  [
+   -19.16028,
+   44.84032
+  ],
+  [
+   -19.17012,
+   44.84605
+  ],
+  [
+   -19.17683,
+   44.88684
+  ],
+  [
+   -19.15648,
+   44.92246
+  ],
+  [
+   -19.14237,
+   44.93456
+  ],
+  [
+   -19.14414,
+   44.94572
+  ],
+  [
+   -19.1176,
+   44.94716
+  ],
+  [
+   -19.10485,
+   44.96251
+  ],
+  [
+   -19.09241,
+   44.95236
+  ],
+  [
+   -19.07946,
+   44.95901
+  ],
+  [
+   -19.07065,
+   44.93925
+  ],
+  [
+   -19.04506,
+   44.93632
+  ],
+  [
+   -19.05738,
+   44.89382
+  ],
+  [
+   -19.08304,
+   44.88672
+  ],
+  [
+   -19.09186,
+   44.83626
+  ],
+  [
+   -19.07369,
+   44.8463
+  ],
+  [
+   -19.05483,
+   44.84458
+  ],
+  [
+   -19.02986,
+   44.85513
+  ],
+  [
+   -19.00358,
+   44.79738
+  ],
+  [
+   -18.98845,
+   44.83874
+  ],
+  [
+   -18.97893,
+   44.84635
+  ],
+  [
+   -18.96822,
+   44.86558
+  ],
+  [
+   -18.94625,
+   44.8314
+  ],
+  [
+   -18.93803,
+   44.84161
+  ],
+  [
+   -18.93139,
+   44.84272
+  ],
+  [
+   -18.92631,
+   44.85332
+  ],
+  [
+   -18.90998,
+   44.86134
+  ],
+  [
+   -18.90658,
+   44.85406
+  ],
+  [
+   -18.89091,
+   44.8581
+  ],
+  [
+   -18.87773,
+   44.85034
+  ],
+  [
+   -18.86199,
+   44.86585
+  ],
+  [
+   -18.87901,
+   44.87785
+  ],
+  [
+   -18.87236,
+   44.87954
+  ],
+  [
+   -18.85877,
+   44.89754
+  ],
+  [
+   -18.85388,
+   44.90771
+  ],
+  [
+   -18.85829,
+   44.91398
+  ],
+  [
+   -18.8247,
+   44.90906
+  ],
+  [
+   -18.81487,
+   44.89912
+  ],
+  [
+   -18.80788,
+   44.87986
+  ],
+  [
+   -18.78309,
+   44.87967
+  ],
+  [
+   -18.7892,
+   44.85949
+  ],
+  [
+   -18.79531,
+   44.85756
+  ],
+  [
+   -18.79998,
+   44.84578
+  ],
+  [
+   -18.7941,
+   44.83558
+  ],
+  [
+   -18.7884,
+   44.83405
+  ],
+  [
+   -18.78231,
+   44.84358
+  ],
+  [
+   -18.77422,
+   44.84674
+  ],
+  [
+   -18.76131,
+   44.84521
+  ],
+  [
+   -18.7345,
+   44.85239
+  ],
+  [
+   -18.71825,
+   44.86422
+  ],
+  [
+   -18.69334,
+   44.84294
+  ],
+  [
+   -18.64981,
+   44.81757
+  ],
+  [
+   -18.66939,
+   44.78548
+  ],
+  [
+   -18.67119,
+   44.76999
+  ],
+  [
+   -18.6632,
+   44.7625
+  ],
+  [
+   -18.6699,
+   44.7547
+  ],
+  [
+   -18.6685,
+   44.74497
+  ],
+  [
+   -18.67559,
+   44.73293
+  ],
+  [
+   -18.6891,
+   44.74225
+  ],
+  [
+   -18.68763,
+   44.72911
+  ],
+  [
+   -18.69524,
+   44.71785
+  ],
+  [
+   -18.68596,
+   44.71118
+  ],
+  [
+   -18.68901,
+   44.70439
+  ],
+  [
+   -18.68565,
+   44.69812
+  ]
+ ],
+ "scale": null,
+ "next": null,
+ "v2": true
+}

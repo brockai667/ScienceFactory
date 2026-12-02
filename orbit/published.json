@@ -284,5 +284,16 @@
   "due": "2026-12-04T09:00:00.000Z",
   "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_mount_roraima.mp4",
   "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_mount_roraima_tiktok.mp4"
+ },
+ "tsingy_de_bemaraha_national_park": {
+  "no": 27,
+  "services": [
+   "tiktok",
+   "youtube",
+   "instagram"
+  ],
+  "due": "2026-12-05T09:00:00.000Z",
+  "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_tsingy_de_bemaraha_national_park.mp4",
+  "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_tsingy_de_bemaraha_national_park_tiktok.mp4"
  }
 }
