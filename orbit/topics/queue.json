@@ -284,9 +284,11 @@
  {
   "slug": "zhangjiajie_national_forest_park",
   "title": "Zhangjiajie National Forest Park",
-  "lat": 29.3499204,
-  "lon": 110.435151,
-  "status": "todo"
+  "lat": 29.0502,
+  "lon": 110.4738,
+  "status": "done",
+  "located": true,
+  "no": 28
  },
  {
   "slug": "pamukkale",

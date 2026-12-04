@@ -1,0 +1,141 @@
+{
+ "title": "Zhangjiajie National Forest Park",
+ "coords": "29.0502 N, 110.4738 E",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "music": "cine_616.mp3",
+ "start": {
+  "lat": 29.0502,
+  "lon": 110.4738
+ },
+ "source": "https://en.wikipedia.org/wiki/Zhangjiajie_National_Forest_Park",
+ "feature_km": 397.5,
+ "hook": "TALLEST LIFT",
+ "series_no": 28,
+ "v2": true,
+ "outro": "loop",
+ "tail": 1.4,
+ "fly0": 1.3,
+ "description": "This park spans three hundred ninety seven point five square kilometers. Zhangjiajie National Forest Park is in Hunan, China and is famed for its sandstone pillars. Imagery: Esri, Maxar, Earthstar Geographics. Photo: Carlos Adampol Galindo from DF, México (CC BY-SA 2.0), Wikimedia Commons. Source: Wikipedia.",
+ "hashtags": [
+  "#zhangjiajie",
+  "#hunan",
+  "#china",
+  "#forestpark",
+  "#sandstonepillars",
+  "#satellite",
+  "#earthfromspace"
+ ],
+ "beats": [
+  {
+   "text": "This misty landscape hosts the world's tallest outdoor lift.",
+   "cam": {
+    "lat": 29.0502,
+    "lon": 110.4738,
+    "z": 7.22
+   },
+   "rings": {
+    "lat": 29.0502,
+    "lon": 110.4738,
+    "km": [
+     238.5
+    ],
+    "on": "misty"
+   }
+  },
+  {
+   "text": "It is Zhangjiajie Forest Park in Hunan, China.",
+   "cam": {
+    "lat": 29.1512,
+    "lon": 110.58933,
+    "z": 8.02
+   },
+   "photo": {
+    "file": "photos/zhangjiajie_national_forest_park/p0.jpg",
+    "label": "ZHANGJIAJIE PARK",
+    "credit": "Carlos Adampol Galindo from DF, México, CC BY-SA 2.0",
+    "on": "Zhangjiajie",
+    "dur": 2.4
+   }
+  },
+  {
+   "text": "Sandstone pillars formed by erosion shape skyline.",
+   "cam": {
+    "lat": 28.40397,
+    "lon": 110.4738,
+    "z": 9.42
+   },
+   "stamp": {
+    "label": "SANDSTONE PILLARS",
+    "on": "pillars"
+   },
+   "fx": [
+    {
+     "kind": "sand_drift",
+     "on": "sandstone"
+    }
+   ]
+  },
+  {
+   "text": "Southern Sky Column rises thousand eighty metres, Avatar Mountain.",
+   "cam": {
+    "lat": 29.0502,
+    "lon": 110.59634,
+    "z": 7.62
+   },
+   "highlight": {
+    "on": "Southern"
+   }
+  },
+  {
+   "text": "Bailong Elevator climbs three hundred twenty six metres, tallest lift over the park area.",
+   "cam": {
+    "lat": 28.37741,
+    "lon": 109.70419,
+    "z": 9.02
+   },
+   "fx": [
+    {
+     "kind": "scan",
+     "on": null,
+     "fallback": true
+    }
+   ],
+   "react": {
+    "expr": "surprised",
+    "on": "tallest",
+    "dur": 1.3
+   }
+  },
+  {
+   "text": "In two thousand sixteen, a bridge spanned four hundred thirty metres.",
+   "cam": {
+    "lat": 29.56889,
+    "lon": 109.88046,
+    "z": 8.62
+   },
+   "stamp": {
+    "label": "LONGEST BRIDGE",
+    "on": "bridge"
+   }
+  },
+  {
+   "text": "Now misty forest shelters wildlife as visitors glide above pillars.",
+   "cam": {
+    "lat": 29.0502,
+    "lon": 110.4738,
+    "z": 7.62
+   },
+   "moves": [
+    {
+     "lat": 29.0502,
+     "lon": 110.4738,
+     "z": 6.62,
+     "on": "visitors",
+     "dur": 1.5
+    }
+   ]
+  }
+ ],
+ "shape": null
+}

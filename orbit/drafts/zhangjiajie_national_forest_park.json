@@ -1,0 +1,612 @@
+{
+ "draft": {
+  "title": "Zhangjiajie Forest Park",
+  "feature_km": 397.5,
+  "hooks": [
+   {
+    "text": "This park spans three hundred ninety seven point five square kilometers.",
+    "title": "397.5 KM PARK"
+   },
+   {
+    "text": "These towering pillars rise from ancient quartz sandstone.",
+    "title": "QUARTZ PILLARS"
+   },
+   {
+    "text": "This misty landscape hosts the world’s tallest outdoor lift.",
+    "title": "TALLEST LIFT"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This misty landscape hosts the world's tallest outdoor lift.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It is Zhangjiajie Forest Park in Hunan, China.",
+    "overlay": null,
+    "react": null,
+    "photo": {
+     "index": 0,
+     "label": "Zhangjiajie Park",
+     "on": "Zhangjiajie"
+    }
+   },
+   {
+    "text": "Sandstone pillars formed by erosion shape skyline.",
+    "overlay": {
+     "type": "stamp",
+     "on": "pillars",
+     "label": "SANDSTONE PILLARS"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Southern Sky Column rises thousand eighty metres, Avatar Mountain.",
+    "overlay": {
+     "type": "highlight",
+     "on": "Southern"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Bailong Elevator climbs three hundred twenty six metres, tallest lift over the park area.",
+    "overlay": null,
+    "react": {
+     "expr": "surprised",
+     "on": "tallest"
+    },
+    "photo": null
+   },
+   {
+    "text": "In two thousand sixteen, a bridge spanned four hundred thirty metres.",
+    "overlay": {
+     "type": "stamp",
+     "on": "bridge",
+     "label": "LONGEST BRIDGE"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Now misty forest shelters wildlife as visitors glide above pillars.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "question": [
+   "WOULD YOU",
+   "CLIMB HERE?"
+  ],
+  "description": "This park spans three hundred ninety seven point five square kilometers. Zhangjiajie National Forest Park is in Hunan, China and is famed for its sandstone pillars.",
+  "hashtags": [
+   "#Zhangjiajie",
+   "#Hunan",
+   "#China",
+   "#ForestPark",
+   "#SandstonePillars"
+  ],
+  "hook_title": "TALLEST LIFT",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Un lugar que invita a volar. — at Zhangjiajie National Forest Park. (17406374465).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Un_lugar_que_invita_a_volar._%E2%80%94_at_Zhangjiajie_National_Forest_Park._%2817406374465%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "Un lugar que invita a volar. — at Zhangjiajie National Forest Park.",
+   "credit": "Carlos Adampol Galindo from DF, México, CC BY-SA 2.0",
+   "file": "photos/zhangjiajie_national_forest_park/p0.jpg"
+  },
+  {
+   "name": "File:Zhangjiajie National Forest Park.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Zhangjiajie_National_Forest_Park.jpg/1920px-Zhangjiajie_National_Forest_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Zhangjiajie National Forest Park",
+   "credit": "Kuruman from Tokyo, Japan, CC BY 2.0"
+  },
+  {
+   "name": "File:Zhangjiajie National Forest Park 张家界国家森林公园, Hunan, 2023 (52669865292).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Zhangjiajie_National_Forest_Park_%E5%BC%A0%E5%AE%B6%E7%95%8C%E5%9B%BD%E5%AE%B6%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD%2C_Hunan%2C_2023_%2852669865292%29.jpg/1920px-Zhangjiajie_National_Forest_Park_%E5%BC%A0%E5%AE%B6%E7%95%8C%E5%9B%BD%E5%AE%B6%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD%2C_Hunan%2C_2023_%2852669865292%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Zhangjiajie National Forest Park 张家界国家森林公园, Hunan, 2023",
+   "credit": "JL Cogburn, CC BY-SA 2.0"
+  },
+  {
+   "name": "File:Zhangjiajie Wild Monkeys 38045-Zhangjiajie (49047325541).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Zhangjiajie_Wild_Monkeys_38045-Zhangjiajie_%2849047325541%29.jpg/1920px-Zhangjiajie_Wild_Monkeys_38045-Zhangjiajie_%2849047325541%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Zhangjiajie National Park, covering over 50 square miles, is the first national forest park of China and the highlight of the gorgeous Wulingyuan Scenic Area. T",
+   "credit": "xiquinhosilva, CC BY 2.0"
+  },
+  {
+   "name": "File:Zhangjiajie Wild Monkeys 37996-Zhangjiajie (49047325406).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Zhangjiajie_Wild_Monkeys_37996-Zhangjiajie_%2849047325406%29.jpg/1920px-Zhangjiajie_Wild_Monkeys_37996-Zhangjiajie_%2849047325406%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Zhangjiajie National Park, covering over 50 square miles, is the first national forest park of China and the highlight of the gorgeous Wulingyuan Scenic Area. T",
+   "credit": "xiquinhosilva, CC BY 2.0"
+  },
+  {
+   "name": "File:Zhangjiajie Wild Monkeys 37976-Zhangjiajie (49046820118).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Zhangjiajie_Wild_Monkeys_37976-Zhangjiajie_%2849046820118%29.jpg/1920px-Zhangjiajie_Wild_Monkeys_37976-Zhangjiajie_%2849046820118%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Zhangjiajie National Park, covering over 50 square miles, is the first national forest park of China and the highlight of the gorgeous Wulingyuan Scenic Area. T",
+   "credit": "xiquinhosilva, CC BY 2.0"
+  }
+ ],
+ "lat": 29.0502,
+ "lon": 110.4738,
+ "shape": null,
+ "scale": {
+  "city": {
+   "name": "BELGIUM",
+   "area_km2": 31888.7,
+   "span_km": 283.4,
+   "poly_km": [
+    [
+     -179.559,
+     66.388
+    ],
+    [
+     -162.342,
+     30.769
+    ],
+    [
+     -165.354,
+     27.757
+    ],
+    [
+     -164.734,
+     20.016
+    ],
+    [
+     -155.909,
+     15.776
+    ],
+    [
+     -151.251,
+     6.397
+    ],
+    [
+     -143.096,
+     2.705
+    ],
+    [
+     -139.868,
+     9.307
+    ],
+    [
+     -125.833,
+     13.511
+    ],
+    [
+     -118.025,
+     3.693
+    ],
+    [
+     -116.091,
+     -15.705
+    ],
+    [
+     -93.579,
+     -18.872
+    ],
+    [
+     -86.353,
+     -40.329
+    ],
+    [
+     -83.728,
+     -35.041
+    ],
+    [
+     -64.181,
+     -34.137
+    ],
+    [
+     -56.326,
+     -45.39
+    ],
+    [
+     -51.198,
+     -43.666
+    ],
+    [
+     -56.918,
+     -58.853
+    ],
+    [
+     -51.81,
+     -59.017
+    ],
+    [
+     -49.575,
+     -65.955
+    ],
+    [
+     -55.705,
+     -70.437
+    ],
+    [
+     -55.74,
+     -76.466
+    ],
+    [
+     -29.817,
+     -79.764
+    ],
+    [
+     -16.922,
+     -74.341
+    ],
+    [
+     -16.349,
+     -63.285
+    ],
+    [
+     -7.738,
+     -55.129
+    ],
+    [
+     -3.969,
+     -56.852
+    ],
+    [
+     -10.124,
+     -77.186
+    ],
+    [
+     -3.083,
+     -83.919
+    ],
+    [
+     -5.773,
+     -96.733
+    ],
+    [
+     4.265,
+     -95.865
+    ],
+    [
+     16.253,
+     -107.745
+    ],
+    [
+     23.615,
+     -107.401
+    ],
+    [
+     28.106,
+     -112.053
+    ],
+    [
+     26.69,
+     -116.79
+    ],
+    [
+     34.897,
+     -118.512
+    ],
+    [
+     37.927,
+     -129.46
+    ],
+    [
+     66.247,
+     -120.915
+    ],
+    [
+     67.252,
+     -105.992
+    ],
+    [
+     56.832,
+     -92.242
+    ],
+    [
+     59.988,
+     -87.901
+    ],
+    [
+     56.577,
+     -85.247
+    ],
+    [
+     59.352,
+     -78.185
+    ],
+    [
+     63.638,
+     -76.185
+    ],
+    [
+     62.454,
+     -72.434
+    ],
+    [
+     72.663,
+     -54.763
+    ],
+    [
+     82.454,
+     -54.993
+    ],
+    [
+     84.948,
+     -59.493
+    ],
+    [
+     88.807,
+     -53.719
+    ],
+    [
+     87.627,
+     -47.82
+    ],
+    [
+     96.849,
+     -38.447
+    ],
+    [
+     103.838,
+     -38.099
+    ],
+    [
+     99.422,
+     -31.806
+    ],
+    [
+     100.011,
+     -19.86
+    ],
+    [
+     89.129,
+     -15.203
+    ],
+    [
+     89.218,
+     -14.201
+    ],
+    [
+     89.88,
+     -13.401
+    ],
+    [
+     90.07,
+     -12.595
+    ],
+    [
+     91.087,
+     -12.49
+    ],
+    [
+     91.231,
+     -12.3
+    ],
+    [
+     91.281,
+     -11.744
+    ],
+    [
+     91.743,
+     -11.49
+    ],
+    [
+     91.878,
+     -11.25
+    ],
+    [
+     94.186,
+     -5.441
+    ],
+    [
+     94.566,
+     -4.205
+    ],
+    [
+     93.983,
+     -2.813
+    ],
+    [
+     91.48,
+     -2.058
+    ],
+    [
+     88.443,
+     -3.049
+    ],
+    [
+     88.185,
+     -2.322
+    ],
+    [
+     89.071,
+     -1.137
+    ],
+    [
+     89.095,
+     -0.971
+    ],
+    [
+     88.966,
+     -0.538
+    ],
+    [
+     83.644,
+     5.714
+    ],
+    [
+     76.624,
+     9.594
+    ],
+    [
+     52.793,
+     9.91
+    ],
+    [
+     50.119,
+     22.495
+    ],
+    [
+     58.209,
+     31.374
+    ],
+    [
+     55.455,
+     32.464
+    ],
+    [
+     65.05,
+     52.711
+    ],
+    [
+     44.212,
+     61.302
+    ],
+    [
+     41.06,
+     69.36
+    ],
+    [
+     21.455,
+     65.617
+    ],
+    [
+     21.758,
+     70.468
+    ],
+    [
+     14.149,
+     71.604
+    ],
+    [
+     9.692,
+     80.227
+    ],
+    [
+     12.048,
+     84.414
+    ],
+    [
+     7.406,
+     90.567
+    ],
+    [
+     4.993,
+     85.804
+    ],
+    [
+     -0.908,
+     80.25
+    ],
+    [
+     -2.387,
+     82.57
+    ],
+    [
+     -10.194,
+     81.941
+    ],
+    [
+     -11.472,
+     82.595
+    ],
+    [
+     -11.736,
+     84.357
+    ],
+    [
+     -6.867,
+     82.855
+    ],
+    [
+     -6.516,
+     83.429
+    ],
+    [
+     -7.793,
+     86.323
+    ],
+    [
+     -6.487,
+     89.875
+    ],
+    [
+     -10.939,
+     92.501
+    ],
+    [
+     -20.64,
+     83.382
+    ],
+    [
+     -28.11,
+     83.494
+    ],
+    [
+     -27.216,
+     89.063
+    ],
+    [
+     -32.305,
+     89.588
+    ],
+    [
+     -39.124,
+     86.116
+    ],
+    [
+     -35.452,
+     76.951
+    ],
+    [
+     -50.535,
+     78.06
+    ],
+    [
+     -48.809,
+     75.858
+    ],
+    [
+     -54.165,
+     69.105
+    ],
+    [
+     -73.906,
+     58.852
+    ],
+    [
+     -94.814,
+     70.548
+    ],
+    [
+     -100.077,
+     68.47
+    ],
+    [
+     -99.218,
+     63.924
+    ],
+    [
+     -106.282,
+     63.771
+    ],
+    [
+     -115.625,
+     86.384
+    ],
+    [
+     -130.787,
+     97.619
+    ],
+    [
+     -179.559,
+     66.388
+    ]
+   ]
+  },
+  "say": "Belgium",
+  "on": "Belgium",
+  "fact": "Belgium would fit inside it"
+ },
+ "next": null,
+ "v2": true
+}
