@@ -295,14 +295,17 @@
   "title": "Pamukkale",
   "lat": 37.92388889,
   "lon": 29.12333333,
-  "status": "todo"
+  "status": "skip",
+  "fails": 2,
+  "why": "scenar 2x nepresiel kontrolou"
  },
  {
   "slug": "cappadocia",
   "title": "Cappadocia",
   "lat": 38.61833333,
   "lon": 34.86722222,
-  "status": "todo"
+  "status": "todo",
+  "fails": 1
  },
  {
   "slug": "derinkuyu_underground_city",
