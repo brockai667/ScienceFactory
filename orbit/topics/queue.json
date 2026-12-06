@@ -304,43 +304,50 @@
   "title": "Cappadocia",
   "lat": 38.61833333,
   "lon": 34.86722222,
-  "status": "todo",
-  "fails": 1
+  "status": "skip",
+  "fails": 1,
+  "why": "2/5 z orbitu (model: Urban sprawl, no striking natural features)"
  },
  {
   "slug": "derinkuyu_underground_city",
   "title": "Derinkuyu underground city",
   "lat": 38.3735,
   "lon": 34.7351,
-  "status": "todo"
+  "status": "skip",
+  "why": "1/5 z orbitu (model: Underground city invisible from space.)"
  },
  {
   "slug": "g_bekli_tepe",
   "title": "Göbekli Tepe",
   "lat": 37.22361111,
   "lon": 38.92166667,
-  "status": "todo"
+  "status": "skip",
+  "why": "2/5 z orbitu (model: Small dot in vast landscape)"
  },
  {
   "slug": "petra",
   "title": "Petra",
   "lat": 30.3285,
   "lon": 35.4444,
-  "status": "todo"
+  "status": "skip",
+  "why": "2/5 z orbitu (model: Small settlement dot in rugged terrain)"
  },
  {
   "slug": "marree_man",
   "title": "Marree Man",
   "lat": -29.53,
   "lon": 137.4655,
-  "status": "todo"
+  "status": "skip",
+  "why": "1/5 z orbitu (model: Plain ground, no visible geoglyph.)"
  },
  {
   "slug": "uffington_white_horse",
   "title": "Uffington White Horse",
-  "lat": 51.5775,
-  "lon": -1.56666667,
-  "status": "todo"
+  "lat": 51.5777,
+  "lon": -1.5667,
+  "status": "done",
+  "located": true,
+  "no": 29
  },
  {
   "slug": "cerne_abbas_giant",

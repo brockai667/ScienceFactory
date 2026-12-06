@@ -1,0 +1,149 @@
+{
+ "title": "Uffington White Horse",
+ "coords": "51.5777 N, 1.5667 W",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "music": "cine_616.mp3",
+ "start": {
+  "lat": 51.5777,
+  "lon": -1.5667
+ },
+ "source": "https://en.wikipedia.org/wiki/Uffington_White_Horse",
+ "feature_km": 0.11,
+ "hook": "FIRST CHALK HORSE",
+ "series_no": 29,
+ "v2": true,
+ "outro": "loop",
+ "outro_text": [
+  "WOULD YOU",
+  "CHART THIS?"
+ ],
+ "tail": 1.4,
+ "fly0": 1.3,
+ "description": "This horse is the oldest chalk figure in Britain. The Uffington White Horse in Oxfordshire, England, stretches one hundred ten metres long. Would you chart this? Imagery: Esri, Maxar, Earthstar Geographics. Photo: Mick Crawley (CC BY-SA 2.0), Wikimedia Commons. Source: Wikipedia.",
+ "hashtags": [
+  "#uffingtonwhitehorse",
+  "#england",
+  "#chalkfigure",
+  "#heritage",
+  "#hillfigure",
+  "#satellite",
+  "#earthfromspace"
+ ],
+ "beats": [
+  {
+   "text": "This horse is the oldest chalk figure in Britain.",
+   "cam": {
+    "lat": 51.5777,
+    "lon": -1.5667,
+    "z": 17.5
+   },
+   "rings": {
+    "lat": 51.5777,
+    "lon": -1.5667,
+    "km": [
+     0.066
+    ],
+    "on": "horse"
+   }
+  },
+  {
+   "text": "It sits on Whitehorse Hill in Oxfordshire, England.",
+   "cam": {
+    "lat": 51.5777,
+    "lon": -1.56676,
+    "z": 18.3
+   },
+   "photo": {
+    "file": "photos/uffington_white_horse/p2.jpg",
+    "label": "UFFINGTON WHITE HORSE",
+    "credit": "Mick Crawley, CC BY-SA 2.0",
+    "on": "Oxfordshire",
+    "dur": 2.4
+   }
+  },
+  {
+   "text": "The figure stretches one hundred ten metres, carved into chalk trenches.",
+   "cam": {
+    "lat": 51.57772,
+    "lon": -1.56673,
+    "z": 18.1
+   },
+   "ruler": {
+    "lat": 51.5777,
+    "lon": -1.5667,
+    "km": 0.11,
+    "label": "110 M",
+    "on": "metres"
+   }
+  },
+  {
+   "text": "It dates from thousand three hundred eighty to five hundred fifty BC.",
+   "cam": {
+    "lat": 51.57791,
+    "lon": -1.5667,
+    "z": 19.0
+   },
+   "stamp": {
+    "label": "1380-550 BC",
+    "on": "thousand"
+   },
+   "react": {
+    "expr": "surprised",
+    "on": "BC",
+    "dur": 1.3
+   }
+  },
+  {
+   "text": "The hill was scoured every seven years until the nineteenth century.",
+   "cam": {
+    "lat": 51.57761,
+    "lon": -1.56684,
+    "z": 18.9
+   },
+   "fx": [
+    {
+     "kind": "scan",
+     "on": null,
+     "fallback": true
+    }
+   ]
+  },
+  {
+   "text": "During WWII it was hidden with turf to block navigation.",
+   "cam": {
+    "lat": 51.5777,
+    "lon": -1.56634,
+    "z": 19.0
+   },
+   "stamp": {
+    "label": "HIDDEN 1940S",
+    "on": "WWII"
+   },
+   "fx": [
+    {
+     "kind": "radar_blips",
+     "on": "hidden"
+    }
+   ]
+  },
+  {
+   "text": "The National Trust owns and manages the figure as a scheduled monument.",
+   "cam": {
+    "lat": 51.5777,
+    "lon": -1.5667,
+    "z": 17.9
+   },
+   "moves": [
+    {
+     "lat": 51.5777,
+     "lon": -1.5667,
+     "z": 16.9,
+     "on": "scheduled",
+     "dur": 1.5
+    }
+   ]
+  }
+ ],
+ "shape": null
+}

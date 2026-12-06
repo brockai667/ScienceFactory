@@ -1,0 +1,145 @@
+{
+ "draft": {
+  "title": "FIRST CHALK HORSE",
+  "feature_km": 0.11,
+  "hooks": [
+   {
+    "text": "This horse is the oldest chalk figure in Britain.",
+    "title": "FIRST CHALK HORSE"
+   },
+   {
+    "text": "These lines are older than any Roman road in England.",
+    "title": "OLDER THAN ROMANS"
+   },
+   {
+    "text": "This horse has been protected for over three thousand years.",
+    "title": "THREE THOUSAND YEARS"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This horse is the oldest chalk figure in Britain.",
+    "overlay": {
+     "type": "highlight",
+     "on": "horse"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It sits on Whitehorse Hill in Oxfordshire, England.",
+    "overlay": null,
+    "react": null,
+    "photo": {
+     "index": 2,
+     "label": "Uffington White Horse",
+     "on": "Oxfordshire"
+    }
+   },
+   {
+    "text": "The figure stretches one hundred ten metres, carved into chalk trenches.",
+    "overlay": {
+     "type": "ruler",
+     "on": "metres",
+     "label": "110"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It dates from thousand three hundred eighty to five hundred fifty BC.",
+    "overlay": {
+     "type": "stamp",
+     "on": "thousand",
+     "label": "1380-550 BC"
+    },
+    "react": {
+     "expr": "surprised",
+     "on": "BC"
+    },
+    "photo": null
+   },
+   {
+    "text": "The hill was scoured every seven years until the nineteenth century.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "During WWII it was hidden with turf to block navigation.",
+    "overlay": {
+     "type": "stamp",
+     "on": "WWII",
+     "label": "HIDDEN 1940S"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The National Trust owns and manages the figure as a scheduled monument.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "question": [
+   "WOULD YOU",
+   "CHART THIS?"
+  ],
+  "description": "This horse is the oldest chalk figure in Britain. The Uffington White Horse in Oxfordshire, England, stretches one hundred ten metres long.",
+  "hashtags": [
+   "#UffingtonWhiteHorse",
+   "#England",
+   "#ChalkFigure",
+   "#Heritage",
+   "#HillFigure"
+  ],
+  "hook_title": "FIRST CHALK HORSE",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:The head of the White Horse of Uffington.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/The_head_of_the_White_Horse_of_Uffington.jpg/1920px-The_head_of_the_White_Horse_of_Uffington.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "The head of the White Horse of Uffington, a chalk geoglyph in Oxfordshire, England.",
+   "credit": "Ethan Doyle White, CC BY-SA 3.0"
+  },
+  {
+   "name": "File:Uffington White Horse - partial detail.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Uffington_White_Horse_-_partial_detail.jpg/1920px-Uffington_White_Horse_-_partial_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Detail of Uffington White Horse, with Vale in background .mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--b",
+   "credit": "Andrew Gray, CC BY-SA 4.0"
+  },
+  {
+   "name": "File:The White Horse of Uffington - geograph.org.uk - 2213403.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/The_White_Horse_of_Uffington_-_geograph.org.uk_-_2213403.jpg/1920px-The_White_Horse_of_Uffington_-_geograph.org.uk_-_2213403.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "The White Horse of Uffington",
+   "credit": "Mick Crawley, CC BY-SA 2.0",
+   "file": "photos/uffington_white_horse/p2.jpg"
+  },
+  {
+   "name": "File:Vale of White Horse from Uffington White Horse - geograph.org.uk - 2747142.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Vale_of_White_Horse_from_Uffington_White_Horse_-_geograph.org.uk_-_2747142.jpg/1920px-Vale_of_White_Horse_from_Uffington_White_Horse_-_geograph.org.uk_-_2747142.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Vale of White Horse from Uffington White Horse",
+   "credit": "Gareth James, CC BY-SA 2.0"
+  },
+  {
+   "name": "File:Uffington White Horse and Dragon Hill - geograph.org.uk - 3128565.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Uffington_White_Horse_and_Dragon_Hill_-_geograph.org.uk_-_3128565.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "Uffington White Horse and Dragon Hill",
+   "credit": "Chris Andrews, CC BY-SA 2.0"
+  },
+  {
+   "name": "File:Uffington White Horse - geograph.org.uk - 5353318.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Uffington_White_Horse_-_geograph.org.uk_-_5353318.jpg/1920px-Uffington_White_Horse_-_geograph.org.uk_-_5353318.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Uffington White Horse",
+   "credit": "Jeff Buck, CC BY-SA 2.0"
+  }
+ ],
+ "lat": 51.5777,
+ "lon": -1.5667,
+ "shape": null,
+ "scale": null,
+ "next": null,
+ "v2": true
+}

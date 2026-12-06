@@ -306,5 +306,16 @@
   "due": "2026-12-06T09:00:00.000Z",
   "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_zhangjiajie_national_forest_park.mp4",
   "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_zhangjiajie_national_forest_park_tiktok.mp4"
+ },
+ "uffington_white_horse": {
+  "no": 29,
+  "services": [
+   "tiktok",
+   "youtube",
+   "instagram"
+  ],
+  "due": "2026-12-07T09:00:00.000Z",
+  "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_uffington_white_horse.mp4",
+  "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_uffington_white_horse_tiktok.mp4"
  }
 }
