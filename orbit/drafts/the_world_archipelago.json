@@ -1,0 +1,149 @@
+{
+ "draft": {
+  "title": "THE WORLD ISLANDS",
+  "feature_km": 6,
+  "hooks": [
+   {
+    "text": "This archipelago mimics a globe and spans six kilometres.",
+    "title": "GLOBE SHAPE"
+   },
+   {
+    "text": "This archipelago mimics a globe and spans six kilometres.",
+    "title": "GLOBE SHAPE"
+   },
+   {
+    "text": "This archipelago mimics a globe and spans six kilometres.",
+    "title": "GLOBE SHAPE"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This archipelago mimics a globe and spans six kilometres.",
+    "overlay": {
+     "type": "rings",
+     "on": "archipelago"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It is The World Islands off Dubai, made of sand and rock.",
+    "overlay": null,
+    "react": null,
+    "photo": {
+     "index": 0,
+     "label": "Aerial view of the islands",
+     "on": "World"
+    }
+   },
+   {
+    "text": "Islands vary between one point four and four point two hectares.",
+    "overlay": {
+     "type": "ruler",
+     "on": "hectares",
+     "label": "6 KM"
+    },
+    "react": null,
+    "photo": {
+     "index": 2,
+     "label": "Island detail",
+     "on": "Islands"
+    }
+   },
+   {
+    "text": "Construction began in two thousand three and halted in two thousand eight.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Three hundred twenty one million cubic metres of sand were moved.",
+    "overlay": {
+     "type": "stamp",
+     "on": "sand",
+     "label": "321 MILLION CUBIC METRES"
+    },
+    "react": {
+     "expr": "surprised",
+     "on": "sand"
+    },
+    "photo": null
+   },
+   {
+    "text": "Only Lebanon Island was developed by two thousand twelve.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The development covers six by nine kilometres, creating roughly two hundred thirty two kilometres of shoreline.",
+    "overlay": {
+     "type": "highlight",
+     "on": "development"
+    },
+    "react": null,
+    "photo": null
+   }
+  ],
+  "question": [
+   "WILL IT",
+   "SURVIVE?"
+  ],
+  "description": "This archipelago mimics a globe and spans six kilometres. It is The World Islands off Dubai, United Arab Emirates.",
+  "hashtags": [
+   "#TheWorldIslands",
+   "#Dubai",
+   "#ArtificialIslands",
+   "#Nakheel",
+   "#Architecture"
+  ],
+  "hook_title": "GLOBE SHAPE",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:The World on 1 May 2007 Pict 1.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/The_World_on_1_May_2007_Pict_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "This is a photo showing some of the islands in The World in Dubai, United Arab Emirates as seen from the air on 1 May 2007.",
+   "credit": "Imre Solt, CC BY-SA 3.0",
+   "file": "photos/the_world_archipelago/p0.jpg"
+  },
+  {
+   "name": "File:The World on 1 May 2007 Pict 2.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/The_World_on_1_May_2007_Pict_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "This is a photo showing some of the islands in The World in Dubai, United Arab Emirates as seen from the air on 1 May 2007. The breakwater can be seen toward th",
+   "credit": "Imre Solt, CC BY-SA 3.0"
+  },
+  {
+   "name": "File:The World on 1 May 2007 Pict 3.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/The_World_on_1_May_2007_Pict_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "This is a photo showing Upernavik, one of the islands in The World in Dubai, United Arab Emirates as seen from the air on 1 May 2007. This is the first island t",
+   "credit": "Imre Solt, CC BY-SA 3.0",
+   "file": "photos/the_world_archipelago/p2.jpg"
+  },
+  {
+   "name": "File:The World on 1 May 2007 Pict 4.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/The_World_on_1_May_2007_Pict_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "This is a photo showing some of the islands in The World in Dubai, United Arab Emirates as seen from the air on 1 May 2007.",
+   "credit": "Imre Solt, CC BY-SA 3.0"
+  },
+  {
+   "name": "File:The World on 1 May 2007 Pict 5.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/The_World_on_1_May_2007_Pict_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "This is a photo showing some of the islands in The World in Dubai, United Arab Emirates as seen from the air on 1 May 2007.",
+   "credit": "Imre Solt, CC BY-SA 3.0"
+  },
+  {
+   "name": "File:The World on 1 May 2007 Pict 6.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/The_World_on_1_May_2007_Pict_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "This is a photo showing some of the islands in The World in Dubai, United Arab Emirates as seen from the air on 1 May 2007. The line running through the center ",
+   "credit": "Imre Solt, CC BY-SA 3.0"
+  }
+ ],
+ "lat": 25.2254,
+ "lon": 55.1647,
+ "shape": null,
+ "scale": null,
+ "next": null,
+ "v2": true
+}

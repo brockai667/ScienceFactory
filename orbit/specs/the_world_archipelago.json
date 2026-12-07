@@ -1,0 +1,152 @@
+{
+ "title": "The World",
+ "coords": "25.2254 N, 55.1647 E",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "music": "cine_616.mp3",
+ "start": {
+  "lat": 25.2254,
+  "lon": 55.1647
+ },
+ "source": "https://en.wikipedia.org/wiki/The_World_(archipelago)",
+ "feature_km": 6.0,
+ "hook": "GLOBE SHAPE",
+ "series_no": 30,
+ "v2": true,
+ "outro": "loop",
+ "tail": 1.4,
+ "fly0": 1.3,
+ "description": "This archipelago mimics a globe and spans six kilometres. It is The World Islands off Dubai, United Arab Emirates. Imagery: Esri, Maxar, Earthstar Geographics. Photo: Imre Solt (CC BY-SA 3.0), Wikimedia Commons. Source: Wikipedia.",
+ "hashtags": [
+  "#theworldislands",
+  "#dubai",
+  "#artificialislands",
+  "#nakheel",
+  "#architecture",
+  "#satellite",
+  "#earthfromspace"
+ ],
+ "beats": [
+  {
+   "text": "This archipelago mimics a globe and spans six kilometres.",
+   "cam": {
+    "lat": 25.2254,
+    "lon": 55.1647,
+    "z": 13.32
+   },
+   "rings": {
+    "lat": 25.2254,
+    "lon": 55.1647,
+    "km": [
+     3.6
+    ],
+    "on": "archipelago"
+   }
+  },
+  {
+   "text": "It is The World Islands off Dubai, made of sand and rock.",
+   "cam": {
+    "lat": 25.22388,
+    "lon": 55.16639,
+    "z": 14.12
+   },
+   "photo": {
+    "file": "photos/the_world_archipelago/p0.jpg",
+    "label": "AERIAL VIEW OF",
+    "credit": "Imre Solt, CC BY-SA 3.0",
+    "on": "World",
+    "dur": 2.4
+   }
+  },
+  {
+   "text": "Islands vary between one point four and four point two hectares.",
+   "cam": {
+    "lat": 25.22702,
+    "lon": 55.1647,
+    "z": 13.92
+   },
+   "ruler": {
+    "lat": 25.2254,
+    "lon": 55.1647,
+    "km": 6.0,
+    "label": "6 KM",
+    "on": "hectares"
+   },
+   "photo": {
+    "file": "photos/the_world_archipelago/p2.jpg",
+    "label": "ISLAND DETAIL",
+    "credit": "Imre Solt, CC BY-SA 3.0",
+    "on": "Islands",
+    "dur": 2.4
+   }
+  },
+  {
+   "text": "Construction began in two thousand three and halted in two thousand eight.",
+   "cam": {
+    "lat": 25.2344,
+    "lon": 55.15475,
+    "z": 14.32
+   },
+   "fx": [
+    {
+     "kind": "scan",
+     "on": null,
+     "fallback": true
+    }
+   ]
+  },
+  {
+   "text": "Three hundred twenty one million cubic metres of sand were moved.",
+   "cam": {
+    "lat": 25.2254,
+    "lon": 55.17582,
+    "z": 15.52
+   },
+   "stamp": {
+    "label": "321 MILLION CUBIC METRES",
+    "on": "sand"
+   },
+   "react": {
+    "expr": "surprised",
+    "on": "sand",
+    "dur": 1.3
+   }
+  },
+  {
+   "text": "Only Lebanon Island was developed by two thousand twelve.",
+   "cam": {
+    "lat": 25.23199,
+    "lon": 55.17199,
+    "z": 15.12
+   },
+   "fx": [
+    {
+     "kind": "pulse",
+     "on": null,
+     "fallback": true
+    }
+   ]
+  },
+  {
+   "text": "The development covers six by nine kilometres, creating roughly two hundred thirty two kilometres of shoreline.",
+   "cam": {
+    "lat": 25.2254,
+    "lon": 55.1647,
+    "z": 13.72
+   },
+   "moves": [
+    {
+     "lat": 25.2254,
+     "lon": 55.1647,
+     "z": 12.72,
+     "on": "kilometres",
+     "dur": 1.5
+    }
+   ],
+   "highlight": {
+    "on": "development"
+   }
+  }
+ ],
+ "shape": null
+}

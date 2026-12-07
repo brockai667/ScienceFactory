@@ -354,35 +354,40 @@
   "title": "Cerne Abbas Giant",
   "lat": 50.813676,
   "lon": -2.4747,
-  "status": "todo"
+  "status": "skip",
+  "why": "1/5 z orbitu (model: Plain fields, giant not visible.)"
  },
  {
   "slug": "atacama_giant",
   "title": "Atacama Giant",
   "lat": -19.94888889,
   "lon": -69.63305556,
-  "status": "todo"
+  "status": "skip",
+  "why": "1/5 z orbitu (model: Plain desert terrain, no visible geoglyph.)"
  },
  {
   "slug": "sajama_lines",
   "title": "Sajama Lines",
   "lat": -18.277,
   "lon": -68.692,
-  "status": "todo"
+  "status": "skip",
+  "why": "1/5 z orbitu (model: Feature too small to see at this scale)"
  },
  {
   "slug": "blythe_intaglios",
   "title": "Blythe Intaglios",
   "lat": 33.80027778,
   "lon": -114.53833333,
-  "status": "todo"
+  "status": "skip",
+  "why": "0.052 km, zo satelitu len bodka"
  },
  {
   "slug": "great_wall_of_china",
   "title": "Great Wall of China",
   "lat": 40.43138889,
   "lon": 116.56444444,
-  "status": "todo"
+  "status": "skip",
+  "why": "1/5 z orbitu (model: Too small to see at this scale.)"
  },
  {
   "slug": "palm_jumeirah",
@@ -394,9 +399,11 @@
  {
   "slug": "the_world_archipelago",
   "title": "The World (archipelago)",
-  "lat": 25.21666667,
-  "lon": 55.16666667,
-  "status": "todo"
+  "lat": 25.2254,
+  "lon": 55.1647,
+  "status": "done",
+  "located": true,
+  "no": 30
  },
  {
   "slug": "baikonur_cosmodrome",
