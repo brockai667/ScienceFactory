@@ -410,14 +410,17 @@
   "title": "Baikonur Cosmodrome",
   "lat": 45.965,
   "lon": 63.305,
-  "status": "todo"
+  "status": "skip",
+  "why": "2/5 z orbitu (model: Faint lines, mostly plain steppe terrain)"
  },
  {
   "slug": "diego_garcia",
   "title": "Diego Garcia",
-  "lat": -7.31333333,
-  "lon": 72.41111111,
-  "status": "todo"
+  "lat": -7.3385,
+  "lon": 72.4242,
+  "status": "done",
+  "located": true,
+  "no": 31
  },
  {
   "slug": "kerguelen_islands",

@@ -1,0 +1,145 @@
+{
+ "title": "Diego Garcia",
+ "coords": "7.3385 S, 72.4242 E",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "music": "cine_616.mp3",
+ "start": {
+  "lat": -7.3385,
+  "lon": 72.4242
+ },
+ "source": "https://en.wikipedia.org/wiki/Diego_Garcia",
+ "feature_km": 64.0,
+ "hook": "MILITARY HUB",
+ "series_no": 31,
+ "v2": true,
+ "outro": "loop",
+ "outro_text": [
+  "WILL THEY",
+  "STAY HERE?"
+ ],
+ "tail": 1.4,
+ "fly0": 1.3,
+ "description": "This atoll stretches sixty four kilometres, longer than any other. Diego Garcia is a coral atoll in the Indian Ocean administered by the United Kingdom. Will they stay here? Imagery: Esri, Maxar, Earthstar Geographics. Photo: U.S. Navy photo by Seaman Jordan Steis, Wikimedia Commons. Source: Wikipedia.",
+ "hashtags": [
+  "#diegogarcia",
+  "#britishindianoceanterritory",
+  "#militarybase",
+  "#chagosarchipelago",
+  "#strategicisland",
+  "#satellite",
+  "#earthfromspace"
+ ],
+ "beats": [
+  {
+   "text": "This atoll hosts a joint British American base for thousands of personnel.",
+   "cam": {
+    "lat": -7.3385,
+    "lon": 72.4242,
+    "z": 10.03
+   },
+   "rings": {
+    "lat": -7.3385,
+    "lon": 72.4242,
+    "km": [
+     38.4
+    ],
+    "on": "atoll"
+   }
+  },
+  {
+   "text": "It is Diego Garcia, a coral atoll in the Indian Ocean, under British administration.",
+   "cam": {
+    "lat": -7.3615,
+    "lon": 72.4242,
+    "z": 10.83
+   },
+   "photo": {
+    "file": "photos/diego_garcia/p1.jpg",
+    "label": "BASE PHOTO",
+    "credit": "U.S. Navy photo by Seaman Jordan Steis",
+    "on": "Diego",
+    "dur": 2.4
+   }
+  },
+  {
+   "text": "Its lagoon covers about one hundred twenty four square kilometres.",
+   "cam": {
+    "lat": -7.28197,
+    "lon": 72.4812,
+    "z": 12.23
+   },
+   "stamp": {
+    "label": "124 SQUARE KILOMETRES",
+    "on": "lagoon"
+   },
+   "fx": [
+    {
+     "kind": "zoom_ruler_ticks",
+     "on": "kilometres"
+    }
+   ]
+  },
+  {
+   "text": "A joint British American base holds about two thousand staff.",
+   "cam": {
+    "lat": -7.39318,
+    "lon": 72.36907,
+    "z": 11.03
+   },
+   "stamp": {
+    "label": "2,000 STAFF",
+    "on": "two"
+   }
+  },
+  {
+   "text": "In nineteen seventy one the island was emptied of its people.",
+   "cam": {
+    "lat": -7.41187,
+    "lon": 72.49817,
+    "z": 11.43
+   },
+   "fx": [
+    {
+     "kind": "scan",
+     "on": null,
+     "fallback": true
+    }
+   ],
+   "react": {
+    "expr": "surprised",
+    "on": "nineteen",
+    "dur": 1.3
+   }
+  },
+  {
+   "text": "In March two thousand twenty six two Iranian missiles missed.",
+   "cam": {
+    "lat": -7.3385,
+    "lon": 72.44159,
+    "z": 10.63
+   },
+   "highlight": {
+    "on": "missed"
+   }
+  },
+  {
+   "text": "It stays a strategic military hub.",
+   "cam": {
+    "lat": -7.3385,
+    "lon": 72.4242,
+    "z": 10.43
+   },
+   "moves": [
+    {
+     "lat": -7.3385,
+     "lon": 72.4242,
+     "z": 9.43,
+     "on": "strategic",
+     "dur": 1.5
+    }
+   ]
+  }
+ ],
+ "shape": null
+}

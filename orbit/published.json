@@ -328,5 +328,16 @@
   "due": "2026-12-08T09:00:00.000Z",
   "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_the_world_archipelago.mp4",
   "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_the_world_archipelago_tiktok.mp4"
+ },
+ "diego_garcia": {
+  "no": 31,
+  "services": [
+   "tiktok",
+   "youtube",
+   "instagram"
+  ],
+  "due": "2026-12-09T09:00:00.000Z",
+  "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_diego_garcia.mp4",
+  "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_diego_garcia_tiktok.mp4"
  }
 }

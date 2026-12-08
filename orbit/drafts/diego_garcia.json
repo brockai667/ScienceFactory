@@ -1,0 +1,231 @@
+{
+ "draft": {
+  "title": "Diego Garcia",
+  "feature_km": 64,
+  "hooks": [
+   {
+    "text": "This atoll stretches sixty four kilometres, longer than any other.",
+    "title": "LONGEST ATOLL"
+   },
+   {
+    "text": "This atoll hosts a joint British American base for thousands of personnel.",
+    "title": "MILITARY HUB"
+   },
+   {
+    "text": "This atoll was once home to a displaced community of Chagossians.",
+    "title": "DISPLACED PEOPLE"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This atoll hosts a joint British American base for thousands of personnel.",
+    "overlay": {
+     "type": "rings",
+     "on": "atoll"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It is Diego Garcia, a coral atoll in the Indian Ocean, under British administration.",
+    "overlay": null,
+    "react": null,
+    "photo": {
+     "index": 1,
+     "label": "BASE PHOTO",
+     "on": "Diego"
+    }
+   },
+   {
+    "text": "Its lagoon covers about one hundred twenty four square kilometres.",
+    "overlay": {
+     "type": "stamp",
+     "on": "lagoon",
+     "label": "124 SQUARE KILOMETRES"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "A joint British American base holds about two thousand staff.",
+    "overlay": {
+     "type": "stamp",
+     "on": "two",
+     "label": "2,000 STAFF"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "In nineteen seventy one the island was emptied of its people.",
+    "overlay": null,
+    "react": {
+     "expr": "surprised",
+     "on": "nineteen"
+    },
+    "photo": null
+   },
+   {
+    "text": "In March two thousand twenty six two Iranian missiles missed.",
+    "overlay": {
+     "type": "highlight",
+     "on": "missed"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It stays a strategic military hub.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "question": [
+   "WILL THEY",
+   "STAY HERE?"
+  ],
+  "description": "This atoll stretches sixty four kilometres, longer than any other. Diego Garcia is a coral atoll in the Indian Ocean administered by the United Kingdom.",
+  "hashtags": [
+   "#DiegoGarcia",
+   "#BritishIndianOceanTerritory",
+   "#MilitaryBase",
+   "#ChagosArchipelago",
+   "#StrategicIsland"
+  ],
+  "hook_title": "MILITARY HUB",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Diego Damían García (2011).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Diego_Dam%C3%ADan_Garc%C3%ADa_%282011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "Diego García, Argentine basketballer.",
+   "credit": "AlValladolid, CC BY-SA 4.0"
+  },
+  {
+   "name": "File:Captain's Cup Event at U S Naval Support Facility Diego Garcia (8172763).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Captain%27s_Cup_Event_at_U_S_Naval_Support_Facility_Diego_Garcia_%288172763%29.jpg/1920px-Captain%27s_Cup_Event_at_U_S_Naval_Support_Facility_Diego_Garcia_%288172763%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "DIEGO GARCIA, British Indian Ocean Territory – Sailors assigned to the security department at U.S. Naval Support Facility Diego Garcia pose for a group photo af",
+   "credit": "U.S. Navy photo by Seaman Jordan Steis",
+   "file": "photos/diego_garcia/p1.jpg"
+  },
+  {
+   "name": "File:Captain's Cup Event at U S Naval Support Facility Diego Garcia (8172764).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Captain%27s_Cup_Event_at_U_S_Naval_Support_Facility_Diego_Garcia_%288172764%29.jpg/1920px-Captain%27s_Cup_Event_at_U_S_Naval_Support_Facility_Diego_Garcia_%288172764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "DIEGO GARCIA, British Indian Ocean Territory – Sailors assigned to U.S. Navy Support Facility Diego Garcia and tenant commands participate in a Captain’s Cup ev",
+   "credit": "U.S. Navy photo by Seaman Jordan Steis"
+  },
+  {
+   "name": "File:Captain's Cup Event at U S Naval Support Facility Diego Garcia (8172766).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Captain%27s_Cup_Event_at_U_S_Naval_Support_Facility_Diego_Garcia_%288172766%29.jpg/1920px-Captain%27s_Cup_Event_at_U_S_Naval_Support_Facility_Diego_Garcia_%288172766%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "DIEGO GARCIA, British Indian Ocean Territory – Chief Warrant Officer Frank Jimenezmedina, assigned to U.S. Navy Support Facility Diego Garcia, participates in a",
+   "credit": "U.S. Navy photo by Seaman Jordan Steis"
+  },
+  {
+   "name": "File:Captain's Cup Event at U S Naval Support Facility Diego Garcia (8172767).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Captain%27s_Cup_Event_at_U_S_Naval_Support_Facility_Diego_Garcia_%288172767%29.jpg/1920px-Captain%27s_Cup_Event_at_U_S_Naval_Support_Facility_Diego_Garcia_%288172767%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "DIEGO GARCIA, British Indian Ocean Territory – Engineman 1st Class JaDarian Ficklin, assigned to U.S. Navy Support Facility Diego Garcia, participates in a Capt",
+   "credit": "U.S. Navy photo by Seaman Jordan Steis"
+  },
+  {
+   "name": "File:Captain's Cup Event at U S Naval Support Facility Diego Garcia (8093854).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Captain%27s_Cup_Event_at_U_S_Naval_Support_Facility_Diego_Garcia_%288093854%29.jpg/1920px-Captain%27s_Cup_Event_at_U_S_Naval_Support_Facility_Diego_Garcia_%288093854%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "DIEGO GARCIA, British Indian Ocean Territory – Aviation Ordnanceman 3rd Class Seth Marsh, assigned to Navy Munitions Command Diego Garcia, participates in a Cap",
+   "credit": "U.S. Navy photo by Seaman Jordan Steis"
+  }
+ ],
+ "lat": -7.3385,
+ "lon": 72.4242,
+ "shape": null,
+ "scale": {
+  "city": {
+   "name": "WASHINGTON D.C.",
+   "area_km2": 176.3,
+   "span_km": 22.6,
+   "poly_km": [
+    [
+     -6.274,
+     6.483
+    ],
+    [
+     -4.368,
+     3.614
+    ],
+    [
+     -1.848,
+     2.723
+    ],
+    [
+     -1.013,
+     0.543
+    ],
+    [
+     -0.227,
+     -0.474
+    ],
+    [
+     0.154,
+     -0.019
+    ],
+    [
+     0.7,
+     -0.711
+    ],
+    [
+     0.83,
+     -1.256
+    ],
+    [
+     0.425,
+     -1.349
+    ],
+    [
+     0.805,
+     -1.363
+    ],
+    [
+     1.421,
+     -2.87
+    ],
+    [
+     1.115,
+     -3.944
+    ],
+    [
+     0.094,
+     -3.817
+    ],
+    [
+     0.383,
+     -4.923
+    ],
+    [
+     0.825,
+     -5.012
+    ],
+    [
+     0.733,
+     -9.298
+    ],
+    [
+     11.962,
+     1.895
+    ],
+    [
+     0.557,
+     13.296
+    ],
+    [
+     -6.274,
+     6.483
+    ]
+   ]
+  },
+  "say": "Washington D.C.",
+  "on": "Washington",
+  "fact": "Washington D.C. would fit inside it, and it is about three times as wide as Washington D.C."
+ },
+ "next": null,
+ "v2": true
+}
