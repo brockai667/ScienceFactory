@@ -425,9 +425,11 @@
  {
   "slug": "kerguelen_islands",
   "title": "Kerguelen Islands",
-  "lat": -49.25,
-  "lon": 69.15,
-  "status": "todo"
+  "lat": -49.2353,
+  "lon": 69.3382,
+  "status": "done",
+  "located": true,
+  "no": 32
  },
  {
   "slug": "tristan_da_cunha",
