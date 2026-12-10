@@ -1,0 +1,158 @@
+{
+ "title": "Tristan da Cunha",
+ "coords": "37.1150 S, 12.2850 W",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "music": "cine_616.mp3",
+ "start": {
+  "lat": -37.115,
+  "lon": -12.285
+ },
+ "source": "https://en.wikipedia.org/wiki/Tristan_da_Cunha",
+ "feature_km": 11.0,
+ "hook": "11 KILOMETRES",
+ "series_no": 33,
+ "v2": true,
+ "outro": "loop",
+ "outro_text": [
+  "WOULD YOU",
+  "VISIT HERE?"
+ ],
+ "tail": 1.4,
+ "fly0": 1.3,
+ "description": "This island is only eleven kilometres across yet holds the world’s most remote permanent community. Tristan da Cunha is a volcanic island in the South Atlantic belonging to the United Kingdom. Would you visit here? Imagery: Esri, Maxar, Earthstar Geographics. Photo: NASA ASTER volcano archive jpl, Wikimedia Commons. Source: Wikipedia.",
+ "hashtags": [
+  "#tristandacunha",
+  "#sainthelena",
+  "#remote",
+  "#volcano",
+  "#southatlantic",
+  "#satellite",
+  "#earthfromspace"
+ ],
+ "beats": [
+  {
+   "text": "This island stretches just eleven kilometres yet hosts the world's most remote community.",
+   "cam": {
+    "lat": -37.115,
+    "lon": -12.285,
+    "z": 12.26
+   },
+   "rings": {
+    "lat": -37.115,
+    "lon": -12.285,
+    "km": [
+     6.6
+    ],
+    "on": "island"
+   }
+  },
+  {
+   "text": "It is Tristan da Cunha, a volcanic island in the South Atlantic belonging to Saint Helena.",
+   "cam": {
+    "lat": -37.11221,
+    "lon": -12.2815,
+    "z": 13.06
+   },
+   "fx": [
+    {
+     "kind": "lava_glow",
+     "on": "volcanic"
+    }
+   ],
+   "photo": {
+    "file": "photos/tristan_da_cunha/p0.jpg",
+    "label": "NASA TERRA ASTER",
+    "credit": "NASA ASTER volcano archive jpl",
+    "on": "Tristan",
+    "dur": 2.4
+   }
+  },
+  {
+   "text": "It covers about ninety eight square kilometres.",
+   "cam": {
+    "lat": -37.12671,
+    "lon": -12.27032,
+    "z": 13.66
+   },
+   "stamp": {
+    "label": "98 SQ KM",
+    "on": "ninety"
+   }
+  },
+  {
+   "text": "Only two hundred twenty two residents call it home.",
+   "cam": {
+    "lat": -37.115,
+    "lon": -12.31737,
+    "z": 14.06
+   },
+   "stamp": {
+    "label": "222 RESIDENTS",
+    "on": "two"
+   },
+   "fx": [
+    {
+     "kind": "speech",
+     "on": "call"
+    }
+   ]
+  },
+  {
+   "text": "No airstrip exists; ships arrive after a six-day ride from Cape Town.",
+   "cam": {
+    "lat": -37.13896,
+    "lon": -12.285,
+    "z": 14.46
+   },
+   "fx": [
+    {
+     "kind": "scan",
+     "on": null,
+     "fallback": true
+    }
+   ],
+   "react": {
+    "expr": "surprised",
+    "on": "six‑day",
+    "dur": 1.3
+   }
+  },
+  {
+   "text": "Gough Island hosts a South African weather station.",
+   "cam": {
+    "lat": -37.09704,
+    "lon": -12.30752,
+    "z": 13.26
+   },
+   "fx": [
+    {
+     "kind": "pulse",
+     "on": null,
+     "fallback": true
+    }
+   ]
+  },
+  {
+   "text": "It is the most remote inhabited place on Earth.",
+   "cam": {
+    "lat": -37.115,
+    "lon": -12.285,
+    "z": 12.66
+   },
+   "moves": [
+    {
+     "lat": -37.115,
+     "lon": -12.285,
+     "z": 11.66,
+     "on": "inhabited",
+     "dur": 1.5
+    }
+   ],
+   "highlight": {
+    "on": "remote"
+   }
+  }
+ ],
+ "shape": null
+}

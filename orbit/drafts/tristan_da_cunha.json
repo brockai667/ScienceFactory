@@ -1,0 +1,195 @@
+{
+ "draft": {
+  "title": "TRISTAN DA CUNHA",
+  "feature_km": 11,
+  "hooks": [
+   {
+    "text": "This island is only eleven kilometres across yet holds the world’s most remote permanent community.",
+    "title": "MOST REMOTE ISLAND"
+   },
+   {
+    "text": "This island stretches just eleven kilometres yet hosts the world’s most remote community.",
+    "title": "ELEVEN KILOMETRES"
+   },
+   {
+    "text": "This island has no airstrip, making it reachable only by a six‑day sea journey.",
+    "title": "NO AIRSTRIP"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This island stretches just eleven kilometres yet hosts the world's most remote community.",
+    "overlay": {
+     "type": "rings",
+     "on": "island"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It is Tristan da Cunha, a volcanic island in the South Atlantic belonging to Saint Helena.",
+    "overlay": null,
+    "react": null,
+    "photo": {
+     "index": 0,
+     "label": "NASA Terra ASTER",
+     "on": "Tristan"
+    }
+   },
+   {
+    "text": "It covers about ninety eight square kilometres.",
+    "overlay": {
+     "type": "stamp",
+     "on": "ninety",
+     "label": "98 SQ KM"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Only two hundred twenty two residents call it home.",
+    "overlay": {
+     "type": "stamp",
+     "on": "two",
+     "label": "222 RESIDENTS"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "No airstrip exists; ships arrive after a six-day ride from Cape Town.",
+    "overlay": null,
+    "react": {
+     "expr": "surprised",
+     "on": "six‑day"
+    },
+    "photo": null
+   },
+   {
+    "text": "Gough Island hosts a South African weather station.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It is the most remote inhabited place on Earth.",
+    "overlay": {
+     "type": "highlight",
+     "on": "remote"
+    },
+    "react": null,
+    "photo": null
+   }
+  ],
+  "question": [
+   "WOULD YOU",
+   "VISIT HERE?"
+  ],
+  "description": "This island is only eleven kilometres across yet holds the world’s most remote permanent community. Tristan da Cunha is a volcanic island in the South Atlantic belonging to the United Kingdom.",
+  "hashtags": [
+   "#TristanDaCunha",
+   "#SaintHelena",
+   "#Remote",
+   "#Volcano",
+   "#SouthAtlantic"
+  ],
+  "hook_title": "ELEVEN KILOMETRES",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Tristan da Cunha ASTER.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Tristan_da_Cunha_ASTER.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "NASA Terra ASTER image of Tristan da Cunha Island, South Atlantic Ocean",
+   "credit": "NASA ASTER volcano archive jpl",
+   "file": "photos/tristan_da_cunha/p0.jpg"
+  },
+  {
+   "name": "File:The Main Settlement on Tristan da Cunha - Flickr - The Official CTBTO Photostream.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/The_Main_Settlement_on_Tristan_da_Cunha_-_Flickr_-_The_Official_CTBTO_Photostream.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "The main settlement on Tristan da Cunha. The remote island hosts hydroacoustic station HA09, infrasound station IS49 and radionuclide station RN68. Copyright CT",
+   "credit": "The Official CTBTO Photostream, CC BY 2.0"
+  },
+  {
+   "name": "File:Tristan da Cunha, British overseas territory-20March2012.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Tristan_da_Cunha%2C_British_overseas_territory-20March2012.jpg/1920px-Tristan_da_Cunha%2C_British_overseas_territory-20March2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Tristan da Cunha in the British overseas territory of Saint Helena, Ascension and Tristan da Cunha.",
+   "credit": "Brian Gratwicke from DC, USA, CC BY 2.0"
+  },
+  {
+   "name": "File:View on Tristan da Cunha.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/View_on_Tristan_da_Cunha.jpg/1920px-View_on_Tristan_da_Cunha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Tristan da Cunha Afternoon light (Panorama)",
+   "credit": "Brian Gratwicke from DC, USA, CC BY 2.0"
+  },
+  {
+   "name": "File:Tristan Da Cunha (249833017).jpeg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Tristan_Da_Cunha_%28249833017%29.jpeg/1920px-Tristan_Da_Cunha_%28249833017%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "500px provided description: Tristan Da Cunha [#sea ,#water ,#island ,#hill ,#lava ,#dramatic sky ,#mountain peak ,#mountain range ,#Tristan da Cunha]",
+   "credit": "Yagerq, CC0"
+  },
+  {
+   "name": "File:Tristan Da Cunha Entry Stamp.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Tristan_Da_Cunha_Entry_Stamp.jpg/1920px-Tristan_Da_Cunha_Entry_Stamp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Tristan Da Cunha Passport Entry Stamp",
+   "credit": "Epsmembers, CC BY-SA 4.0"
+  }
+ ],
+ "lat": -37.115,
+ "lon": -12.285,
+ "shape": null,
+ "scale": {
+  "city": {
+   "name": "CENTRAL PARK",
+   "area_km2": 3.4,
+   "span_km": 3.9,
+   "poly_km": [
+    [
+     -1.139,
+     -1.209
+    ],
+    [
+     -1.121,
+     -1.271
+    ],
+    [
+     -0.494,
+     -1.619
+    ],
+    [
+     -0.447,
+     -1.566
+    ],
+    [
+     -0.401,
+     -1.584
+    ],
+    [
+     1.541,
+     1.902
+    ],
+    [
+     1.528,
+     1.945
+    ],
+    [
+     0.861,
+     2.313
+    ],
+    [
+     0.812,
+     2.297
+    ],
+    [
+     -1.139,
+     -1.209
+    ]
+   ]
+  },
+  "say": "Central Park",
+  "on": "Central",
+  "fact": "Central Park would fit inside it, and it is about three times as wide as Central Park"
+ },
+ "next": null,
+ "v2": true
+}

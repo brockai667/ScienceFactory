@@ -436,7 +436,9 @@
   "title": "Tristan da Cunha",
   "lat": -37.115,
   "lon": -12.285,
-  "status": "todo"
+  "status": "done",
+  "located": true,
+  "no": 33
  },
  {
   "slug": "bouvet_island",
