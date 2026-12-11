@@ -1,0 +1,277 @@
+{
+ "draft": {
+  "title": "MOST REMOTE",
+  "feature_km": 49,
+  "hooks": [
+   {
+    "text": "This island is the world's most remote landmass.",
+    "title": "MOST REMOTE"
+   },
+   {
+    "text": "This island is covered by ninety three percent ice.",
+    "title": "ICE COVER"
+   },
+   {
+    "text": "This island holds an ice‑filled volcanic crater.",
+    "title": "ICE CRATER"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This island holds an ice-filled volcanic crater.",
+    "overlay": {
+     "type": "rings",
+     "on": "island"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It is Bouvet Island, a Norwegian nature reserve in the South Atlantic.",
+    "overlay": null,
+    "react": null,
+    "photo": {
+     "index": 2,
+     "label": "SATELLITE VIEW",
+     "on": "Bouvet"
+    }
+   },
+   {
+    "text": "Ninety three percent of its forty nine square kilometers is covered by ice.",
+    "overlay": {
+     "type": "highlight",
+     "on": "ice"
+    },
+    "react": {
+     "expr": "surprised",
+     "on": "kilometers"
+    },
+    "photo": null
+   },
+   {
+    "text": "The centre of the island is an ice-filled crater of an inactive volcano.",
+    "overlay": {
+     "type": "stamp",
+     "on": "crater",
+     "label": "INACTIVE VOLCANO"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "In nineteen seventy one it became a protected nature reserve.",
+    "overlay": {
+     "type": "stamp",
+     "on": "nineteen",
+     "label": "NATURE RESERVE"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Nyrøysa, created by a rockslide in the late nineteen fiftys, is the only easy place to land.",
+    "overlay": {
+     "type": "stamp",
+     "on": "Nyrøysa",
+     "label": "EASY LANDING"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It remains uninhabited and protected as a nature reserve.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "question": [
+   "WOULD YOU",
+   "SET FOOT?"
+  ],
+  "description": "This island is the world's most remote landmass. Bouvet Island belongs to Norway and lies in the South Atlantic.",
+  "hashtags": [
+   "#BouvetIsland",
+   "#Norway",
+   "#RemoteIsland",
+   "#Volcano",
+   "#Glacier"
+  ],
+  "hook_title": "ICE CRATER",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Bouvet aerial photo.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bouvet_aerial_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "NASA astronaut image of Bouvet Island in the Southern Atlantic Ocean",
+   "credit": "NASA"
+  },
+  {
+   "name": "File:Bouvet island 0.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Bouvet_island_0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "Bouvet Island, southeast side, as seen at sunrise, eight miles distant. Black and white photograph coloured by hand. Photo taken on the German Valdivia expediti",
+   "credit": "Carl Chun"
+  },
+  {
+   "name": "File:Bouvet-Island.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Bouvet-Island.jpg/1920px-Bouvet-Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Satellite image of Bouvet Island.",
+   "credit": "Image Science and Analysis Laboratory, N",
+   "file": "photos/bouvet_island/p2.jpg"
+  },
+  {
+   "name": "File:Bouvet Island ISS017-E-16161 no text.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Bouvet_Island_ISS017-E-16161_no_text.JPG/1920px-Bouvet_Island_ISS017-E-16161_no_text.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Bouvet Island. \"Image courtesy of the Image Science & Analysis Laboratory, NASA Johnson Space Center.\" We recommend that the caption for any photograph publishe",
+   "credit": "International Space Station crew"
+  },
+  {
+   "name": "File:Bouvet Island 1898.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Bouvet_Island_1898.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "West coast of Bouvet Island with south coast in background",
+   "credit": "Carl Chun"
+  },
+  {
+   "name": "File:Antarctica, Bouvet Island, discovery map 1739.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Antarctica%2C_Bouvet_Island%2C_discovery_map_1739.jpg/1920px-Antarctica%2C_Bouvet_Island%2C_discovery_map_1739.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Map of the expedition of Jean-Baptiste Bouvet de Lozier, during which he discovered Bouvet Island in 1739. This map was made immediately after his return (same ",
+   "credit": "Buache, Philippe (1700-1773, cartographe"
+  }
+ ],
+ "lat": -54.42,
+ "lon": 3.3596,
+ "shape": [
+  [
+   -54.406,
+   2.93455
+  ],
+  [
+   -54.46,
+   2.93994
+  ],
+  [
+   -54.494,
+   2.95272
+  ],
+  [
+   -54.534,
+   2.98283
+  ],
+  [
+   -54.566,
+   3.02223
+  ],
+  [
+   -54.607,
+   3.08999
+  ],
+  [
+   -54.632,
+   3.15475
+  ],
+  [
+   -54.648,
+   3.22807
+  ],
+  [
+   -54.654,
+   3.30765
+  ],
+  [
+   -54.639,
+   3.51036
+  ],
+  [
+   -54.622,
+   3.58066
+  ],
+  [
+   -54.599,
+   3.63773
+  ],
+  [
+   -54.56,
+   3.69846
+  ],
+  [
+   -54.521,
+   3.73828
+  ],
+  [
+   -54.469,
+   3.76991
+  ],
+  [
+   -54.423,
+   3.77911
+  ],
+  [
+   -54.383,
+   3.77235
+  ],
+  [
+   -54.335,
+   3.74679
+  ],
+  [
+   -54.284,
+   3.69676
+  ],
+  [
+   -54.253,
+   3.65288
+  ],
+  [
+   -54.228,
+   3.60004
+  ],
+  [
+   -54.21,
+   3.54165
+  ],
+  [
+   -54.194,
+   3.46244
+  ],
+  [
+   -54.187,
+   3.37611
+  ],
+  [
+   -54.19,
+   3.29226
+  ],
+  [
+   -54.206,
+   3.17785
+  ],
+  [
+   -54.222,
+   3.11358
+  ],
+  [
+   -54.246,
+   3.0547
+  ],
+  [
+   -54.281,
+   3.00011
+  ],
+  [
+   -54.318,
+   2.96427
+  ],
+  [
+   -54.36,
+   2.94211
+  ],
+  [
+   -54.406,
+   2.93455
+  ]
+ ],
+ "scale": null,
+ "next": null,
+ "v2": true
+}

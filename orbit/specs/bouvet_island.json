@@ -1,0 +1,267 @@
+{
+ "title": "Bouvet Island",
+ "coords": "54.4200 S, 3.3596 E",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "music": "cine_616.mp3",
+ "start": {
+  "lat": -54.42,
+  "lon": 3.3596
+ },
+ "source": "https://en.wikipedia.org/wiki/Bouvet_Island",
+ "feature_km": 49.0,
+ "hook": "ICE CRATER",
+ "series_no": 34,
+ "v2": true,
+ "outro": "loop",
+ "tail": 1.4,
+ "fly0": 1.3,
+ "description": "This island is the world's most remote landmass. Bouvet Island belongs to Norway and lies in the South Atlantic. Imagery: Esri, Maxar, Earthstar Geographics. Photo: Image Science and Analysis Laboratory, N, Wikimedia Commons. Source: Wikipedia.",
+ "hashtags": [
+  "#bouvetisland",
+  "#norway",
+  "#remoteisland",
+  "#volcano",
+  "#glacier",
+  "#satellite",
+  "#earthfromspace"
+ ],
+ "beats": [
+  {
+   "text": "This island holds an ice-filled volcanic crater.",
+   "cam": {
+    "lat": -54.42,
+    "lon": 3.3596,
+    "z": 9.65
+   },
+   "rings": {
+    "lat": -54.42,
+    "lon": 3.3596,
+    "km": [
+     29.4
+    ],
+    "on": "island"
+   }
+  },
+  {
+   "text": "It is Bouvet Island, a Norwegian nature reserve in the South Atlantic.",
+   "cam": {
+    "lat": -54.40755,
+    "lon": 3.3382,
+    "z": 10.45
+   },
+   "fx": [
+    {
+     "kind": "compass_spin",
+     "on": "south"
+    }
+   ],
+   "photo": {
+    "file": "photos/bouvet_island/p2.jpg",
+    "label": "SATELLITE VIEW",
+    "credit": "Image Science and Analysis Laboratory, N",
+    "on": "Bouvet",
+    "dur": 2.4
+   }
+  },
+  {
+   "text": "Ninety three percent of its forty nine square kilometers is covered by ice.",
+   "cam": {
+    "lat": -54.42934,
+    "lon": 3.37565,
+    "z": 10.25
+   },
+   "highlight": {
+    "on": "ice"
+   },
+   "react": {
+    "expr": "surprised",
+    "on": "kilometers",
+    "dur": 1.3
+   }
+  },
+  {
+   "text": "The centre of the island is an ice-filled crater of an inactive volcano.",
+   "cam": {
+    "lat": -54.42,
+    "lon": 3.50049,
+    "z": 11.85
+   },
+   "stamp": {
+    "label": "INACTIVE VOLCANO",
+    "on": "crater"
+   }
+  },
+  {
+   "text": "In nineteen seventy one it became a protected nature reserve.",
+   "cam": {
+    "lat": -54.33632,
+    "lon": 3.50342,
+    "z": 11.45
+   },
+   "stamp": {
+    "label": "NATURE RESERVE",
+    "on": "nineteen"
+   }
+  },
+  {
+   "text": "Nyrøysa, created by a rockslide in the late nineteen fiftys, is the only easy place to land.",
+   "cam": {
+    "lat": -54.42,
+    "lon": 3.26639,
+    "z": 11.05
+   },
+   "stamp": {
+    "label": "EASY LANDING",
+    "on": "Nyrøysa"
+   }
+  },
+  {
+   "text": "It remains uninhabited and protected as a nature reserve.",
+   "cam": {
+    "lat": -54.42,
+    "lon": 3.3596,
+    "z": 10.05
+   },
+   "moves": [
+    {
+     "lat": -54.42,
+     "lon": 3.3596,
+     "z": 9.05,
+     "on": "protected",
+     "dur": 1.5
+    }
+   ]
+  }
+ ],
+ "shape": [
+  [
+   -54.406,
+   2.93455
+  ],
+  [
+   -54.46,
+   2.93994
+  ],
+  [
+   -54.494,
+   2.95272
+  ],
+  [
+   -54.534,
+   2.98283
+  ],
+  [
+   -54.566,
+   3.02223
+  ],
+  [
+   -54.607,
+   3.08999
+  ],
+  [
+   -54.632,
+   3.15475
+  ],
+  [
+   -54.648,
+   3.22807
+  ],
+  [
+   -54.654,
+   3.30765
+  ],
+  [
+   -54.639,
+   3.51036
+  ],
+  [
+   -54.622,
+   3.58066
+  ],
+  [
+   -54.599,
+   3.63773
+  ],
+  [
+   -54.56,
+   3.69846
+  ],
+  [
+   -54.521,
+   3.73828
+  ],
+  [
+   -54.469,
+   3.76991
+  ],
+  [
+   -54.423,
+   3.77911
+  ],
+  [
+   -54.383,
+   3.77235
+  ],
+  [
+   -54.335,
+   3.74679
+  ],
+  [
+   -54.284,
+   3.69676
+  ],
+  [
+   -54.253,
+   3.65288
+  ],
+  [
+   -54.228,
+   3.60004
+  ],
+  [
+   -54.21,
+   3.54165
+  ],
+  [
+   -54.194,
+   3.46244
+  ],
+  [
+   -54.187,
+   3.37611
+  ],
+  [
+   -54.19,
+   3.29226
+  ],
+  [
+   -54.206,
+   3.17785
+  ],
+  [
+   -54.222,
+   3.11358
+  ],
+  [
+   -54.246,
+   3.0547
+  ],
+  [
+   -54.281,
+   3.00011
+  ],
+  [
+   -54.318,
+   2.96427
+  ],
+  [
+   -54.36,
+   2.94211
+  ],
+  [
+   -54.406,
+   2.93455
+  ]
+ ]
+}

@@ -361,5 +361,16 @@
   "due": "2026-12-11T09:00:00.000Z",
   "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_tristan_da_cunha.mp4",
   "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_tristan_da_cunha_tiktok.mp4"
+ },
+ "bouvet_island": {
+  "no": 34,
+  "services": [
+   "tiktok",
+   "youtube",
+   "instagram"
+  ],
+  "due": "2026-12-12T09:00:00.000Z",
+  "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_bouvet_island.mp4",
+  "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_bouvet_island_tiktok.mp4"
  }
 }

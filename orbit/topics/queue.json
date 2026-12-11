@@ -444,8 +444,10 @@
   "slug": "bouvet_island",
   "title": "Bouvet Island",
   "lat": -54.42,
-  "lon": 3.36,
-  "status": "todo"
+  "lon": 3.3596,
+  "status": "done",
+  "located": true,
+  "no": 34
  },
  {
   "slug": "pitcairn_islands",
