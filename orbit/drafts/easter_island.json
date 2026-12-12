@@ -1,0 +1,270 @@
+{
+ "draft": {
+  "title": "Easter Island",
+  "feature_km": 3512,
+  "hooks": [
+   {
+    "text": "This island holds almost one thousand giant stone heads.",
+    "title": "NEARLY ONE THOUSAND"
+   },
+   {
+    "text": "These moai outnumber any other place on Earth.",
+    "title": "MOST MOAI"
+   },
+   {
+    "text": "This remote island sits farther than three thousand five hundred kilometers from mainland Chile.",
+    "title": "OVER 3500 KM"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This island holds almost one thousand giant stone heads.",
+    "overlay": {
+     "type": "rings",
+     "on": "island"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It is Easter Island, a Chilean territory in the southeastern Pacific.",
+    "overlay": {
+     "type": "stamp",
+     "on": "Easter",
+     "label": "CHILE TERRITORY"
+    },
+    "react": null,
+    "photo": {
+     "index": 0,
+     "label": "Moai at Rano Raraku",
+     "on": "southeastern"
+    }
+   },
+   {
+    "text": "These statues line the coast and interior.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "First settlers likely arrived around twelve hundred AD, not eight hundred.",
+    "overlay": {
+     "type": "stamp",
+     "on": "twelve",
+     "label": "ARRIVED 1200"
+    },
+    "react": {
+     "expr": "surprised",
+     "on": "twelve"
+    },
+    "photo": null
+   },
+   {
+    "text": "European visitors recorded about two thousand inhabitants in seventeen twenty two.",
+    "overlay": {
+     "type": "stamp",
+     "on": "two",
+     "label": "1722 POP"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The twenty seventeen census recorded seven thousand seven hundred fifty people living on the island.",
+    "overlay": {
+     "type": "stamp",
+     "on": "twenty",
+     "label": "2017 CENSUS"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The island's moai are now protected within Rapa Nui National Park.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "question": [
+   "WOULD YOU",
+   "LIVE HERE?"
+  ],
+  "description": "This island holds almost one thousand giant stone heads. Easter Island, Chile, is home to nearly a thousand moai.",
+  "hashtags": [
+   "#EasterIsland",
+   "#Chile",
+   "#Moai",
+   "#RapaNui",
+   "#RemoteIsland"
+  ],
+  "hook_title": "NEARLY ONE THOUSAND",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Moai Rano raraku.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Moai_Rano_raraku.jpg/1920px-Moai_Rano_raraku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Moai at Rano Raraku, Easter Island",
+   "credit": "Aurbina",
+   "file": "photos/easter_island/p0.jpg"
+  },
+  {
+   "name": "File:Hodges easter-island.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Hodges_easter-island.jpg/1920px-Hodges_easter-island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Hodges easter-island",
+   "credit": "William Hodges"
+  },
+  {
+   "name": "File:Easter Island 2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Easter_Island_2.jpg/1920px-Easter_Island_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Horse in Easter Island.",
+   "credit": "kallerna, CC BY-SA 4.0"
+  },
+  {
+   "name": "File:Easter Island 3.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Easter_Island_3.jpg/1920px-Easter_Island_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Hanga Roa seen from the highest point of Easter Island (Terevaka), Chile.",
+   "credit": "kallerna, CC BY-SA 4.0"
+  },
+  {
+   "name": "File:Easter Island 4.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Easter_Island_4.jpg/1920px-Easter_Island_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "A grazing horse in Easter Island. Hanga Roa in the background.",
+   "credit": "kallerna, CC BY-SA 4.0"
+  },
+  {
+   "name": "File:Easter Island 5.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Easter_Island_5.jpg/1920px-Easter_Island_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Ahu in Easter Island. Hanga Roa seen in the background.",
+   "credit": "kallerna, CC BY-SA 4.0"
+  }
+ ],
+ "lat": -27.1285,
+ "lon": -109.3413,
+ "shape": [
+  [
+   -27.17834,
+   -109.44986
+  ],
+  [
+   -27.19085,
+   -109.44518
+  ],
+  [
+   -27.19619,
+   -109.4217
+  ],
+  [
+   -27.18935,
+   -109.40972
+  ],
+  [
+   -27.17419,
+   -109.40457
+  ],
+  [
+   -27.16799,
+   -109.39678
+  ],
+  [
+   -27.16483,
+   -109.35038
+  ],
+  [
+   -27.14899,
+   -109.33766
+  ],
+  [
+   -27.13864,
+   -109.31825
+  ],
+  [
+   -27.14085,
+   -109.28639
+  ],
+  [
+   -27.13158,
+   -109.27359
+  ],
+  [
+   -27.12356,
+   -109.27395
+  ],
+  [
+   -27.12148,
+   -109.23546
+  ],
+  [
+   -27.10421,
+   -109.22772
+  ],
+  [
+   -27.09206,
+   -109.23866
+  ],
+  [
+   -27.0935,
+   -109.28035
+  ],
+  [
+   -27.08725,
+   -109.28821
+  ],
+  [
+   -27.0885,
+   -109.29822
+  ],
+  [
+   -27.06942,
+   -109.31598
+  ],
+  [
+   -27.07333,
+   -109.32417
+  ],
+  [
+   -27.05928,
+   -109.34607
+  ],
+  [
+   -27.05645,
+   -109.38534
+  ],
+  [
+   -27.06951,
+   -109.39919
+  ],
+  [
+   -27.09918,
+   -109.41206
+  ],
+  [
+   -27.10556,
+   -109.41958
+  ],
+  [
+   -27.14176,
+   -109.42726
+  ],
+  [
+   -27.14933,
+   -109.43243
+  ],
+  [
+   -27.15072,
+   -109.44066
+  ],
+  [
+   -27.16364,
+   -109.44117
+  ],
+  [
+   -27.17834,
+   -109.44986
+  ]
+ ],
+ "scale": null,
+ "next": null,
+ "v2": true
+}

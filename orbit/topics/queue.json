@@ -454,14 +454,18 @@
   "title": "Pitcairn Islands",
   "lat": -25.06666667,
   "lon": -130.1,
-  "status": "todo"
+  "status": "skip",
+  "why": "2/5 z orbitu (model: Small green islands in vast dark ocean.)"
  },
  {
   "slug": "easter_island",
   "title": "Easter Island",
-  "lat": -27.12,
-  "lon": -109.35,
-  "status": "todo"
+  "lat": -27.1285,
+  "lon": -109.3413,
+  "status": "done",
+  "fails": 1,
+  "located": true,
+  "no": 35
  },
  {
   "slug": "clipperton_island",

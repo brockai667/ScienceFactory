@@ -372,5 +372,16 @@
   "due": "2026-12-12T09:00:00.000Z",
   "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_bouvet_island.mp4",
   "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_bouvet_island_tiktok.mp4"
+ },
+ "easter_island": {
+  "no": 35,
+  "services": [
+   "tiktok",
+   "youtube",
+   "instagram"
+  ],
+  "due": "2026-12-13T09:00:00.000Z",
+  "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_easter_island.mp4",
+  "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_easter_island_tiktok.mp4"
  }
 }

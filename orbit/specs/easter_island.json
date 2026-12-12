@@ -1,0 +1,265 @@
+{
+ "title": "Easter Island",
+ "coords": "27.1285 S, 109.3413 W",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "music": "cine_616.mp3",
+ "start": {
+  "lat": -27.1285,
+  "lon": -109.3413
+ },
+ "source": "https://en.wikipedia.org/wiki/Easter_Island",
+ "feature_km": 3512.0,
+ "hook": "NEARLY 1,000",
+ "series_no": 35,
+ "v2": true,
+ "outro": "loop",
+ "outro_text": [
+  "WOULD YOU",
+  "LIVE HERE?"
+ ],
+ "tail": 1.4,
+ "fly0": 1.3,
+ "description": "This island holds almost one thousand giant stone heads. Easter Island, Chile, is home to nearly a thousand moai. Would you live here? Imagery: Esri, Maxar, Earthstar Geographics. Photo: Aurbina, Wikimedia Commons. Source: Wikipedia.",
+ "hashtags": [
+  "#easterisland",
+  "#chile",
+  "#moai",
+  "#rapanui",
+  "#remoteisland",
+  "#satellite",
+  "#earthfromspace"
+ ],
+ "beats": [
+  {
+   "text": "This island holds almost one thousand giant stone heads.",
+   "cam": {
+    "lat": -27.1285,
+    "lon": -109.3413,
+    "z": 4.5
+   },
+   "rings": {
+    "lat": -27.1285,
+    "lon": -109.3413,
+    "km": [
+     2107.2
+    ],
+    "on": "island"
+   }
+  },
+  {
+   "text": "It is Easter Island, a Chilean territory in the southeastern Pacific.",
+   "cam": {
+    "lat": -28.39045,
+    "lon": -109.3413,
+    "z": 5.3
+   },
+   "stamp": {
+    "label": "CHILE TERRITORY",
+    "on": "Easter"
+   },
+   "photo": {
+    "file": "photos/easter_island/p0.jpg",
+    "label": "MOAI AT RANO RARAKU",
+    "credit": "Aurbina",
+    "on": "southeastern",
+    "dur": 2.4
+   }
+  },
+  {
+   "text": "These statues line the coast and interior.",
+   "cam": {
+    "lat": -27.1285,
+    "lon": -116.54321,
+    "z": 5.5
+   },
+   "fx": [
+    {
+     "kind": "scan",
+     "on": null,
+     "fallback": true
+    }
+   ]
+  },
+  {
+   "text": "First settlers likely arrived around twelve hundred AD, not eight hundred.",
+   "cam": {
+    "lat": -22.56566,
+    "lon": -109.3413,
+    "z": 6.7
+   },
+   "stamp": {
+    "label": "ARRIVED 1200",
+    "on": "twelve"
+   },
+   "react": {
+    "expr": "surprised",
+    "on": "twelve",
+    "dur": 1.3
+   }
+  },
+  {
+   "text": "European visitors recorded about two thousand inhabitants in seventeen twenty two.",
+   "cam": {
+    "lat": -27.1285,
+    "lon": -99.82761,
+    "z": 6.3
+   },
+   "stamp": {
+    "label": "1722 POP",
+    "on": "two"
+   }
+  },
+  {
+   "text": "The twenty seventeen census recorded seven thousand seven hundred fifty people living on the island.",
+   "cam": {
+    "lat": -24.00727,
+    "lon": -105.83425,
+    "z": 5.9
+   },
+   "stamp": {
+    "label": "2017 CENSUS",
+    "on": "twenty"
+   }
+  },
+  {
+   "text": "The island's moai are now protected within Rapa Nui National Park.",
+   "cam": {
+    "lat": -27.1285,
+    "lon": -109.3413,
+    "z": 4.9
+   },
+   "moves": [
+    {
+     "lat": -27.1285,
+     "lon": -109.3413,
+     "z": 4.5,
+     "on": "protected",
+     "dur": 1.5
+    }
+   ]
+  }
+ ],
+ "shape": [
+  [
+   -27.17834,
+   -109.44986
+  ],
+  [
+   -27.19085,
+   -109.44518
+  ],
+  [
+   -27.19619,
+   -109.4217
+  ],
+  [
+   -27.18935,
+   -109.40972
+  ],
+  [
+   -27.17419,
+   -109.40457
+  ],
+  [
+   -27.16799,
+   -109.39678
+  ],
+  [
+   -27.16483,
+   -109.35038
+  ],
+  [
+   -27.14899,
+   -109.33766
+  ],
+  [
+   -27.13864,
+   -109.31825
+  ],
+  [
+   -27.14085,
+   -109.28639
+  ],
+  [
+   -27.13158,
+   -109.27359
+  ],
+  [
+   -27.12356,
+   -109.27395
+  ],
+  [
+   -27.12148,
+   -109.23546
+  ],
+  [
+   -27.10421,
+   -109.22772
+  ],
+  [
+   -27.09206,
+   -109.23866
+  ],
+  [
+   -27.0935,
+   -109.28035
+  ],
+  [
+   -27.08725,
+   -109.28821
+  ],
+  [
+   -27.0885,
+   -109.29822
+  ],
+  [
+   -27.06942,
+   -109.31598
+  ],
+  [
+   -27.07333,
+   -109.32417
+  ],
+  [
+   -27.05928,
+   -109.34607
+  ],
+  [
+   -27.05645,
+   -109.38534
+  ],
+  [
+   -27.06951,
+   -109.39919
+  ],
+  [
+   -27.09918,
+   -109.41206
+  ],
+  [
+   -27.10556,
+   -109.41958
+  ],
+  [
+   -27.14176,
+   -109.42726
+  ],
+  [
+   -27.14933,
+   -109.43243
+  ],
+  [
+   -27.15072,
+   -109.44066
+  ],
+  [
+   -27.16364,
+   -109.44117
+  ],
+  [
+   -27.17834,
+   -109.44986
+  ]
+ ]
+}
