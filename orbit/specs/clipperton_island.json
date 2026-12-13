@@ -1,0 +1,289 @@
+{
+ "title": "Clipperton Island",
+ "coords": "10.3023 N, 109.2179 W",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "music": "cine_616.mp3",
+ "start": {
+  "lat": 10.3023,
+  "lon": -109.2179
+ },
+ "source": "https://en.wikipedia.org/wiki/Clipperton_Island",
+ "feature_km": 8.9,
+ "hook": "ONLY RISE OUTCROP",
+ "series_no": 36,
+ "v2": true,
+ "outro": "loop",
+ "tail": 1.4,
+ "fly0": 1.3,
+ "description": "This atoll is the only emerged part of the East Pacific Rise. Clipperton Island is a French territory in the eastern Pacific. Imagery: Esri, Maxar, Earthstar Geographics. Photo: Juan Carlos Salinas, NMFS, SWFSC, Wikimedia Commons. Source: Wikipedia.",
+ "hashtags": [
+  "#clippertonisland",
+  "#france",
+  "#pacific",
+  "#remote",
+  "#science",
+  "#satellite",
+  "#earthfromspace"
+ ],
+ "beats": [
+  {
+   "text": "This atoll is the only emerged part of the East Pacific Rise.",
+   "cam": {
+    "lat": 10.3023,
+    "lon": -109.2179,
+    "z": 12.87
+   },
+   "rings": {
+    "lat": 10.3023,
+    "lon": -109.2179,
+    "km": [
+     5.34
+    ],
+    "on": "atoll"
+   },
+   "react": {
+    "expr": "surprised",
+    "on": "only",
+    "dur": 1.3
+   }
+  },
+  {
+   "text": "It is Clipperton Island, a French territory in the eastern Pacific.",
+   "cam": {
+    "lat": 10.30456,
+    "lon": -109.2202,
+    "z": 13.67
+   },
+   "photo": {
+    "file": "photos/clipperton_island/p0.jpg",
+    "label": "SUNSET AND BIRDS",
+    "credit": "Juan Carlos Salinas, NMFS, SWFSC",
+    "on": "Clipperton",
+    "dur": 2.4
+   }
+  },
+  {
+   "text": "The land ring around the lagoon is one point seven square kilometres.",
+   "cam": {
+    "lat": 10.28842,
+    "lon": -109.20379,
+    "z": 14.67
+   },
+   "stamp": {
+    "label": "7 SQUARE KILOMETRES",
+    "on": "one"
+   },
+   "fx": [
+    {
+     "kind": "trace",
+     "on": "ring"
+    }
+   ]
+  },
+  {
+   "text": "Clipperton Rock rises twenty nine metres on the southeast side.",
+   "cam": {
+    "lat": 10.31281,
+    "lon": -109.2179,
+    "z": 14.27
+   },
+   "fx": [
+    {
+     "kind": "scan",
+     "on": null,
+     "fallback": true
+    }
+   ],
+   "react": {
+    "expr": "surprised",
+    "on": "twenty",
+    "dur": 1.3
+   }
+  },
+  {
+   "text": "It lies one thousand two hundred eighty kilometres from Acapulco.",
+   "cam": {
+    "lat": 10.31003,
+    "lon": -109.21005,
+    "z": 13.87
+   },
+   "fx": [
+    {
+     "kind": "pulse",
+     "on": null,
+     "fallback": true
+    }
+   ]
+  },
+  {
+   "text": "Victoriano Alvarez called king until eleven survivors were rescued in nineteen seventeen.",
+   "cam": {
+    "lat": 10.3023,
+    "lon": -109.23496,
+    "z": 15.07
+   },
+   "stamp": {
+    "label": "KING RESCUED",
+    "on": "nineteen"
+   },
+   "fx": [
+    {
+     "kind": "speech",
+     "on": "called"
+    }
+   ]
+  },
+  {
+   "text": "Today scientific teams monitor its thriving booby colonies and climate data.",
+   "cam": {
+    "lat": 10.3023,
+    "lon": -109.2179,
+    "z": 13.27
+   },
+   "moves": [
+    {
+     "lat": 10.3023,
+     "lon": -109.2179,
+     "z": 12.27,
+     "on": "colonies",
+     "dur": 1.5
+    }
+   ]
+  }
+ ],
+ "shape": [
+  [
+   10.30845,
+   -109.43869
+  ],
+  [
+   10.26885,
+   -109.43486
+  ],
+  [
+   10.22957,
+   -109.42318
+  ],
+  [
+   10.18836,
+   -109.40165
+  ],
+  [
+   10.15724,
+   -109.37647
+  ],
+  [
+   10.12483,
+   -109.3391
+  ],
+  [
+   10.10377,
+   -109.30339
+  ],
+  [
+   10.08949,
+   -109.26139
+  ],
+  [
+   10.08427,
+   -109.21862
+  ],
+  [
+   10.08735,
+   -109.17856
+  ],
+  [
+   10.09961,
+   -109.13483
+  ],
+  [
+   10.11865,
+   -109.09795
+  ],
+  [
+   10.14532,
+   -109.06414
+  ],
+  [
+   10.17867,
+   -109.03585
+  ],
+  [
+   10.21426,
+   -109.01633
+  ],
+  [
+   10.25495,
+   -109.00281
+  ],
+  [
+   10.29932,
+   -108.99712
+  ],
+  [
+   10.33921,
+   -109.00028
+  ],
+  [
+   10.38086,
+   -109.01226
+  ],
+  [
+   10.41912,
+   -109.03288
+  ],
+  [
+   10.45085,
+   -109.05941
+  ],
+  [
+   10.48024,
+   -109.09677
+  ],
+  [
+   10.50412,
+   -109.14601
+  ],
+  [
+   10.51586,
+   -109.18376
+  ],
+  [
+   10.52028,
+   -109.22312
+  ],
+  [
+   10.51662,
+   -109.2654
+  ],
+  [
+   10.50525,
+   -109.30393
+  ],
+  [
+   10.4872,
+   -109.33887
+  ],
+  [
+   10.46067,
+   -109.37193
+  ],
+  [
+   10.42736,
+   -109.40064
+  ],
+  [
+   10.39287,
+   -109.42034
+  ],
+  [
+   10.35065,
+   -109.43422
+  ],
+  [
+   10.30845,
+   -109.43869
+  ]
+ ]
+}

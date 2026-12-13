@@ -1,0 +1,277 @@
+{
+ "draft": {
+  "title": "CLIPPERTON ISLAND",
+  "feature_km": 8.9,
+  "hooks": [
+   {
+    "text": "This atoll is the only emerged part of the East Pacific Rise.",
+    "title": "ONLY RISE OUTCROP"
+   },
+   {
+    "text": "This remote coral ring is the only piece of the East Pacific Rise above water.",
+    "title": "RISE'S ONLY OUTCROP"
+   },
+   {
+    "text": "This barren island hosts more than forty thousand masked booby nests each season.",
+    "title": "BOOBY NESTS"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This atoll is the only emerged part of the East Pacific Rise.",
+    "overlay": {
+     "type": "rings",
+     "on": "atoll"
+    },
+    "react": {
+     "expr": "surprised",
+     "on": "only"
+    },
+    "photo": null
+   },
+   {
+    "text": "It is Clipperton Island, a French territory in the eastern Pacific.",
+    "overlay": null,
+    "react": null,
+    "photo": {
+     "index": 0,
+     "label": "SUNSET AND BIRDS",
+     "on": "Clipperton"
+    }
+   },
+   {
+    "text": "The land ring around the lagoon is one point seven square kilometres.",
+    "overlay": {
+     "type": "stamp",
+     "on": "one",
+     "label": "7 SQUARE KILOMETRES"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Clipperton Rock rises twenty nine metres on the southeast side.",
+    "overlay": null,
+    "react": {
+     "expr": "surprised",
+     "on": "twenty"
+    },
+    "photo": null
+   },
+   {
+    "text": "It lies one thousand two hundred eighty kilometres from Acapulco.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Victoriano Alvarez called king until eleven survivors were rescued in nineteen seventeen.",
+    "overlay": {
+     "type": "stamp",
+     "on": "nineteen",
+     "label": "KING RESCUED"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Today scientific teams monitor its thriving booby colonies and climate data.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "question": [
+   "WOULD YOU",
+   "LAND HERE?"
+  ],
+  "description": "This atoll is the only emerged part of the East Pacific Rise. Clipperton Island is a French territory in the eastern Pacific.",
+  "hashtags": [
+   "#ClippertonIsland",
+   "#France",
+   "#Pacific",
+   "#Remote",
+   "#Science"
+  ],
+  "hook_title": "ONLY RISE OUTCROP",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Sunset and birds at Clipperton Island.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Sunset_and_birds_at_Clipperton_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "Sunset and birds at Clipperton Island",
+   "credit": "Juan Carlos Salinas, NMFS, SWFSC",
+   "file": "photos/clipperton_island/p0.jpg"
+  },
+  {
+   "name": "File:Clipperton Rock (1899).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Clipperton_Rock_%281899%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "from Alexander Agassiz (1899). \"The Fiji Islands and Coral Reefs\" Bulletin of the Museum of Comparative Zoology, Vol. 33, p. 106. Admiral Wharton has given a mo",
+   "credit": "Unknown engraverUnknown engraver after p, CC0"
+  },
+  {
+   "name": "File:ISS052-E-20088 - View of Earth.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/ISS052-E-20088_-_View_of_Earth.jpg/1920px-ISS052-E-20088_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "View of Earth taken during ISS Expedition 52.",
+   "credit": "Earth Science and Remote Sensing Unit, L"
+  },
+  {
+   "name": "File:ISS052-E-20087 - View of Earth.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/ISS052-E-20087_-_View_of_Earth.jpg/1920px-ISS052-E-20087_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "View of Earth taken during ISS Expedition 52.",
+   "credit": "Earth Science and Remote Sensing Unit, L"
+  },
+  {
+   "name": "File:ISS022-E-69368 - View of Earth.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/ISS022-E-69368_-_View_of_Earth.jpg/1920px-ISS022-E-69368_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "View of Earth taken during ISS Expedition 22.",
+   "credit": "Earth Science and Remote Sensing Unit, L"
+  },
+  {
+   "name": "File:NH 122194.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/NH_122194.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "View of camp from NW from top of aerial mast",
+   "credit": "Naval History and Heritage Command"
+  }
+ ],
+ "lat": 10.3023,
+ "lon": -109.2179,
+ "shape": [
+  [
+   10.30845,
+   -109.43869
+  ],
+  [
+   10.26885,
+   -109.43486
+  ],
+  [
+   10.22957,
+   -109.42318
+  ],
+  [
+   10.18836,
+   -109.40165
+  ],
+  [
+   10.15724,
+   -109.37647
+  ],
+  [
+   10.12483,
+   -109.3391
+  ],
+  [
+   10.10377,
+   -109.30339
+  ],
+  [
+   10.08949,
+   -109.26139
+  ],
+  [
+   10.08427,
+   -109.21862
+  ],
+  [
+   10.08735,
+   -109.17856
+  ],
+  [
+   10.09961,
+   -109.13483
+  ],
+  [
+   10.11865,
+   -109.09795
+  ],
+  [
+   10.14532,
+   -109.06414
+  ],
+  [
+   10.17867,
+   -109.03585
+  ],
+  [
+   10.21426,
+   -109.01633
+  ],
+  [
+   10.25495,
+   -109.00281
+  ],
+  [
+   10.29932,
+   -108.99712
+  ],
+  [
+   10.33921,
+   -109.00028
+  ],
+  [
+   10.38086,
+   -109.01226
+  ],
+  [
+   10.41912,
+   -109.03288
+  ],
+  [
+   10.45085,
+   -109.05941
+  ],
+  [
+   10.48024,
+   -109.09677
+  ],
+  [
+   10.50412,
+   -109.14601
+  ],
+  [
+   10.51586,
+   -109.18376
+  ],
+  [
+   10.52028,
+   -109.22312
+  ],
+  [
+   10.51662,
+   -109.2654
+  ],
+  [
+   10.50525,
+   -109.30393
+  ],
+  [
+   10.4872,
+   -109.33887
+  ],
+  [
+   10.46067,
+   -109.37193
+  ],
+  [
+   10.42736,
+   -109.40064
+  ],
+  [
+   10.39287,
+   -109.42034
+  ],
+  [
+   10.35065,
+   -109.43422
+  ],
+  [
+   10.30845,
+   -109.43869
+  ]
+ ],
+ "scale": null,
+ "next": null,
+ "v2": true
+}

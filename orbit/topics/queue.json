@@ -470,9 +470,11 @@
  {
   "slug": "clipperton_island",
   "title": "Clipperton Island",
-  "lat": 10.3,
-  "lon": -109.21666667,
-  "status": "todo"
+  "lat": 10.3023,
+  "lon": -109.2179,
+  "status": "done",
+  "located": true,
+  "no": 36
  },
  {
   "slug": "snake_island_ukraine",
