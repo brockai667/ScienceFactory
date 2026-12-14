@@ -479,9 +479,11 @@
  {
   "slug": "snake_island_ukraine",
   "title": "Snake Island (Ukraine)",
-  "lat": 45.255,
-  "lon": 30.20416667,
-  "status": "todo"
+  "lat": 45.2548,
+  "lon": 30.2038,
+  "status": "done",
+  "located": true,
+  "no": 37
  },
  {
   "slug": "ilha_da_queimada_grande",

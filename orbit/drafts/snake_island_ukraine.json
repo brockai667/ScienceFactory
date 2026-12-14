@@ -1,0 +1,151 @@
+{
+ "draft": {
+  "title": "Snake Island",
+  "feature_km": 0.7,
+  "hooks": [
+   {
+    "text": "This island is only seven hundred meters long, yet it sparked a war.",
+    "title": "WAR TRIGGER"
+   },
+   {
+    "text": "This island sits just seven hundred meters across but it controls a disputed sea.",
+    "title": "DISPUTE EDGE"
+   },
+   {
+    "text": "This island measures seven hundred meters, yet it hosts a strategic outpost.",
+    "title": "STRATEGIC SLICE"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This island measures seven hundred meters, yet it hosts a strategic outpost.",
+    "overlay": {
+     "type": "rings",
+     "on": "island"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It is Snake Island, Ukraine, in the Black Sea near Danube.",
+    "overlay": {
+     "type": "highlight",
+     "on": "Snake"
+    },
+    "react": null,
+    "photo": {
+     "index": 0,
+     "label": "SATELLITE VIEW",
+     "on": "Island"
+    }
+   },
+   {
+    "text": "It spans less than one kilometer across.",
+    "overlay": {
+     "type": "ruler",
+     "on": "one",
+     "label": "0.7 KM"
+    },
+    "react": {
+     "expr": "surprised",
+     "on": "one"
+    },
+    "photo": null
+   },
+   {
+    "text": "Cliffs of ancient quartzite rise up to twenty five meters.",
+    "overlay": {
+     "type": "stamp",
+     "on": "twenty",
+     "label": "25 METERS"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "In twenty eleven scientists recorded fifty eight fish species and six crab species nearby.",
+    "overlay": {
+     "type": "stamp",
+     "on": "twenty",
+     "label": "2011 SCIENTISTS RECORDED"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "About a hundred people live in the settlement of Bile.",
+    "overlay": {
+     "type": "highlight",
+     "on": "Bile"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "During the Russian invasion the island was seized and then reclaimed by Ukraine within months.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "question": [
+   "WILL YOU",
+   "DEFEND IT?"
+  ],
+  "description": "This island is only seven hundred meters long, yet it sparked a war. Snake Island lies off Ukraine’s coast in the Black Sea.",
+  "hashtags": [
+   "#SnakeIsland",
+   "#Ukraine",
+   "#BlackSea",
+   "#Military",
+   "#Geology"
+  ],
+  "hook_title": "STRATEGIC SLICE",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Snake Island (Black Sea) Остров Змеиный.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Snake_Island_%28Black_Sea%29_%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2_%D0%97%D0%BC%D0%B5%D0%B8%D0%BD%D1%8B%D0%B9.jpg/1920px-Snake_Island_%28Black_Sea%29_%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B2_%D0%97%D0%BC%D0%B5%D0%B8%D0%BD%D1%8B%D0%B9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "This is a photo of a natural heritage site in Ukraine, id: 51-223-5003",
+   "credit": "И.Е.Мазурок, CC BY-SA 4.0",
+   "file": "photos/snake_island_ukraine/p0.jpg"
+  },
+  {
+   "name": "File:Snake Island (Black Sea) IMG 0535.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Snake_Island_%28Black_Sea%29_IMG_0535.jpg/1920px-Snake_Island_%28Black_Sea%29_IMG_0535.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "This is a photo of a natural heritage site in Ukraine, id: 51-223-5003",
+   "credit": "И.Е.Мазурок, CC BY-SA 4.0"
+  },
+  {
+   "name": "File:Snake Island (Black Sea) IMG 0540.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Snake_Island_%28Black_Sea%29_IMG_0540.jpg/1920px-Snake_Island_%28Black_Sea%29_IMG_0540.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "This is a photo of a natural heritage site in Ukraine, id: 51-223-5003",
+   "credit": "И.Е.Мазурок, CC BY-SA 4.0"
+  },
+  {
+   "name": "File:Snake Island (Black Sea) IMG 0541.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Snake_Island_%28Black_Sea%29_IMG_0541.jpg/1920px-Snake_Island_%28Black_Sea%29_IMG_0541.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "This is a photo of a natural heritage site in Ukraine, id: 51-223-5003",
+   "credit": "И.Е.Мазурок, CC BY-SA 4.0"
+  },
+  {
+   "name": "File:Snake Island (Black Sea) IMG 0544.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Snake_Island_%28Black_Sea%29_IMG_0544.jpg/1920px-Snake_Island_%28Black_Sea%29_IMG_0544.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "This is a photo of a natural heritage site in Ukraine, id: 51-223-5003",
+   "credit": "И.Е.Мазурок, CC BY-SA 4.0"
+  },
+  {
+   "name": "File:Snake Island (Black Sea) IMG 0547.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Snake_Island_%28Black_Sea%29_IMG_0547.jpg/1920px-Snake_Island_%28Black_Sea%29_IMG_0547.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "This is a photo of a natural heritage site in Ukraine, id: 51-223-5003",
+   "credit": "И.Е.Мазурок, CC BY-SA 4.0"
+  }
+ ],
+ "lat": 45.2548,
+ "lon": 30.2038,
+ "shape": null,
+ "scale": null,
+ "next": null,
+ "v2": true
+}

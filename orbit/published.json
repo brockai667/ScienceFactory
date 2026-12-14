@@ -394,5 +394,15 @@
   "due": "2026-12-14T09:00:00.000Z",
   "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_clipperton_island.mp4",
   "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_clipperton_island_tiktok.mp4"
+ },
+ "snake_island_ukraine": {
+  "no": 37,
+  "services": [
+   "tiktok",
+   "youtube"
+  ],
+  "due": "2026-12-15T09:00:00.000Z",
+  "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_snake_island_ukraine.mp4",
+  "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_snake_island_ukraine_tiktok.mp4"
  }
 }
