@@ -490,14 +490,17 @@
   "title": "Ilha da Queimada Grande",
   "lat": -24.48611111,
   "lon": -46.675,
-  "status": "todo"
+  "status": "skip",
+  "why": "2/5 z orbitu (model: Small green island dot in vast plain water.)"
  },
  {
   "slug": "poveglia",
   "title": "Poveglia",
-  "lat": 45.381944,
-  "lon": 12.331111,
-  "status": "todo"
+  "lat": 45.382,
+  "lon": 12.331,
+  "status": "done",
+  "located": true,
+  "no": 38
  },
  {
   "slug": "gruinard_island",

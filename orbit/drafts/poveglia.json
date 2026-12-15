@@ -1,0 +1,149 @@
+{
+ "draft": {
+  "title": "Poveglia",
+  "feature_km": 0.5,
+  "hooks": [
+   {
+    "text": "This island housed a psychiatric hospital until nineteen sixty eight.",
+    "title": "PSYCHIATRIC HOSPITAL"
+   },
+   {
+    "text": "This island kept ships isolated for over a hundred years.",
+    "title": "QUARANTINE ISLAND"
+   },
+   {
+    "text": "This island will become a public park in twenty twenty five.",
+    "title": "PUBLIC PARK CONCESSION"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This island kept ships isolated for over a hundred years.",
+    "overlay": {
+     "type": "rings",
+     "on": "island"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It is Poveglia, a tiny island in the Venetian Lagoon near Venice.",
+    "overlay": null,
+    "react": null,
+    "photo": {
+     "index": 2,
+     "label": "PANORAMA",
+     "on": "Poveglia"
+    }
+   },
+   {
+    "text": "Two canals divide the island into three sections.",
+    "overlay": {
+     "type": "stamp",
+     "on": "three",
+     "label": "3 SECTIONS"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "First recorded in four hundred twenty one, residents fled in thirteen seventy nine.",
+    "overlay": {
+     "type": "stamp",
+     "on": "four",
+     "label": "FIRST RECORDED"
+    },
+    "react": {
+     "expr": "surprised",
+     "on": "four"
+    },
+    "photo": null
+   },
+   {
+    "text": "From seventeen seventy six it served as quarantine for a century.",
+    "overlay": {
+     "type": "stamp",
+     "on": "century",
+     "label": "ONE CENTURY"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The asylum closed, and the island lay empty for decades.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "In August twenty twenty five the north became a public park.",
+    "overlay": {
+     "type": "stamp",
+     "on": "public",
+     "label": "PUBLIC PARK"
+    },
+    "react": null,
+    "photo": null
+   }
+  ],
+  "question": [
+   "WILL YOU",
+   "VISIT?"
+  ],
+  "description": "This island housed a psychiatric hospital until nineteen sixty eight. Poveglia lies in the Venetian Lagoon of Italy.",
+  "hashtags": [
+   "#Poveglia",
+   "#Italy",
+   "#VenetianLagoon",
+   "#Quarantine",
+   "#PublicPark"
+  ],
+  "hook_title": "QUARANTINE ISLAND",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Poveglia canal between Islets.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Poveglia_canal_between_Islets.jpg/1920px-Poveglia_canal_between_Islets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Poveglia canal between Islets",
+   "credit": "Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "name": "File:Poveglia Closeup of Hospital.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Poveglia_Closeup_of_Hospital.jpg/1920px-Poveglia_Closeup_of_Hospital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Poveglia Closeup of Hospital",
+   "credit": "Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "name": "File:Panorama of Poveglia (Venice) as seen from Lido.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Panorama_of_Poveglia_%28Venice%29_as_seen_from_Lido.jpg/1920px-Panorama_of_Poveglia_%28Venice%29_as_seen_from_Lido.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Panorama of Poveglia (Venice) as seen from Lido",
+   "credit": "Wikimedia Commons, CC BY-SA 3.0",
+   "file": "photos/poveglia/p2.jpg"
+  },
+  {
+   "name": "File:VE8039 Poveglia ship.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/VE8039_Poveglia_ship.JPG/1920px-VE8039_Poveglia_ship.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "poveglia",
+   "credit": "Abxbay, CC BY-SA 3.0"
+  },
+  {
+   "name": "File:Isola di Poveglia - panoramio.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Isola_di_Poveglia_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "Isola di Poveglia",
+   "credit": "Angelo Meneghini, CC BY 3.0"
+  },
+  {
+   "name": "File:Isola di Poveglia, canale interno - panoramio.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Isola_di_Poveglia%2C_canale_interno_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "Isola di Poveglia, canale interno",
+   "credit": "Angelo Meneghini, CC BY 3.0"
+  }
+ ],
+ "lat": 45.382,
+ "lon": 12.331,
+ "shape": null,
+ "scale": null,
+ "next": null,
+ "v2": true
+}
