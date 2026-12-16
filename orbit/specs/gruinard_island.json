@@ -1,0 +1,153 @@
+{
+ "title": "Gruinard Island",
+ "coords": "57.8887 N, 5.4705 W",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "music": "cine_616.mp3",
+ "start": {
+  "lat": 57.8887,
+  "lon": -5.4705
+ },
+ "source": "https://en.wikipedia.org/wiki/Gruinard_Island",
+ "feature_km": 2.0,
+ "hook": "POISONED ISLAND",
+ "series_no": 39,
+ "v2": true,
+ "outro": "loop",
+ "outro_text": [
+  "WOULD YOU",
+  "SET FOOT?"
+ ],
+ "tail": 1.4,
+ "fly0": 1.3,
+ "description": "This island was a deadly anthrax test site in nineteen forty-two. Gruinard Island lies off Scotland and remained quarantined until decontamination in 1990. Would you set foot? Imagery: Esri, Maxar, Earthstar Geographics. Photos: Kevin Walsh from Oxford, England (CC BY 2.0), Helmut Zozmann (CC BY-SA 2.0), Wikimedia Commons. Source: Wikipedia.",
+ "hashtags": [
+  "#gruinardisland",
+  "#scotland",
+  "#anthrax",
+  "#biowarfare",
+  "#history",
+  "#satellite",
+  "#earthfromspace"
+ ],
+ "beats": [
+  {
+   "text": "This island stayed poisoned for decades after a wartime bio-weapon trial.",
+   "cam": {
+    "lat": 57.8887,
+    "lon": -5.4705,
+    "z": 14.13
+   },
+   "rings": {
+    "lat": 57.8887,
+    "lon": -5.4705,
+    "km": [
+     1.2
+    ],
+    "on": "island"
+   }
+  },
+  {
+   "text": "It is Gruinard Island off Scotland's coast, a quarantined bio-war zone.",
+   "cam": {
+    "lat": 57.88942,
+    "lon": -5.4705,
+    "z": 14.93
+   },
+   "photo": {
+    "file": "photos/gruinard_island/p0.jpg",
+    "label": "GRUINARD ISLAND",
+    "credit": "Kevin Walsh from Oxford, England, CC BY 2.0",
+    "on": "Gruinard",
+    "dur": 2.4
+   }
+  },
+  {
+   "text": "The land spans about two kilometres long and one kilometre wide.",
+   "cam": {
+    "lat": 57.88908,
+    "lon": -5.47122,
+    "z": 14.73
+   },
+   "ruler": {
+    "lat": 57.8887,
+    "lon": -5.4705,
+    "km": 2.0,
+    "label": "2 KM",
+    "on": "two"
+   }
+  },
+  {
+   "text": "Only six residents were recorded before abandonment.",
+   "cam": {
+    "lat": 57.88688,
+    "lon": -5.47392,
+    "z": 15.53
+   },
+   "fx": [
+    {
+     "kind": "population_dots_fx",
+     "on": "residents",
+     "label": "RESIDENTS"
+    }
+   ]
+  },
+  {
+   "text": "Scientists dropped anthrax bombs there, killing eighty sheep within days.",
+   "cam": {
+    "lat": 57.88483,
+    "lon": -5.4705,
+    "z": 15.93
+   },
+   "stamp": {
+    "label": "80 SHEEP",
+    "on": "eighty"
+   },
+   "react": {
+    "expr": "surprised",
+    "on": "eighty",
+    "dur": 1.3
+   },
+   "photo": {
+    "file": "photos/gruinard_island/p1.jpg",
+    "label": "1942 TEST",
+    "credit": "Helmut Zozmann, CC BY-SA 2.0",
+    "on": "anthrax",
+    "dur": 2.4
+   }
+  },
+  {
+   "text": "It was finally cleaned after decades of quarantine.",
+   "cam": {
+    "lat": 57.8887,
+    "lon": -5.46256,
+    "z": 15.13
+   },
+   "fx": [
+    {
+     "kind": "scan",
+     "on": null,
+     "fallback": true
+    }
+   ]
+  },
+  {
+   "text": "The island previously supported sheep grazing before the war.",
+   "cam": {
+    "lat": 57.8887,
+    "lon": -5.4705,
+    "z": 14.53
+   },
+   "moves": [
+    {
+     "lat": 57.8887,
+     "lon": -5.4705,
+     "z": 13.53,
+     "on": "grazing",
+     "dur": 1.5
+    }
+   ]
+  }
+ ],
+ "shape": null
+}

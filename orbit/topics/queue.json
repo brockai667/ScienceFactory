@@ -505,9 +505,11 @@
  {
   "slug": "gruinard_island",
   "title": "Gruinard Island",
-  "lat": 57.89,
-  "lon": -5.47,
-  "status": "todo"
+  "lat": 57.8887,
+  "lon": -5.4705,
+  "status": "done",
+  "located": true,
+  "no": 39
  },
  {
   "slug": "pituffik_space_base",

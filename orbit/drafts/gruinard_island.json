@@ -1,0 +1,146 @@
+{
+ "draft": {
+  "title": "Gruinard Island",
+  "feature_km": 2,
+  "hooks": [
+   {
+    "text": "This island was a deadly anthrax test site in nineteen forty-two.",
+    "title": "DEADLY TEST GROUND"
+   },
+   {
+    "text": "This island stayed poisoned for decades after a wartime bio‑weapon trial.",
+    "title": "POISONED ISLAND"
+   },
+   {
+    "text": "This island once hosted the world’s first anthrax bomb experiment.",
+    "title": "FIRST ANTHRAX BOMB"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This island stayed poisoned for decades after a wartime bio-weapon trial.",
+    "overlay": {
+     "type": "rings",
+     "on": "island"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It is Gruinard Island off Scotland's coast, a quarantined bio-war zone.",
+    "overlay": null,
+    "react": null,
+    "photo": {
+     "index": 0,
+     "label": "GRUINARD ISLAND",
+     "on": "Gruinard"
+    }
+   },
+   {
+    "text": "The land spans about two kilometres long and one kilometre wide.",
+    "overlay": {
+     "type": "ruler",
+     "on": "two",
+     "label": "2 KM"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Only six residents were recorded before abandonment.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Scientists dropped anthrax bombs there, killing eighty sheep within days.",
+    "overlay": {
+     "type": "stamp",
+     "on": "eighty",
+     "label": "80 SHEEP"
+    },
+    "react": {
+     "expr": "surprised",
+     "on": "eighty"
+    },
+    "photo": {
+     "index": 1,
+     "label": "1942 TEST",
+     "on": "anthrax"
+    }
+   },
+   {
+    "text": "It was finally cleaned after decades of quarantine.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The island previously supported sheep grazing before the war.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "question": [
+   "WOULD YOU",
+   "SET FOOT?"
+  ],
+  "description": "This island was a deadly anthrax test site in nineteen forty-two. Gruinard Island lies off Scotland and remained quarantined until decontamination in 1990.",
+  "hashtags": [
+   "#GruinardIsland",
+   "#Scotland",
+   "#Anthrax",
+   "#Biowarfare",
+   "#History"
+  ],
+  "hook_title": "POISONED ISLAND",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Gruinard Island.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Gruinard_Island.jpg/1920px-Gruinard_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Gruinard Island, off the northwest coast of Scotland. Most famous for being the test site for Britain's biological weapons. It was contaminated with anthrax for",
+   "credit": "Kevin Walsh from Oxford, England, CC BY 2.0",
+   "file": "photos/gruinard_island/p0.jpg"
+  },
+  {
+   "name": "File:Gruinard Island - 1981 - geograph.org.uk - 2252447.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Gruinard_Island_-_1981_-_geograph.org.uk_-_2252447.jpg/1920px-Gruinard_Island_-_1981_-_geograph.org.uk_-_2252447.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Gruinard Island - 1981",
+   "credit": "Helmut Zozmann, CC BY-SA 2.0",
+   "file": "photos/gruinard_island/p1.jpg"
+  },
+  {
+   "name": "File:An Eilid, Gruinard Island - geograph.org.uk - 4026042.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/An_Eilid%2C_Gruinard_Island_-_geograph.org.uk_-_4026042.jpg/1920px-An_Eilid%2C_Gruinard_Island_-_geograph.org.uk_-_4026042.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "An Eilid, Gruinard Island",
+   "credit": "Rude Health, CC BY-SA 2.0"
+  },
+  {
+   "name": "File:A View Of Gruinard Island - geograph.org.uk - 4026053.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/A_View_Of_Gruinard_Island_-_geograph.org.uk_-_4026053.jpg/1920px-A_View_Of_Gruinard_Island_-_geograph.org.uk_-_4026053.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "A View Of Gruinard Island",
+   "credit": "Rude Health, CC BY-SA 2.0"
+  },
+  {
+   "name": "File:View out to Gruinard Island - geograph.org.uk - 4066781.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/View_out_to_Gruinard_Island_-_geograph.org.uk_-_4066781.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "View out to Gruinard Island",
+   "credit": "Nigel Brown, CC BY-SA 2.0"
+  },
+  {
+   "name": "File:Gruinard Island - geograph.org.uk - 6728419.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gruinard_Island_-_geograph.org.uk_-_6728419.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "Gruinard Island",
+   "credit": "Sandy Gerrard, CC BY-SA 2.0"
+  }
+ ],
+ "lat": 57.8887,
+ "lon": -5.4705,
+ "shape": null,
+ "scale": null,
+ "next": null,
+ "v2": true
+}
