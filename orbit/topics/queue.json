@@ -514,9 +514,11 @@
  {
   "slug": "pituffik_space_base",
   "title": "Pituffik Space Base",
-  "lat": 76.53111111,
-  "lon": -68.70305556,
-  "status": "todo"
+  "lat": 76.5297,
+  "lon": -68.7233,
+  "status": "done",
+  "located": true,
+  "no": 40
  },
  {
   "slug": "svalbard_global_seed_vault",

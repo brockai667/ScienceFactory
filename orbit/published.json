@@ -427,5 +427,16 @@
   "due": "2026-12-18T09:00:00.000Z",
   "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_gruinard_island.mp4",
   "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_gruinard_island_tiktok.mp4"
+ },
+ "pituffik_space_base": {
+  "no": 40,
+  "services": [
+   "tiktok",
+   "youtube",
+   "instagram"
+  ],
+  "due": "2026-12-19T09:00:00.000Z",
+  "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_pituffik_space_base.mp4",
+  "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_pituffik_space_base_tiktok.mp4"
  }
 }

@@ -1,0 +1,322 @@
+{
+ "draft": {
+  "title": "Pituffik Space Base",
+  "feature_km": 3,
+  "hooks": [
+   {
+    "text": "This base hosts the northernmost deep water port in the world.",
+    "title": "NORTHMOST PORT"
+   },
+   {
+    "text": "This base lies farther north than any US installation, near the North Pole.",
+    "title": "FARTHEST NORTH"
+   },
+   {
+    "text": "This base operates the world’s most remote missile warning radar.",
+    "title": "REMOTE RADAR"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This base hosts the northernmost deep water port in the world.",
+    "overlay": {
+     "type": "rings",
+     "on": "base"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It is Pituffik Space Base on Greenland's northwest coast, formerly Thule.",
+    "overlay": null,
+    "react": null,
+    "photo": {
+     "index": 2,
+     "label": "Thule Greenland",
+     "on": "Pituffik"
+    }
+   },
+   {
+    "text": "Its runway is three thousand meters long in the high Arctic.",
+    "overlay": {
+     "type": "stamp",
+     "on": "three",
+     "label": "3,000 METERS LONG"
+    },
+    "react": {
+     "expr": "surprised",
+     "on": "three"
+    },
+    "photo": null
+   },
+   {
+    "text": "It lies twelve hundred ten kilometers north of the Arctic Circle.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The base runs a global missile-warning sensor network for NORAD.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It hosts the twelfth Space Warning Squadron, a ballistic missile early warning system.",
+    "overlay": {
+     "type": "stamp",
+     "on": "Space",
+     "label": "SPACE WARNING SQUADRON"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It was renamed Pituffik Space Base in twenty twenty-three.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "question": [
+   "WILL YOU",
+   "VISIT HERE?"
+  ],
+  "description": "This base hosts the northernmost deep water port in the world. Pituffik Space Base sits on Greenland’s northwest coast.",
+  "hashtags": [
+   "#Pituffik",
+   "#Greenland",
+   "#SpaceForce",
+   "#Arctic",
+   "#MissileWarning"
+  ],
+  "hook_title": "NORTHMOST PORT",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Snow Bunting (Plectrophenax nivalis), Thule, Greenland 1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Snow_Bunting_%28Plectrophenax_nivalis%29%2C_Thule%2C_Greenland_1.jpg/1920px-Snow_Bunting_%28Plectrophenax_nivalis%29%2C_Thule%2C_Greenland_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Male Snow Bunting in Breeding Plumage. Thule, Greenland.",
+   "credit": "Drew Avery, CC BY 2.0"
+  },
+  {
+   "name": "File:Assorted Icebergs (5396627551).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Assorted_Icebergs_%285396627551%29.jpg/1920px-Assorted_Icebergs_%285396627551%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Assorted Ice bergs Thule Greenland",
+   "credit": "Drew Avery, CC BY 2.0"
+  },
+  {
+   "name": "File:Air Greenland Bell 212 Helicopter (5392325560).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Air_Greenland_Bell_212_Helicopter_%285392325560%29.jpg/1920px-Air_Greenland_Bell_212_Helicopter_%285392325560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Thule Greenland",
+   "credit": "Drew Avery, CC BY 2.0",
+   "file": "photos/pituffik_space_base/p2.jpg"
+  },
+  {
+   "name": "File:Snow Bunting (Plectrophenax nivalis), Thule, Greenland 2.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Snow_Bunting_%28Plectrophenax_nivalis%29%2C_Thule%2C_Greenland_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "Male in Breeding Plumage Thule Greenland",
+   "credit": "Drew Avery, CC BY 2.0"
+  },
+  {
+   "name": "File:NASA's P-3 at Sunrise (8609997641).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/NASA%27s_P-3_at_Sunrise_%288609997641%29.jpg/1920px-NASA%27s_P-3_at_Sunrise_%288609997641%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "NASA's P-3B airborne laboratory on the ramp at Thule Air Base in Greenland early on the morning of Mar. 21, 2013. Credit: NASA/Goddard/Christy Hansen NASA's Ope",
+   "credit": "NASA Goddard Space Flight Center from Gr"
+  },
+  {
+   "name": "File:170907-N-PO203-087 (36922383276).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/170907-N-PO203-087_%2836922383276%29.jpg/1920px-170907-N-PO203-087_%2836922383276%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "An Air-Deployable Expendable Ice Buoy (AXIB) is deployed in the high Arctic near the North Pole from a Royal Danish Air Force C-130 aircraft operating out of Th",
+   "credit": "Office of Naval Research from Arlington,"
+  }
+ ],
+ "lat": 76.5297,
+ "lon": -68.7233,
+ "shape": [
+  [
+   76.47814,
+   -69.05693
+  ],
+  [
+   76.30006,
+   -68.58259
+  ],
+  [
+   76.30005,
+   -68.21067
+  ],
+  [
+   76.51796,
+   -68.21069
+  ],
+  [
+   76.51795,
+   -67.66347
+  ],
+  [
+   76.60004,
+   -67.66347
+  ],
+  [
+   76.6002,
+   -67.77791
+  ],
+  [
+   76.59258,
+   -67.79526
+  ],
+  [
+   76.58665,
+   -67.79393
+  ],
+  [
+   76.58386,
+   -67.80255
+  ],
+  [
+   76.57872,
+   -67.79371
+  ],
+  [
+   76.57386,
+   -67.84396
+  ],
+  [
+   76.58777,
+   -68.09971
+  ],
+  [
+   76.58426,
+   -68.22352
+  ],
+  [
+   76.59042,
+   -68.32294
+  ],
+  [
+   76.57953,
+   -68.34178
+  ],
+  [
+   76.57415,
+   -68.40229
+  ],
+  [
+   76.58504,
+   -68.5505
+  ],
+  [
+   76.59271,
+   -68.59588
+  ],
+  [
+   76.58784,
+   -68.58446
+  ],
+  [
+   76.58934,
+   -68.71043
+  ],
+  [
+   76.58719,
+   -68.72062
+  ],
+  [
+   76.58246,
+   -68.71661
+  ],
+  [
+   76.57867,
+   -68.74038
+  ],
+  [
+   76.572,
+   -68.75088
+  ],
+  [
+   76.56669,
+   -68.79627
+  ],
+  [
+   76.57035,
+   -68.81541
+  ],
+  [
+   76.57229,
+   -68.81139
+  ],
+  [
+   76.57164,
+   -68.83486
+  ],
+  [
+   76.56225,
+   -68.85061
+  ],
+  [
+   76.56185,
+   -68.89347
+  ],
+  [
+   76.55805,
+   -68.89765
+  ],
+  [
+   76.55585,
+   -68.85743
+  ],
+  [
+   76.56203,
+   -68.81327
+  ],
+  [
+   76.55752,
+   -68.77009
+  ],
+  [
+   76.54307,
+   -68.81368
+  ],
+  [
+   76.54442,
+   -68.8722
+  ],
+  [
+   76.53451,
+   -68.82137
+  ],
+  [
+   76.52802,
+   -68.83453
+  ],
+  [
+   76.52295,
+   -68.88975
+  ],
+  [
+   76.51976,
+   -68.89525
+  ],
+  [
+   76.51848,
+   -68.89197
+  ],
+  [
+   76.50292,
+   -68.96757
+  ],
+  [
+   76.48938,
+   -68.99602
+  ],
+  [
+   76.47814,
+   -69.05693
+  ]
+ ],
+ "scale": null,
+ "next": null,
+ "v2": true
+}
