@@ -521,6 +521,41 @@
   "no": 40
  },
  {
+  "slug": "rovaniemi",
+  "title": "Rovaniemi",
+  "lat": 66.5,
+  "lon": 25.73333333,
+  "status": "todo"
+ },
+ {
+  "slug": "christmas_island",
+  "title": "Christmas Island",
+  "lat": -10.49,
+  "lon": 105.6275,
+  "status": "todo"
+ },
+ {
+  "slug": "north_pole_alaska",
+  "title": "North Pole, Alaska",
+  "lat": 64.75111111,
+  "lon": -147.35194444,
+  "status": "todo"
+ },
+ {
+  "slug": "santa_claus_indiana",
+  "title": "Santa Claus, Indiana",
+  "lat": 38.11666667,
+  "lon": -86.92944444,
+  "status": "todo"
+ },
+ {
+  "slug": "bourtange",
+  "title": "Bourtange",
+  "lat": 53.0066,
+  "lon": 7.192,
+  "status": "todo"
+ },
+ {
   "slug": "svalbard_global_seed_vault",
   "title": "Svalbard Global Seed Vault",
   "lat": 78.23583333,
