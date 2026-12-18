@@ -525,14 +525,17 @@
   "title": "Rovaniemi",
   "lat": 66.5,
   "lon": 25.73333333,
-  "status": "todo"
+  "status": "skip",
+  "why": "2/5 z orbitu (model: Small urban patch, mostly forest and lakes.)"
  },
  {
   "slug": "christmas_island",
   "title": "Christmas Island",
-  "lat": -10.49,
-  "lon": 105.6275,
-  "status": "todo"
+  "lat": -10.4912,
+  "lon": 105.6232,
+  "status": "done",
+  "located": true,
+  "no": 41
  },
  {
   "slug": "north_pole_alaska",

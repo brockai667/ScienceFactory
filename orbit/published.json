@@ -438,5 +438,16 @@
   "due": "2026-12-19T09:00:00.000Z",
   "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_pituffik_space_base.mp4",
   "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_pituffik_space_base_tiktok.mp4"
+ },
+ "christmas_island": {
+  "no": 41,
+  "services": [
+   "tiktok",
+   "youtube",
+   "instagram"
+  ],
+  "due": "2026-12-20T09:00:00.000Z",
+  "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_christmas_island.mp4",
+  "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_christmas_island_tiktok.mp4"
  }
 }

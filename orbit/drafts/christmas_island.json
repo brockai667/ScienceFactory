@@ -1,0 +1,303 @@
+{
+ "draft": {
+  "title": "Christmas Island",
+  "feature_km": 135,
+  "hooks": [
+   {
+    "text": "This island was named on Christmas Day in sixteen forty three.",
+    "title": "NAMED ON CHRISTMAS"
+   },
+   {
+    "text": "These cliffs host over six hundred endemic species, a world record.",
+    "title": "ENDANGERED RICHNESS"
+   },
+   {
+    "text": "This island sits one hundred fifty five kilometres north west of Australia’s mainland.",
+    "title": "REMOTE ISLAND"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This island was named on Christmas Day in sixteen forty three.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It is Christmas Island, an Australian territory in the Indian Ocean.",
+    "overlay": null,
+    "react": null,
+    "photo": {
+     "index": 1,
+     "label": "ENDemic VINE",
+     "on": "territory"
+    }
+   },
+   {
+    "text": "The island covers one hundred thirty five square kilometres.",
+    "overlay": {
+     "type": "ruler",
+     "on": "one",
+     "label": "135 KM"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Britain annexed the island in eighteen eighty eight.",
+    "overlay": {
+     "type": "stamp",
+     "on": "annexed",
+     "label": "BRITAIN ANNEXED"
+    },
+    "react": {
+     "expr": "surprised",
+     "on": "annexed"
+    },
+    "photo": null
+   },
+   {
+    "text": "In two thousand twenty one about one thousand seven hundred lived here.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The main settlement is Flying Fish Cove on the northern coast.",
+    "overlay": {
+     "type": "stamp",
+     "on": "Flying",
+     "label": "MAIN SETTLEMENT"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Today sixty three percent of island is a national park.",
+    "overlay": {
+     "type": "stamp",
+     "on": "sixty",
+     "label": "63 PERCENT"
+    },
+    "react": null,
+    "photo": null
+   }
+  ],
+  "question": [
+   "WILL YOU",
+   "VISIT?"
+  ],
+  "description": "This island was named on Christmas Day in sixteen forty three. It is Christmas Island, an Australian external territory in the Indian Ocean.",
+  "hashtags": [
+   "#ChristmasIsland",
+   "#Australia",
+   "#Phosphate",
+   "#NationalPark",
+   "#FlyingFishCove"
+  ],
+  "hook_title": "NAMED ON CHRISTMAS",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Fregata minor male in flight 2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Fregata_minor_male_in_flight_2.jpg/1920px-Fregata_minor_male_in_flight_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "A flock of dozens of frigatebirds including this Great frigatebird, Fregata minor, performed aerial acrobatics, and were scooping up water from a pond on the fl",
+   "credit": "John Tann from Sydney, Australia, CC BY 2.0"
+  },
+  {
+   "name": "File:Hoya aldrichii 2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Hoya_aldrichii_2.jpg/1920px-Hoya_aldrichii_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Hoya aldrichii, a vine that is endemic to Christmas Island, Australia, April 2011.",
+   "credit": "John Tann from Sydney, Australia, CC BY 2.0",
+   "file": "photos/christmas_island/p1.jpg"
+  },
+  {
+   "name": "File:Senna occidentalis flower 1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Senna_occidentalis_flower_1.jpg/1920px-Senna_occidentalis_flower_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Yellow flower of Coffee Senna, Senna occidentalis. A weed of wastelands and roadsides. Christmas Island, Australia, April 2011.",
+   "credit": "John Tann from Sydney, Australia, CC BY 2.0"
+  },
+  {
+   "name": "File:Senna occidentalis bean 1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Senna_occidentalis_bean_1.jpg/1920px-Senna_occidentalis_bean_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Beans of Coffee Senna, Senna occidentalis. A weed of wastelands and roadsides. Christmas Island, Australia, April 2011.",
+   "credit": "John Tann from Sydney, Australia, CC BY 2.0"
+  },
+  {
+   "name": "File:Senna occidentalis leaf 1.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Senna_occidentalis_leaf_1.jpg/1920px-Senna_occidentalis_leaf_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Leaves of Coffee Senna, Senna occidentalis. A weed of wastelands and roadsides. Christmas Island, Australia, April 2011.",
+   "credit": "John Tann from Sydney, Australia, CC BY 2.0"
+  },
+  {
+   "name": "File:Tithonia diversifolia flower 2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Tithonia_diversifolia_flower_2.jpg/1920px-Tithonia_diversifolia_flower_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Mexican sunflower, Tithonia diversifolia is a weed of roadsides. Christmas Island, Australia, April 2011.",
+   "credit": "John Tann from Sydney, Australia, CC BY 2.0"
+  }
+ ],
+ "lat": -10.4912,
+ "lon": 105.6232,
+ "shape": [
+  [
+   -10.51245,
+   105.33015
+  ],
+  [
+   -10.56102,
+   105.33632
+  ],
+  [
+   -10.60627,
+   105.35382
+  ],
+  [
+   -10.64696,
+   105.38218
+  ],
+  [
+   -10.67824,
+   105.41754
+  ],
+  [
+   -10.69996,
+   105.45706
+  ],
+  [
+   -10.71353,
+   105.50359
+  ],
+  [
+   -10.74271,
+   105.54275
+  ],
+  [
+   -10.76059,
+   105.58334
+  ],
+  [
+   -10.77084,
+   105.63489
+  ],
+  [
+   -10.767,
+   105.69823
+  ],
+  [
+   -10.7544,
+   105.74274
+  ],
+  [
+   -10.73278,
+   105.78284
+  ],
+  [
+   -10.70108,
+   105.81875
+  ],
+  [
+   -10.668,
+   105.84279
+  ],
+  [
+   -10.62901,
+   105.86039
+  ],
+  [
+   -10.59739,
+   105.86816
+  ],
+  [
+   -10.5565,
+   105.89484
+  ],
+  [
+   -10.51599,
+   105.90974
+  ],
+  [
+   -10.4683,
+   105.9158
+  ],
+  [
+   -10.40646,
+   105.90915
+  ],
+  [
+   -10.35931,
+   105.89825
+  ],
+  [
+   -10.32035,
+   105.8824
+  ],
+  [
+   -10.28446,
+   105.85796
+  ],
+  [
+   -10.25097,
+   105.82179
+  ],
+  [
+   -10.22686,
+   105.7784
+  ],
+  [
+   -10.21548,
+   105.74049
+  ],
+  [
+   -10.21148,
+   105.70164
+  ],
+  [
+   -10.21595,
+   105.64069
+  ],
+  [
+   -10.22438,
+   105.6076
+  ],
+  [
+   -10.24146,
+   105.57066
+  ],
+  [
+   -10.24283,
+   105.52208
+  ],
+  [
+   -10.25353,
+   105.48024
+  ],
+  [
+   -10.27356,
+   105.44028
+  ],
+  [
+   -10.30059,
+   105.40675
+  ],
+  [
+   -10.34077,
+   105.37531
+  ],
+  [
+   -10.38039,
+   105.35697
+  ],
+  [
+   -10.46656,
+   105.33473
+  ],
+  [
+   -10.51245,
+   105.33015
+  ]
+ ],
+ "scale": null,
+ "next": null,
+ "v2": true
+}
