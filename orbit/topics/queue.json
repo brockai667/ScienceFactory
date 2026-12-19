@@ -540,9 +540,12 @@
  {
   "slug": "north_pole_alaska",
   "title": "North Pole, Alaska",
-  "lat": 64.75111111,
-  "lon": -147.35194444,
-  "status": "todo"
+  "lat": 64.7534,
+  "lon": -147.3676,
+  "status": "done",
+  "fails": 1,
+  "located": true,
+  "no": 42
  },
  {
   "slug": "santa_claus_indiana",

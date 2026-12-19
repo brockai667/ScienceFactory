@@ -1,0 +1,220 @@
+{
+ "title": "North Pole, Alaska",
+ "coords": "64.7534 N, 147.3676 W",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "music": "cine_616.mp3",
+ "start": {
+  "lat": 64.7534,
+  "lon": -147.3676
+ },
+ "source": "https://en.wikipedia.org/wiki/North_Pole,_Alaska",
+ "feature_km": 1.0,
+ "hook": "125 MILES SOUTH",
+ "series_no": 42,
+ "v2": true,
+ "outro": "loop",
+ "tail": 1.4,
+ "fly0": 1.3,
+ "description": "This city lies hundred twenty five miles south of the Arctic. North Pole, Alaska, United States, is famous for its Santa Claus House and holiday mail rush. Imagery: Esri, Maxar, Earthstar Geographics. Photo: RadioKAOS (CC BY-SA 3.0), Wikimedia Commons. Source: Wikipedia.",
+ "hashtags": [
+  "#northpole",
+  "#alaska",
+  "#santaclaus",
+  "#arctic",
+  "#travel",
+  "#satellite",
+  "#earthfromspace"
+ ],
+ "beats": [
+  {
+   "text": "This city lies hundred twenty five miles south of the Arctic.",
+   "cam": {
+    "lat": 64.7534,
+    "lon": -147.3676,
+    "z": 14.82
+   },
+   "rings": {
+    "lat": 64.7534,
+    "lon": -147.3676,
+    "km": [
+     0.6
+    ],
+    "on": "city"
+   },
+   "react": {
+    "expr": "surprised",
+    "on": "hundred",
+    "dur": 1.3
+   }
+  },
+  {
+   "text": "It is North Pole, Alaska, founded in fifty three, near Fairbanks.",
+   "cam": {
+    "lat": 64.7534,
+    "lon": -147.36676,
+    "z": 15.62
+   },
+   "photo": {
+    "file": "photos/north_pole_alaska/p2.jpg",
+    "label": "CITY HALL",
+    "credit": "RadioKAOS, CC BY-SA 3.0",
+    "on": "North",
+    "dur": 2.4
+   }
+  },
+  {
+   "text": "The Santa Claus House holds the world's largest fiberglass Santa statue.",
+   "cam": {
+    "lat": 64.75496,
+    "lon": -147.3676,
+    "z": 16.62
+   },
+   "stamp": {
+    "label": "LARGEST SANTA",
+    "on": "Santa"
+   }
+  },
+  {
+   "text": "The city had a population of two thousand two hundred forty-three in two thousand twenty.",
+   "cam": {
+    "lat": 64.75359,
+    "lon": -147.36805,
+    "z": 15.22
+   },
+   "ruler": {
+    "lat": 64.7534,
+    "lon": -147.3676,
+    "km": 1.0,
+    "label": "2,243",
+    "on": "population"
+   }
+  },
+  {
+   "text": "Two oil refineries powered the town before contamination shut them down.",
+   "cam": {
+    "lat": 64.75185,
+    "lon": -147.36398,
+    "z": 17.02
+   },
+   "fx": [
+    {
+     "kind": "scan",
+     "on": null,
+     "fallback": true
+    }
+   ]
+  },
+  {
+   "text": "The post office handles hundreds of thousands of letters to Santa.",
+   "cam": {
+    "lat": 64.75233,
+    "lon": -147.37012,
+    "z": 15.82
+   },
+   "stamp": {
+    "label": "MAIL TO SANTA",
+    "on": "post"
+   }
+  },
+  {
+   "text": "Today the town thrives on tourism, Christmas décor, and holiday mail.",
+   "cam": {
+    "lat": 64.7534,
+    "lon": -147.3676,
+    "z": 15.22
+   },
+   "moves": [
+    {
+     "lat": 64.7534,
+     "lon": -147.3676,
+     "z": 14.22,
+     "on": "Christmas",
+     "dur": 1.5
+    }
+   ]
+  }
+ ],
+ "shape": [
+  [
+   64.77687,
+   -147.42692
+  ],
+  [
+   64.77327,
+   -147.42689
+  ],
+  [
+   64.76798,
+   -147.4101
+  ],
+  [
+   64.76168,
+   -147.37608
+  ],
+  [
+   64.76176,
+   -147.38032
+  ],
+  [
+   64.757,
+   -147.38026
+  ],
+  [
+   64.75701,
+   -147.37607
+  ],
+  [
+   64.73869,
+   -147.37595
+  ],
+  [
+   64.73357,
+   -147.3631
+  ],
+  [
+   64.72998,
+   -147.34217
+  ],
+  [
+   64.73359,
+   -147.34216
+  ],
+  [
+   64.73359,
+   -147.32996
+  ],
+  [
+   64.73712,
+   -147.33621
+  ],
+  [
+   64.7372,
+   -147.30842
+  ],
+  [
+   64.74397,
+   -147.3084
+  ],
+  [
+   64.75579,
+   -147.34224
+  ],
+  [
+   64.76601,
+   -147.34087
+  ],
+  [
+   64.76971,
+   -147.38459
+  ],
+  [
+   64.77687,
+   -147.39307
+  ],
+  [
+   64.77687,
+   -147.42692
+  ]
+ ]
+}

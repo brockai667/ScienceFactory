@@ -1,0 +1,226 @@
+{
+ "draft": {
+  "title": "North Pole, Alaska",
+  "feature_km": 1,
+  "hooks": [
+   {
+    "text": "This city lies hundred twenty five miles south of the Arctic.",
+    "title": "125 MILES SOUTH"
+   },
+   {
+    "text": "This city receives hundreds of thousands of letters to Santa each December.",
+    "title": "HUNDREDS OF THOUSAND"
+   },
+   {
+    "text": "This city hosts the world’s largest fiberglass Santa statue.",
+    "title": "LARGEST SANTA"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This city lies hundred twenty five miles south of the Arctic.",
+    "overlay": {
+     "type": "rings",
+     "on": "city"
+    },
+    "react": {
+     "expr": "surprised",
+     "on": "hundred"
+    },
+    "photo": null
+   },
+   {
+    "text": "It is North Pole, Alaska, founded in fifty three, near Fairbanks.",
+    "overlay": null,
+    "react": null,
+    "photo": {
+     "index": 2,
+     "label": "CITY HALL",
+     "on": "North"
+    }
+   },
+   {
+    "text": "The Santa Claus House holds the world's largest fiberglass Santa statue.",
+    "overlay": {
+     "type": "stamp",
+     "on": "Santa",
+     "label": "LARGEST SANTA"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The city had a population of two thousand two hundred forty-three in two thousand twenty.",
+    "overlay": {
+     "type": "ruler",
+     "on": "population",
+     "label": "2,243"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Two oil refineries powered the town before contamination shut them down.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The post office handles hundreds of thousands of letters to Santa.",
+    "overlay": {
+     "type": "stamp",
+     "on": "post",
+     "label": "MAIL TO SANTA"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Today the town thrives on tourism, Christmas décor, and holiday mail.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "question": [
+   "WOULD YOU",
+   "MAIL HERE?"
+  ],
+  "description": "This city lies hundred twenty five miles south of the Arctic. North Pole, Alaska, United States, is famous for its Santa Claus House and holiday mail rush.",
+  "hashtags": [
+   "#NorthPole",
+   "#Alaska",
+   "#SantaClaus",
+   "#Arctic",
+   "#Travel"
+  ],
+  "hook_title": "125 MILES SOUTH",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:North Pole, Alaska - aerial view - P1040580.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/North_Pole%2C_Alaska_-_aerial_view_-_P1040580.jpg/1920px-North_Pole%2C_Alaska_-_aerial_view_-_P1040580.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Aerial view of a section of the Tanana River Valley east of Fairbanks. The Tanana River itself is in the bottom left corner; North Pole, AK, is above it, in the",
+   "credit": "Vmenkov, CC BY-SA 3.0"
+  },
+  {
+   "name": "File:North Pole, Alaska - aerial view - P1040581.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/North_Pole%2C_Alaska_-_aerial_view_-_P1040581.jpg/1920px-North_Pole%2C_Alaska_-_aerial_view_-_P1040581.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Aerial view of a section of the Tanana River Valley east of Fairbanks. The Tanana River itself is in the bottom left corner; North Pole, AK, is above it, in the",
+   "credit": "Vmenkov, CC BY-SA 3.0"
+  },
+  {
+   "name": "File:North Pole Alaska City Hall.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/North_Pole_Alaska_City_Hall.jpg/1920px-North_Pole_Alaska_City_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "The city hall of North Pole, Alaska.",
+   "credit": "RadioKAOS, CC BY-SA 3.0",
+   "file": "photos/north_pole_alaska/p2.jpg"
+  },
+  {
+   "name": "File:North Pole Alaska High School.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/North_Pole_Alaska_High_School.jpg/1920px-North_Pole_Alaska_High_School.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "North Pole High School in North Pole, Alaska.",
+   "credit": "RadioKAOS, CC BY-SA 3.0"
+  },
+  {
+   "name": "File:North Pole Alaska Roundabouts.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/North_Pole_Alaska_Roundabouts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "A close-up view of a roundabout in North Pole, Alaska, located where Badger Road becomes Santa Claus Lane and passes under the Richardson Highway. There are two",
+   "credit": "RadioKAOS, CC BY-SA 3.0"
+  },
+  {
+   "name": "File:By ovedc - North Pole, Alaska - 03.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/By_ovedc_-_North_Pole%2C_Alaska_-_03.jpg/1920px-By_ovedc_-_North_Pole%2C_Alaska_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "North Pole, Alaska",
+   "credit": "Ovedc, CC BY-SA 4.0"
+  }
+ ],
+ "lat": 64.7534,
+ "lon": -147.3676,
+ "shape": [
+  [
+   64.77687,
+   -147.42692
+  ],
+  [
+   64.77327,
+   -147.42689
+  ],
+  [
+   64.76798,
+   -147.4101
+  ],
+  [
+   64.76168,
+   -147.37608
+  ],
+  [
+   64.76176,
+   -147.38032
+  ],
+  [
+   64.757,
+   -147.38026
+  ],
+  [
+   64.75701,
+   -147.37607
+  ],
+  [
+   64.73869,
+   -147.37595
+  ],
+  [
+   64.73357,
+   -147.3631
+  ],
+  [
+   64.72998,
+   -147.34217
+  ],
+  [
+   64.73359,
+   -147.34216
+  ],
+  [
+   64.73359,
+   -147.32996
+  ],
+  [
+   64.73712,
+   -147.33621
+  ],
+  [
+   64.7372,
+   -147.30842
+  ],
+  [
+   64.74397,
+   -147.3084
+  ],
+  [
+   64.75579,
+   -147.34224
+  ],
+  [
+   64.76601,
+   -147.34087
+  ],
+  [
+   64.76971,
+   -147.38459
+  ],
+  [
+   64.77687,
+   -147.39307
+  ],
+  [
+   64.77687,
+   -147.42692
+  ]
+ ],
+ "scale": null,
+ "next": null,
+ "v2": true
+}
