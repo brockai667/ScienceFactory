@@ -363,8 +363,102 @@ def build_ass(words, keys, work):
 # ---------------------------------------------------------------- kamera
 def out_times(spec, total):
     """v2 slucka: (zaciatok odletu, koniec odletu) - zrkadlo uvodneho priletu, posledny snimok = prvy snimok."""
-    t1 = total - (GLOBE_T - 0.3)
-    return t1 - float(spec.get("out_fly", 1.3)), t1
+    t1 = total - (0.05 if open_pattern(spec) else GLOBE_T - 0.3)    # studeny start: navrat na 1. zaber, bez globusu
+    return t1 - float(spec.get("out_fly", 1.6 if open_pattern(spec) else 1.3)), t1
+
+
+# ---------------------------------------------------------------- studeny start (spec "open")
+# Data 12/2026: polovica ludi odide hned, zvysok v 4.-8. s po odhaleni miesta. Preto: snimok 0 = miesto zblizka + hak,
+# ziadny globus na zaciatku; 3 vzory otvorenia sa striedaju podla cisla dielu; druhy hak (spec "hook2") v 4.-8. s.
+OPENS = ("pullback", "snap", "locator")
+OPEN_END = 2.6               # kamera je na zabere haku (kruh okolo miesta)
+LOC_T = (0.25, 1.2)          # locator: maly globus s pinom (<= 1 s)
+
+
+def open_pattern(spec):
+    """None = stary uvod (prilet z globusu). "auto" -> vzor podla cisla dielu (po sebe iduce diely sa lisia)."""
+    o = spec.get("open")
+    if not o or not spec.get("v2"):
+        return None
+    if o in OPENS:
+        return o
+    return OPENS[int(spec.get("series_no") or 0) % len(OPENS)]
+
+
+def open_end(spec, beats):
+    """kedy kamera dorazi na zaber haku: najneskor 0,4 s pred druhou vetou"""
+    nb = beats[1]["t0"] if len(beats) > 1 and "t0" in beats[1] else 99.0
+    return max(1.6, min(OPEN_END, nb - 0.4))
+
+
+def open_detail(spec):
+    """najzvlastnejsi detail = najblizsi zaber, ktory si scenar vybral (alebo spec "open_at"); aspon +1,4 nad hakom"""
+    c0 = spec["beats"][0]["cam"]
+    if spec.get("open_at"):
+        d = spec["open_at"]
+        return (d["lat"], d["lon"], float(d.get("z", c0["z"] + 1.8)))
+    mid = spec["beats"][1:-1] or spec["beats"]
+    c = max(mid, key=lambda b: b["cam"]["z"])["cam"]
+    return (c["lat"], c["lon"], min(18.6, c0["z"] + 2.0, max(c["z"], c0["z"] + 1.4)))
+
+
+def open_keys(spec, beats):
+    """kluce kamery pre uvod: (druh, t0, t1, odkial, kam); prvy kluc zacina v 0 s = prvy snimok"""
+    pat = open_pattern(spec)
+    E = open_end(spec, beats)
+    c = beats[0]["cam"]; c0 = (c["lat"], c["lon"], c["z"])
+    d = open_detail(spec)
+    if pat == "pullback":                    # zacne tesne na detaile a hned couva na cele miesto
+        return [("pull", 0.0, E, d, c0)]
+    if pat == "snap":                        # miesto + peciatka haku, pomaly ponor, v ~1 s prudky zoom na detail, spat
+        a = (c0[0], c0[1], c0[2] + 0.35)
+        return [("lin", 0.0, 0.36 * E, a, (c0[0], c0[1], c0[2] + 0.65)),
+                ("snap", 0.36 * E, 0.51 * E, None, d), ("zfly", 0.7 * E, E, None, c0)]
+    a = (c0[0], c0[1], c0[2] + 0.6)           # locator: miesto zblizka, cuvne, maly globus s pinom, uder dnu na detail, spat
+    return [("lin", 0.0, 0.46 * E, a, (c0[0], c0[1], c0[2] + 0.2)),
+            ("snap", 0.46 * E, 0.61 * E, None, d), ("zfly", 0.76 * E, E, None, c0)]
+
+
+ZOOMK = ("pull", "snap", "lin", "zfly")
+
+
+def unmerc(x, y, z):
+    wz = 256 * 2 ** z
+    return math.degrees(math.atan(math.sinh(math.pi * (1 - 2 * y / wz)))), x / wz * 360 - 180
+
+
+def zoom_center(p0, p1, z):
+    """stred kamery pri zoome z p0 do p1 tak, aby jeden bod obrazu ostal na mieste (bez bocneho sklzu detailu)"""
+    if abs(p1[2] - p0[2]) < 0.3:
+        u = 0.0 if p1[2] == p0[2] else (z - p0[2]) / (p1[2] - p0[2])
+        return p0[0] + (p1[0] - p0[0]) * u, p0[1] + (p1[1] - p0[1]) * u
+    x0, y0 = merc(p0[0], p0[1], 0); x1, y1 = merc(p1[0], p1[1], 0)
+    s0, s1, sz = 2 ** p0[2], 2 ** p1[2], 2 ** z
+    fx, fy = (s1 * x1 - s0 * x0) / (s1 - s0), (s1 * y1 - s0 * y0) / (s1 - s0)
+    return unmerc(fx + (x0 - fx) * s0 / sz, fy + (y0 - fy) * s0 / sz, 0)
+
+
+def retime_ring(spec, beats, words):
+    """studeny start: kruh okolo miesta az ked kamera doleti na zaber haku (pocas zoomu by bol mimo obrazovky)"""
+    r = beats[0].get("rings")
+    if not open_pattern(spec) or not r:
+        return
+    E = open_end(spec, beats) - 0.25
+    if word_at(words, beats[0], r.get("on"), 0.3) >= E:
+        return
+    later = [w for w in words if w["b"] is beats[0] and w["s"] >= E and len(w["k"]) > 2]
+    ws = [w for w in words if w["b"] is beats[0]]
+    pick = later[0] if later else (ws[-1] if ws else None)
+    if pick:
+        r["on"] = pick["k"]
+
+
+def hook2_time(spec, beats, words):
+    h = spec.get("hook2")
+    if not h:
+        return None
+    b = beats[min(len(beats) - 1, int(h.get("beat", 1)))]
+    return word_at(words, b, h.get("on"), 0.3) if "t0" in b else None
 
 
 def camera_track(spec, beats, total, words=()):
@@ -374,9 +468,13 @@ def camera_track(spec, beats, total, words=()):
     drift0 = float(spec.get("drift0", 0.24)) if v2 else drift_k   # v2: po pristati kamera hned pokracuje dnu (ziadne statie)
     keys = []
     prev = None
+    pat = open_pattern(spec)
     for i, b in enumerate(beats):
         c = b["cam"]
-        if i == 0:
+        if i == 0 and pat:                                    # studeny start: snimok 0 = miesto, ziadny globus
+            for j, (k, a, e, p0, p1) in enumerate(open_keys(spec, beats)):
+                keys.append((k, a, e, p0 or keys[-1][4], p1))  # zaciatok = ciel predosleho (v2 ho aj tak prepocita)
+        elif i == 0:
             t_fly0 = GLOBE_T - 0.3
             keys.append(("fly", t_fly0, t_fly0 + float(spec.get("fly0", 1.5)),   # miesto musi byt na obrazovke do ~3 s (hook)
                          (c["lat"], c["lon"], GLOBE_ZEND), (c["lat"], c["lon"], c["z"])))
@@ -384,7 +482,14 @@ def camera_track(spec, beats, total, words=()):
             mv = min(1.7, max(0.9, 0.4 * (b["t1"] - b["t0"]))) if abs(c["z"] - prev["z"]) > 0.5 else 1.0
             if c.get("hop"):                                  # let k dalsiemu cielu: von do vesmiru, presun, dnu
                 mv = min(3.2, max(2.2, 0.5 * (b["t1"] - b["t0"])))
-            keys.append(("hop" if c.get("hop") else "fly", b["t0"] - 0.15, b["t0"] - 0.15 + mv,
+            k0 = b["t0"] - 0.15
+            if pat and spec.get("hook2") and i == int(spec["hook2"].get("beat", 1)):   # kamera sa pohne s druhym hakom
+                k0 = max(k0, min(b["t1"] - mv, hook2_time(spec, beats, words) - 0.1))
+            h2k = k0 > b["t0"] - 0.15
+            if h2k:                                           # s druhym hakom: dlhsi plynuly pohyb (ziadne ticho po udere)
+                mv = max(mv, min(2.0, b["t1"] - k0))
+            kind = "hop" if c.get("hop") else "zfly" if h2k else "fly"
+            keys.append((kind, k0, k0 + mv,
                          (prev["lat"], prev["lon"], prev["z"]), (c["lat"], c["lon"], c["z"])))
         prev = c
         for m in b.get("moves", []):                          # v2: dalsie pohyby kamery vnutri beatu (na slovo)
@@ -395,7 +500,9 @@ def camera_track(spec, beats, total, words=()):
     if spec.get("outro") == "loop":                           # v2: odlet spat na globus (slucka)
         a0, a1 = out_times(spec, total)
         c0 = beats[0]["cam"]
-        keys.append(("out", a0, a1, (prev["lat"], prev["lon"], prev["z"]), (c0["lat"], c0["lon"], GLOBE_ZEND)))
+        tgt = keys[0][3] if pat else (c0["lat"], c0["lon"], GLOBE_ZEND)   # studeny start: spat na prvy snimok
+        keys.append(("out", a0, a1, (prev["lat"], prev["lon"], prev["z"]), tgt))
+    j_land = len(open_keys(spec, beats)) - 1 if pat else 0    # po tomto kluci kamera "dycha" drift0
 
     def at(t, upto, starts):
         cur = None
@@ -404,18 +511,21 @@ def camera_track(spec, beats, total, words=()):
             if t < a:
                 continue
             p0 = starts[j]
-            u = ease((t - a) / max(0.05, bnd - a))
+            x = min(1.0, max(0.0, (t - a) / max(0.05, bnd - a)))
+            u = x if kind == "lin" else 1 - (1 - x) ** 3 if kind == "pull" else 1 - (1 - x) ** 2 if kind == "snap" else ease(x)
             # z: pri velkej zmene "skok von a dnu" by bol prehnany - staci plynuly log-zoom
             lat = p0[0] + (p1[0] - p0[0]) * u
             lon = p0[1] + (p1[1] - p0[1]) * u
             z = p0[2] + (p1[2] - p0[2]) * u
+            if kind in ZOOMK or (pat and kind == "out"):    # studeny start: cisty zoom okolo pevneho bodu (detail nevyleti)
+                lat, lon = zoom_center(p0, p1, z)
             if kind == "hop":                               # obluk: presun sa deje vysoko nad Zemou (z ~4 v strede)
                 v = min(1.0, max(0.0, (t - a) / max(0.05, bnd - a)))
                 w = ease(min(1.0, max(0.0, (v - 0.25) / 0.5)))
                 lat, lon = p0[0] + (p1[0] - p0[0]) * w, p0[1] + (p1[1] - p0[1]) * w
                 dip = max(0.0, (p0[2] + p1[2]) / 2 - 4.0)
                 z = p0[2] + (p1[2] - p0[2]) * ease(v) - dip * math.sin(math.pi * v)
-            drift = 0.0 if kind == "out" else max(0.0, t - bnd) * (drift0 if j == 0 else drift_k)   # pomaly dych kamery po dolete
+            drift = 0.0 if kind == "out" else max(0.0, t - bnd) * (drift0 if j == j_land else drift_k)   # pomaly dych kamery po dolete
             cur = (lat, lon, z + drift)
         return cur
 
@@ -430,7 +540,7 @@ def camera_track(spec, beats, total, words=()):
         cur = at(f / FPS, len(keys), starts)
         if cur is None:
             cur = (beats[0]["cam"]["lat"], beats[0]["cam"]["lon"], GLOBE_ZEND)
-        frames.append(cur)
+        frames.append(tuple(float(v) for v in cur))          # numpy skalar by spravil snimku float64 (efekty s cv2 padnu)
     return frames
 
 
@@ -508,6 +618,9 @@ def draw_overlays(fr, t, cam, spec, beats, words):
     # vyhladavaci riadok: pise suradnice 0,15-1,4 s, drzi do konca 1. beatu
     b0 = beats[0]
     hold = float(spec.get("intro_hold", 2.3)) if spec.get("v2") else b0["t1"]   # v2: banner zmizne, ked kamera doleti
+    pat = open_pattern(spec)
+    if pat:                                                   # studeny start: hak drzi celu 1. vetu, suradnice za 0,5 s
+        hold = b0["t1"] - 0.1
     if spec.get("outro") == "loop":                           # v2: koniec = globus + (volitelne) otazka pre divaka
         tau = spec.get("_total", 1e9) - t
         if tau < 0.45:
@@ -522,13 +635,16 @@ def draw_overlays(fr, t, cam, spec, beats, words):
             cut = len(hw) if len(spec["hook"]) <= 12 or len(hw) < 2 else min(
                 range(1, len(hw)), key=lambda c: max(len(" ".join(hw[:c])), len(" ".join(hw[c:]))))
             ua = ease(min(1.0, (0.45 - tau) / 0.4))
-            for i, ln in enumerate([" ".join(hw[:cut]), " ".join(hw[cut:])]):
-                if ln:
-                    lab = text_rgba(ln, 104, fill=(255, 214, 0, 255) if i else (255, 255, 255, 255), box=(0, 0, 0, 185))
-                    paste_rgba(fr, lab, int(W / 2 - lab.shape[1] / 2), 300 + i * 150 - int(25 * ua), ua)
+            if open_pattern(spec):                            # studeny start: presne ako snimok 0
+                hook_title(fr, 0.0, [" ".join(hw[:cut]), " ".join(hw[cut:])], open_pattern(spec), ua)
+            else:
+                for i, ln in enumerate([" ".join(hw[:cut]), " ".join(hw[cut:])]):
+                    if ln:
+                        lab = text_rgba(ln, 104, fill=(255, 214, 0, 255) if i else (255, 255, 255, 255), box=(0, 0, 0, 185))
+                        paste_rgba(fr, lab, int(W / 2 - lab.shape[1] / 2), 300 + i * 150 - int(25 * ua), ua)
     if t < hold + 0.3:
         s = spec["coords"]
-        k = int(len(s) * min(1.0, max(0.0, (t - 0.15) / 1.25)))
+        k = int(len(s) * min(1.0, max(0.0, t / 0.5 if pat else (t - 0.15) / 1.25)))
         a = 1.0 if t < hold - 0.1 else max(0.0, 1 - (t - hold + 0.1) / 0.4)
         paste_rgba(fr, search_bar(s[:k], k < len(s)), 60, 130, a)
         if spec.get("series_no") is not None:                 # odznak serie nad pravym koncom vyhladavaca
@@ -540,10 +656,13 @@ def draw_overlays(fr, t, cam, spec, beats, words):
             hw = spec["hook"].split()
             cut = len(hw) if len(spec["hook"]) <= 12 or len(hw) < 2 else min(
                 range(1, len(hw)), key=lambda c: max(len(" ".join(hw[:c])), len(" ".join(hw[c:]))))
-            for i, ln in enumerate([" ".join(hw[:cut]), " ".join(hw[cut:])]):
-                if ln:
-                    lab = text_rgba(ln, 104, fill=(255, 214, 0, 255) if i else (255, 255, 255, 255), box=(0, 0, 0, 185))
-                    paste_rgba(fr, lab, int(W / 2 - lab.shape[1] / 2), 300 + i * 150 - int(25 * (1 - ease(min(1, t / 0.25)))), a)
+            if pat:
+                hook_title(fr, t, [" ".join(hw[:cut]), " ".join(hw[cut:])], pat, a)
+            else:
+                for i, ln in enumerate([" ".join(hw[:cut]), " ".join(hw[cut:])]):
+                    if ln:
+                        lab = text_rgba(ln, 104, fill=(255, 214, 0, 255) if i else (255, 255, 255, 255), box=(0, 0, 0, 185))
+                        paste_rgba(fr, lab, int(W / 2 - lab.shape[1] / 2), 300 + i * 150 - int(25 * (1 - ease(min(1, t / 0.25)))), a)
     for b in beats:
         if not (b["t0"] - 0.1 <= t < b["t1"] + 0.1):
             continue
@@ -604,6 +723,113 @@ def draw_overlays(fr, t, cam, spec, beats, words):
                     lab = text_rgba(r["name"], 52, fill=(20, 20, 20, 255), box=(255, 214, 40, 240), pad=14)
                     ly = max(240, int(pts[:, 1].min() - (lab.shape[0] - 8) / 2))
                     paste_rgba(fr, lab, int(pts[:, 0].mean() - lab.shape[1] / 2), ly, min(1.0, u))
+
+
+def hook_title(fr, t, lines, pat, a=1.0):
+    """hak pri studenom starte: citatelny uz na snimku 0. snap = cervena peciatka (dopad 1,18 -> 1), inak dva riadky
+    (biely + zlty) a druhy riadok dobehne zboku za 0,3 s (pohyb do 0,5 s)."""
+    if a <= 0:
+        return
+    if pat == "snap":
+        s = 1 + 0.18 * (1 - ease(min(1.0, t / 0.22)))
+        for i, ln in enumerate(l for l in lines if l):
+            k = ("hookstamp", ln, i)
+            if k not in _sb:
+                im, p = rotate_rgba(text_rgba(ln, 112, fill=(255, 255, 255, 255), box=(214, 40, 40, 240)), -4 if i == 0 else 3)
+                _sb[k] = im
+            paste_scaled(fr, _sb[k], W / 2, 380 + i * 160, s, a)
+        return
+    for i, ln in enumerate(lines):
+        if ln:
+            k = ("hookline", ln, i)
+            if k not in _sb:
+                _sb[k] = text_rgba(ln, 104, fill=(255, 214, 0, 255) if i else (255, 255, 255, 255), box=(0, 0, 0, 185))
+            lab = _sb[k]
+            s = 1 + 0.1 * (1 - ease(min(1.0, t / 0.35))) if i else 1.0      # zlty riadok dosadne (citatelny od 0 s)
+            paste_scaled(fr, lab, W / 2, 300 + i * 150 + lab.shape[0] / 2, s, a)
+
+
+_mg = {}
+def mini_globe(lat0, lon0, R):
+    """maly globus (RGBA) so stredom na mieste - locator pri studenom starte"""
+    n = 2 * R + 60
+    if n not in _mg:
+        _mg[n] = np.mgrid[0:n, 0:n].astype(np.float32)
+    yy, xx = _mg[n]
+    tex = globe_tex(); m = tex.shape[0]
+    x = (xx - n / 2) / R; y = -(yy - n / 2) / R
+    rho = np.sqrt(x * x + y * y); c = np.arcsin(np.clip(rho, 0, 1))
+    p0, l0 = math.radians(lat0), math.radians(lon0)
+    rs = np.where(rho == 0, 1e-9, rho)
+    lat = np.arcsin(np.clip(np.cos(c) * math.sin(p0) + y * np.sin(c) * math.cos(p0) / rs, -1, 1))
+    lon = l0 + np.arctan2(x * np.sin(c), rs * np.cos(c) * math.cos(p0) - y * np.sin(c) * math.sin(p0))
+    latc = np.clip(lat, -1.4844, 1.4844)
+    mx = ((np.degrees(lon) + 180) % 360) / 360 * m
+    my = (1 - np.arcsinh(np.tan(latc)) / math.pi) / 2 * m
+    img = cv2.remap(tex, mx.astype(np.float32), my.astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_WRAP)
+    img = img.astype(np.float32) * np.clip(np.cos(c) * 0.55 + 0.6, 0, 1)[..., None]
+    rim = np.exp(-np.abs(rho - 1) * R / 6.0)
+    img = img + rim[..., None] * np.array([255, 170, 90], np.float32) * 0.6
+    alpha = np.clip((1 - rho) * R + 0.5, 0, 1) + np.exp(-np.clip(rho - 1, 0, None) * R / 10.0) * (rho >= 1) * 0.8
+    out = np.dstack([np.clip(img[..., ::-1], 0, 255), np.clip(alpha, 0, 1) * 255])   # RGBA ako text_rgba
+    return out.astype(np.uint8)
+
+
+def punch(fr, k):
+    """digitalny zoom do stredu (uder kamery)"""
+    M = np.float32([[k, 0, (1 - k) * W / 2], [0, k, (1 - k) * H / 2]])
+    return cv2.warpAffine(fr, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+
+
+def flash(fr, t, t0, dur=0.12, k=0.45):
+    if 0 <= t - t0 < dur:
+        f = k * (1 - (t - t0) / dur) ** 2
+        fr[:] = fr * (1 - f) + 255 * f
+
+
+def draw_open(fr, t, cam, spec, beats, words, pat, h2):
+    """studeny start: bliesk pri udere dnu, locator (maly globus <= 1 s), druhy hak v 4.-8. s (bliesk + peciatka)"""
+    if pat:
+        for k, a, *_ in open_keys(spec, beats):
+            if k == "snap":
+                flash(fr, t, a, 0.1, 0.35)
+    if pat == "locator" and LOC_T[0] <= t < LOC_T[1]:
+        st = spec.get("start") or beats[0]["cam"]
+        u = (t - LOC_T[0]) / (LOC_T[1] - LOC_T[0])
+        sc = back_ease(t - LOC_T[0], 0.25) * min(1.0, (LOC_T[1] - t) / 0.2)
+        g = mini_globe(st["lat"], st["lon"] + 14 * (1 - u), 150)
+        gx, gy = W - 230, 790
+        if sc > 0.05:
+            px, py = screen_xy(st["lat"], st["lon"], cam)
+            cv2.line(fr, (int(gx), int(gy)), (int(px), int(py)), (255, 255, 255), 3, cv2.LINE_AA)
+            paste_scaled(fr, g, gx, gy, sc)
+            rr = int((14 + 30 * ((t - LOC_T[0]) % 0.5) / 0.5) * sc)
+            cv2.circle(fr, (int(gx), int(gy)), 12, RED, -1, cv2.LINE_AA)
+            cv2.circle(fr, (int(gx), int(gy)), rr, RED, 4, cv2.LINE_AA)
+    h = spec.get("hook2")
+    if h2 is None or not h or t < h2:
+        return
+    b = beats[min(len(beats) - 1, int(h.get("beat", 1)))]
+    end = b["t1"] - 0.05
+    if t >= end:
+        return
+    flash(fr, t, h2, 0.12, 0.45)
+    if any(c0 - 0.1 <= t < c1 for c0, c1, _ in ORBI.get("cards", [])):   # fotka prisla po hake: peciatka ustupi
+        return
+    y = 420
+    words_ = str(h["label"]).split()
+    cut = len(words_) if len(h["label"]) <= 13 or len(words_) < 2 else min(
+        range(1, len(words_)), key=lambda c: max(len(" ".join(words_[:c])), len(" ".join(words_[c:]))))
+    for i, ln in enumerate([" ".join(words_[:cut]), " ".join(words_[cut:])]):
+        dt = t - h2 - 0.5 * i                                 # druhy riadok dopadne o 0,5 s neskor (dalsia udalost)
+        if not ln or dt < 0:
+            continue
+        sc = 1 + 0.4 * (1 - back_ease(dt, 0.22)) if dt < 0.22 else 1.0
+        al = min(1.0, dt / 0.06, (end - t) / 0.25)
+        k = ("hook2", ln, i)
+        if k not in _sb:
+            _sb[k] = rotate_rgba(text_rgba(ln, 96, fill=(20, 20, 20, 255), box=(255, 214, 0, 245)), 3 if i == 0 else -2)[0]
+        paste_scaled(fr, _sb[k], W / 2, y + i * 140, sc, al)
 
 
 def badge(no):
@@ -1161,6 +1387,7 @@ def prep_orbi(spec, beats, words, work):
         bl.append(t); t += rng.uniform(2.4, 4.8)
     ORBI["blinks"] = bl
     ev = []                                                  # (t0, t1, druh, data)
+    h2 = hook2_time(spec, beats, words)
     for b in beats:
         r = b.get("react")
         if r:
@@ -1183,6 +1410,8 @@ def prep_orbi(spec, beats, words, work):
                 ev.append((t0 + 1.35, t0 + 2.0, "expr", "wink"))
             if f["kind"] == "follow":
                 ev.append((t0 + 0.75, t0 + 2.2, "expr", "happy"))
+    if h2 is not None:                                       # druhy hak: Orbi sa zlakne
+        ev.append((h2, h2 + 1.0, "expr", "surprised"))
     ORBI["events"] = ev
     mods = []                                                # klobuk v minulosti, otocka pri dopade, naklon pri otazke
     sw = sepia_window(beats, words)
@@ -1202,6 +1431,8 @@ def prep_orbi(spec, beats, words, work):
         p = b.get("photo")
         if p:
             t0 = word_at(words, b, p.get("on"), 0.3)
+            if h2 is not None and h2 - 1.5 < t0 < h2 + 1.4:  # druhy hak ma 1,4 s pre seba, fotka az po nom
+                t0 = min(h2 + 1.4, b["t1"] - 1.2)
             t1 = min([t0 + p.get("dur", 2.8)] + [s - 0.15 for s in ov if s > t0 + 1.2])   # fotka nezakryje dalsi overlay
             cards.append((t0, t1, photo_card(os.path.join(HERE, p["file"]), p["label"], p["credit"])))
     ORBI["cards"] = cards
@@ -1359,7 +1590,17 @@ def mix_audio(spec, voice, total, beats, work, words=()):
         a = max(0, int(t * SR)); arr[a:a + len(x)] += x[:max(0, n - a)]
     vp = float(np.percentile(np.abs(v), 99.9))              # spicka hlasu; efekty -18 az -12 dB pod nou
     db = lambda d: vp * 10 ** (d / 20)
-    put(GLOBE_T - 1.0, sfx_whoosh(1.8, rng) * 1.2)          # ponor z glóbusu
+    pat = open_pattern(spec)
+    if not pat:
+        put(GLOBE_T - 1.0, sfx_whoosh(1.8, rng) * 1.2)      # ponor z glóbusu
+    else:                                                   # studeny start: svist pri cuvnuti / udere dnu, pop locatora
+        for k, a, *_ in open_keys(spec, beats):
+            if k in ("pull", "snap"):
+                w = sfx_whoosh(0.9 if k == "snap" else 1.6, rng)
+                put(max(0.0, a - (0.35 if k == "snap" else 0.0)), w / (np.abs(w).max() + 1e-9) * db(-12))
+        if pat == "locator":
+            put(LOC_T[0], sfx.pop(SR, rng, f0=1100) * db(-15))
+    h2 = hook2_time(spec, beats, words)
     if spec.get("outro") == "loop":
         put(out_times(spec, total)[0] - 0.1, sfx_whoosh(1.8, rng)[::-1])   # odlet spat na globus
     prev = beats[0]["cam"]
@@ -1453,6 +1694,10 @@ def mix_audio(spec, voice, total, beats, work, words=()):
                 for j in range(3):
                     n0 = int(0.5 * SR); tt = np.arange(n0) / SR
                     put(ts + 0.3 * j, np.sin(2 * math.pi * 1250 * tt) * np.exp(-tt / 0.12) * db(-18 - 4 * j), ev)
+    if h2 is not None:                                      # druhy hak: nabeh + uder
+        put(h2 - 0.75, sfx.riser(SR, rng, 0.75) * db(-14), ev)
+        put(h2, sfx_boom(rng, 0.9) / 1.5 * db(-13), ev)
+        stamps.append(h2)
     fx += ev
     msrc = os.path.join(ROOT, "assets", "music", spec.get("music", "cine_616.mp3"))
     subprocess.run([FF, "-y", "-i", msrc, "-t", str(total + 3), "-ar", str(SR), "-ac", "1", "m.wav"],
@@ -1481,7 +1726,7 @@ def prefetch(spec, cams):
     n = 2 ** GLOBE_LEVEL
     need |= {(GLOBE_LEVEL, x, y) for x in range(n) for y in range(n)}
     for i, (lat, lon, z) in enumerate(cams):
-        if i * 1.0 / FPS < GLOBE_T - 0.35:
+        if i * 1.0 / FPS < GLOBE_T - 0.35 and not open_pattern(spec):   # studeny start: mapa uz od snimku 0
             continue
         for L, _ in levels_for(z):
             tx0, ty0, tx1, ty1, *_ = level_window(lat, lon, z, L)
@@ -1507,15 +1752,21 @@ def render(spec, beats, words, cams, total, work, out):
     sw = sepia_window(beats, words)
     loop = spec.get("outro") == "loop"
     total = spec.get("_total", len(cams) / FPS)
+    pat = open_pattern(spec)
+    h2 = hook2_time(spec, beats, words)
     for f, cam in enumerate(cams):
         t = f / FPS
         tg = t if t < GLOBE_T else (total - t if loop and total - t < GLOBE_T else None)   # cas na globuse (uvod / zrkadlovy koniec)
+        if pat:
+            tg = None                                         # studeny start: globus len ako maly locator
         if tg is not None:
             g = render_globe(*globe_params(spec, tg))
             mix = min(1.0, max(0.0, (tg - (GLOBE_T - 0.3)) / 0.3))
             fr = g if mix <= 0 else g * (1 - mix) + render_flat(*cam) * mix
         else:
             fr = render_flat(*cam)
+        if h2 is not None and 0 <= t - h2 < 0.45:              # druhy hak: uder kamery (digitalny zoom) + bliesk
+            fr = punch(fr, 1 + 0.09 * (1 - ease((t - h2) / 0.45)))
         fr = fr * vig
         gp = globe_params(spec, tg) if tg is not None and tg < GLOBE_T - 0.3 else None
         ocam = cam if gp is None else (gp[0], gp[1], math.log2(2 * math.pi * gp[2] / 256))
@@ -1524,6 +1775,7 @@ def render(spec, beats, words, cams, total, work, out):
         draw_impact(fr, t, ocam, spec, beats, words)
         draw_overlays(fr, t, ocam, spec, beats, words)
         draw_cards(fr, t)
+        draw_open(fr, t, ocam, spec, beats, words, pat, h2)
         draw_orbi(fr, t, ocam)
         film_post(fr, t, sw)
         if t < 0.12 and not loop:                             # slucka: prvy snimok = posledny, bez stmievacky
@@ -1551,6 +1803,7 @@ def main():
     beats = spec["beats"]
     print("1) hlas"); voice, total = tts(spec, beats, work); total += float(spec.get("tail", 0.6)); spec["_total"] = total; print(f"   {total:.1f} s")
     print("2) casy slov"); words = word_times(beats, work)
+    retime_ring(spec, beats, words)
     keys = set()
     for b in beats:
         for k in ("ruler", "rings", "tag", "stamp", "scale", "highlight"):

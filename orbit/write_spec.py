@@ -178,13 +178,13 @@ V2_BEAT_MAX = 16              # najdlhsi beat v referenciach ma 16 slov
 V2_CHARS = 500                # referencie maju 395-476 znakov; 473 znakov = 32,3 s videa, Pripjat s 570 hovorenymi = 39 s
 SYSTEM_V2 = """You write narration for a 30 second vertical video about a place seen on a satellite map.
 The camera lands on the place at second 0 and keeps moving all the time. A voice reads every word.
-Viewers leave in seconds 4-8 if nothing proves the first sentence, and they leave at any goodbye. So the video starts with the claim, proves it at once, and ends on the strongest fact (it then loops back to the start).
+Viewers leave in seconds 4-8 if nothing proves the first sentence or the question feels answered, and they leave at any goodbye. So the video starts with a claim that raises a question, hits a second surprise at seconds 4-8, and answers the question only at the end (it then loops back to the start).
 
 Structure, exactly 7 beats, 64 to 78 short words in total (about 420 characters, never more than 460), one or two short spoken sentences per beat (max 16 words per beat), plain English:
-1. Hook, spoken from second 0. Start by naming what the viewer sees right now ("This island...", "This lake...", "These three shapes...", "Thousands of people once lived on this tiny island.") and add the most surprising true fact: a number, an age or an impossibility. Write 3 different candidates in "hooks"; beat 1 text is your best one.
-2. Proof: name the place and where it is, and back up the hook in plain words ("It is Surtsey, and it burst out of the sea off Iceland."). A photo of the place appears on this beat: give it a photo cue if the list has a photo that clearly shows the place.
+1. Hook, spoken from second 0. Start by naming what the viewer sees right now ("This island...", "This lake...", "These three shapes...", "Thousands of people once lived on this tiny island.") and add the most surprising true fact: a number, an age or an impossibility. The fact must raise a question the picture alone cannot answer (why is it empty, how did it form, who made it); the answer comes only in beat 7. Write 3 different candidates in "hooks"; beat 1 text is your best one.
+2. Second hook, spoken at seconds 4-8 where viewers leave: a NEW surprising fact the hook did not say (a number, a ban, a record, what happened there), with the place name if it fits ("It is Surtsey, and it burst out of the sea off Iceland."). It must not answer the hook's question yet. Give it a "hook2" title. A photo of the place appears on this beat: give it a photo cue if the list has a photo that clearly shows the place.
 3-6. One new concrete fact per beat, each about something the camera can show while it flies over the place: its size, its depth, one part of it, what happens there, who goes there, what changed.
-7. The strongest fact you have left, best about the place today or a twist. This is the last line of the video: no goodbye, no summary, no question.
+7. The payoff: the fact that answers the question the hook raised, or the strongest fact you have left (the place today or a twist). This is the last line of the video: no goodbye, no summary, no question.
 - No questions anywhere in the narration and no question marks. No intro ("Today", "Let's", "Welcome", "Did you know").
 - Never sign off: no "follow", "subscribe", "next target", "next scan", "Orbi out", "see you".
 - Never tease a later fact ("wait till you hear", "stay to the end", "you'll see"): say the fact itself.
@@ -227,11 +227,13 @@ Visual cues (each "on" is ONE word copied exactly from that beat's text, where t
 - No filler that only comments on the fact ("which is amazing", "truly remarkable"). End each beat on the fact.
 - react (1 or 2 in the whole video, the robot's face reacts): {"expr":"surprised" or "happy","on":word} on the most shocking fact.
 - photo (beat 2, plus at most one more in beats 3-6, never in beat 1 or beat 7): {"index":N,"label":"SHORT CAPTION","on":word} using a photo from the list.
+- "hook2": {"title":"2-4 WORDS","on":word} for beat 2: the new fact of beat 2 in 2-4 words, ALL CAPS, max 22 characters, taken from beat 2's own words (its number in digits), shown big with a flash on the word "on" ("100+ YEARS QUARANTINE", "BANNED SINCE 1974"). Never the place name alone, never the answer to the hook.
 - "question": ONE short question for the viewer (would they go there, live there, dare it) shown on the last frame, split over exactly 2 lines in ALL CAPS, max 16 characters each, the second ending with "?" (["WOULD YOU", "LAND HERE?"], ["HOW DID THEY", "BUILD THIS?"]).
 
 Return JSON: {"title": str, "feature_km": number (size of the main thing visible from above, in km, from the article),
 "hooks": [{"text": str, "title": str}, {"text": str, "title": str}, {"text": str, "title": str}],
 "beats": [{"text": str, "overlay": obj or null, "react": obj or null, "photo": obj or null}],
+"hook2": {"title": str, "on": str},
 "question": [str, str],
 "description": str (2 sentences: the hook sentence, then one more fact with the place name and country; digits allowed here),
 "hashtags": [5 strings starting with #, the place, the country, the topic]}"""
@@ -252,7 +254,7 @@ Return JSON: {"problems": [str]}, one short line per false or invented fact. Emp
 JUDGE = """You pick the strongest opening line (hook) for a 30 second vertical video about a place seen on a satellite map.
 Score each candidate 0-2 on each point:
 1. Picture: names a concrete visual in the first 6 words.
-2. Tension: a number, scale or impossibility that makes you ask a question, WITHOUT revealing the cause or answer (hook or title naming the cause scores 0 here). A hook whose only fact is the year the place was named, founded or listed scores 0 here when another candidate has a size, a record or a ban.
+2. Tension: a number, scale or impossibility that makes you ask a question, WITHOUT revealing the cause or answer, and the satellite picture alone cannot answer it (hook or title naming the cause scores 0 here). A hook whose only fact is the year the place was named, founded or listed scores 0 here when another candidate has a size, a record or a ban.
 3. Speed and sound: 14 words or fewer, clear without seeing the screen, no hype phrases, no coordinate numbers.
 4. Truth and fit: every claim is in the article; the title is a plain fact with the hook's own number (not poetic or invented words, not the cause).
 Highest total wins; a tie goes to the shorter one.
@@ -266,7 +268,7 @@ HIT = re.compile(r"\b(struck|strikes|hit|hits|slammed|smashed|crashed|landed|imp
 TEASE = re.compile(r"\bwait (till|until|to)\b|\bstay (till|until|to the end)\b|\byou'll (soon )?(see|hear|find)\b"
                    r"|one more surprise|\bfind out\b|keep watching", re.I)
 SOFT = re.compile(r"never repeat a number|one number per beat|numbers per beat|need \d+-\d+ words|react cues|not a bare number"
-                  r"|longer than \d+ words|title '.*' needs a true number|listing or tourism line")
+                  r"|longer than \d+ words|title '.*' needs a true number|listing or tourism line|hook2")
 SIGNOFF_RX = re.compile(r"\bfollow\b|next target|next scan|orbi out|subscribe|see you|\bstay tuned\b", re.I)   # v2: ziadne rozlucenie
 
 
@@ -506,12 +508,36 @@ def validate_v2(s, photos, ctx):
     if bs and (bs[0].get("photo") or bs[-1].get("photo")):
         errs.append("no photo in beat 1 or beat 7")
     errs += v_hooks(s, need_digits=False)
+    errs += v_hook2(s)
     q = s.get("question")
     if not (isinstance(q, list) and len(q) == 2 and all(isinstance(x, str) and 0 < len(x) <= 16 and x == x.upper() for x in q)
             and q[1].strip().endswith("?") and "?" not in q[0]):
         errs.append('"question" must be 2 ALL-CAPS lines, max 16 characters each: ONE question split over the two lines, only '
                     'the second line ends with "?" (["WOULD YOU", "LAND HERE?"])')
     return errs + v_km_cues(s, bs, photos)
+
+
+def v_hook2(s):
+    """v2 druhy hak (4.-8. s): novy fakt beatu 2 v 2-4 slovach, slova z beatu 2, nie meno miesta samotne"""
+    bs = s.get("beats") or []
+    h = s.get("hook2")
+    if len(bs) < 2:
+        return []
+    if not isinstance(h, dict) or not h.get("title"):
+        return ['add "hook2": {"title": "2-4 WORDS", "on": word}: the new fact of beat 2 shown big at seconds 4-8']
+    ttl, t2 = str(h["title"]), bs[1].get("text", "")
+    errs = []
+    if not 2 <= len(ttl.split()) <= 4 or len(ttl) > 22 or ttl != ttl.upper():
+        errs.append(f"hook2 title '{ttl}' must be 2-4 words in ALL CAPS, max 22 characters")
+    said = set(digits(t2).lower().replace(",", " ").replace(".", " ").split()) | years(t2)
+    lab = [w.strip("+%:") for w in digits(ttl).lower().replace(",", "").split()]
+    if not set(lab) & {w.strip(".,;:!") for w in said}:
+        errs.append(f"hook2 title '{ttl}' must use beat 2's own words (the new fact of beat 2)")
+    if re.sub(r"[^a-z0-9']", "", str(h.get("on", "")).lower()) not in [re.sub(r"[^a-z0-9']", "", w.lower()) for w in t2.split()]:
+        errs.append(f"hook2 'on' must be one word copied from beat 2: {t2}")
+    if s.get("title") and ttl.lower().strip() == str(s["title"]).lower().strip():
+        errs.append("hook2 title is only the place name: show the new fact")
+    return errs
 
 
 def prompt(fact, photos, scale, nxt, km=None, v2=False):
@@ -680,6 +706,13 @@ def repair_v2(s):
             b["overlay"] = st
     if len(bs) > 2 and not any((b.get("overlay") or {}).get("type") in ("ruler", "tag", "stamp", "highlight") for b in bs[2:]):
         bs[2]["overlay"] = {"type": "highlight", "on": max(bs[2]["text"].split(), key=len).strip(".,!?;:'\"")}
+    if len(bs) > 1 and s.get("v2", True):                     # druhy hak: cisla ako hlas, chybajuci z cisla beatu 2
+        h = s.get("hook2")
+        if isinstance(h, dict) and h.get("title"):
+            h["title"] = stamp_fix(str(h["title"]), bs[1].get("text", "")).upper()
+        elif auto_stamp(bs[1].get("text", "")):
+            st = auto_stamp(bs[1]["text"])
+            s["hook2"] = {"title": st["label"], "on": st["on"]}
 
 
 def write(fact, photos, scale, nxt, km=None, v2=False):
@@ -1273,6 +1306,11 @@ def build_v2(fact, s, photos, shape=None, no=None):
     if ask:
         spec["outro_text"] = q
     spec.update({"tail": 1.4, "fly0": 1.3, "description": desc, "hashtags": tags[:7], "beats": beats, "shape": shape})
+    spec["open"] = "auto"                                    # studeny start: vzor otvorenia podla cisla dielu (engine)
+    h = s.get("hook2")
+    if isinstance(h, dict) and h.get("title") and not v_hook2(s):  # druhy hak v 4.-8. s (bliesk + velka peciatka)
+        on = str(h.get("on") or "").strip(".,!?;:'\"")
+        spec["hook2"] = {"label": cut(num_label(str(h["title"])).upper(), 22), "beat": 1, "on": on}
     return spec
 
 

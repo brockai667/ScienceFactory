@@ -65,10 +65,13 @@ def draft_from_ref(slug):
             nb["photo"] = {"index": files.index(b["photo"]["file"]), "label": b["photo"]["label"], "on": b["photo"]["on"]}
         beats.append(nb)
     desc = re.sub(r"\s[^.?!]*\?$", "", ref["description"].split(" Imagery:")[0])
+    w2 = [w.strip(".,!?;:'\"") for w in beats[1]["text"].split()]
+    w2 = [w for w in w2 if w and w.lower() not in W._STOPW and w.lower() not in ("it", "is")][:3]   # ako by dal model
+    hook2 = {"title": " ".join(w2).upper()[:22].strip(), "on": w2[0]}
     s = {"title": ref["title"], "feature_km": ref["feature_km"], "beats": beats, "v2": True,
          "hooks": [{"text": beats[0]["text"], "title": ref["hook"]}, {"text": beats[0]["text"], "title": ref["hook"]}],
          "hook_title": ref["hook"], "question": ref.get("outro_text") or ["WOULD YOU", "GO THERE?"],
-         "description": desc, "hashtags": ref["hashtags"]}
+         "description": desc, "hashtags": ref["hashtags"], "hook2": hook2}
     fact = load(f"topics/facts/{fslug}.json")
     fact["lat"], fact["lon"] = ref["start"]["lat"], ref["start"]["lon"]
     return fact, s, photos, ref
@@ -252,6 +255,7 @@ def _():
     import orbit_engine as E
     fact, s, photos, _ = draft_from_ref("surtsey")
     spec = W.build(fact, s, photos, None, None, 21, None)
+    spec.pop("open")                                         # stary uvod (prilet z globusu) pre stare specy
     t, beats = 0.15, copy.deepcopy(spec["beats"])
     for b in beats:                                          # casy ako z TTS: ~2,6 slova/s pri speed 1.1
         b["t0"], t = t, t + len(b["text"].split()) / 2.6 + 0.25
@@ -268,6 +272,46 @@ def _():
     assert still < 0.5 * E.FPS, f"kamera stoji {still} snimok"
     assert abs(cams[-1][2] - E.GLOBE_ZEND) < 0.3, cams[-1]
     print(f"   kamera: {len(cams)} snimok, {total:.1f} s, z {min(c[2] for c in cams[land:out0]):.2f}-{max(c[2] for c in cams[land:out0]):.2f}")
+
+
+@test("7 studeny start: snimok 0 = miesto (nie globus), pohyb do 0,5 s, 3 vzory striedane, slucka = 1. snimok, hook2")
+def _():
+    import orbit_engine as E
+    fact, s, photos, _ = draft_from_ref("surtsey")
+    pats = []
+    for no in (21, 22, 23):
+        spec = W.build(fact, copy.deepcopy(s), photos, None, None, no, None)
+        assert spec["open"] == "auto" and spec["hook2"]["beat"] == 1, spec.get("hook2")
+        assert spec["hook2"]["on"].lower() in tok(spec["beats"][1]["text"]), spec["hook2"]
+        pats.append(E.open_pattern(spec))
+        t, beats = 0.35, copy.deepcopy(spec["beats"])
+        for b in beats:
+            b["t0"], t = t, t + len(b["text"].split()) / 2.6 + 0.25
+            b["t1"] = t
+        total = t + spec["tail"]; spec["_total"] = total
+        cams = E.camera_track(spec, beats, total, ())
+        c0 = spec["beats"][0]["cam"]
+        assert cams[0][2] >= c0["z"] - 0.3 and cams[0][2] > E.GLOBE_ZEND + 5, f"{pats[-1]}: snimok 0 z={cams[0][2]:.2f}"
+        mv = abs(cams[int(0.5 * E.FPS)][2] - cams[0][2]) + abs(cams[int(0.5 * E.FPS)][0] - cams[0][0]) * 1e3
+        assert mv > 0.05, f"{pats[-1]}: kamera sa do 0,5 s nehybe ({mv:.3f})"
+        e = int(E.open_end(spec, beats) * E.FPS)
+        assert abs(cams[e][2] - c0["z"]) < 0.25, f"{pats[-1]}: po uvode nie je na zabere haku ({cams[e][2]:.2f})"
+        jumps = [abs(cams[i + 1][2] - cams[i][2]) for i in range(len(cams) - 1)]
+        assert max(jumps[:e]) < 0.35 and max(jumps[e:int(E.out_times(spec, total)[0] * E.FPS)]) < 0.15, f"{pats[-1]}: skok zoomu {max(jumps):.3f}"   # uder dnu je zamerny
+        assert all(abs(a - b) < 0.02 for a, b in zip(cams[-1], cams[0])), f"slucka: {cams[-1]} vs {cams[0]}"
+        assert E.out_times(spec, total)[1] > total - 0.1
+    assert len(set(pats)) == 3, pats                         # po sebe iduce diely maju iny uvod
+    x = copy.deepcopy(s); x.pop("hook2"); x["beats"][1]["text"] = "It burst out of the sea off Iceland in a single eruption."
+    W.repair_v2(x)                                           # bez cisla v beate 2 kod hook2 nedoplni -> model ho musi dat
+    assert any("hook2" in e for e in W.validate_v2(x, photos, {"article": fact["extract"], "scale": None, "next": None}))
+    assert "hook2" not in W.build(fact, x, photos, None, None, 24, None)
+    x["beats"][1]["text"] = "For over a hundred years, incoming ships were held here."
+    W.repair_v2(x)
+    assert x["hook2"]["on"] == "hundred" and "100" in x["hook2"]["title"], x["hook2"]
+    x["hook2"] = {"title": "SURTSEY", "on": "ships"}
+    assert any("hook2 title" in e for e in W.v_hook2(x))
+    old = load("specs/surtsey.json")                         # stary spec bez "open": po starom (globus)
+    assert E.open_pattern(old) is None
 
 
 for name, st, msg in results:
