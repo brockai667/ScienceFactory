@@ -56,8 +56,9 @@
      "on": "called"
     },
     {
-     "kind": "zoom_ruler_ticks",
-     "on": "kilometers"
+     "kind": "tape_unroll",
+     "on": "kilometers",
+     "label": "10 KM"
     }
    ],
    "photo": {
