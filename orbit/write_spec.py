@@ -176,12 +176,14 @@ Return JSON: {"title": str, "feature_km": number (size of the main thing visible
 V2_WORDS = (62, 92)           # 10 rucnych dielov #011-#020 ma 72-89 slov (26-32 s reci)
 V2_BEAT_MAX = 16              # najdlhsi beat v referenciach ma 16 slov
 V2_CHARS = 500                # referencie maju 395-476 znakov; 473 znakov = 32,3 s videa, Pripjat s 570 hovorenymi = 39 s
+V2_CHARS_MAX = 530            # 500-530 = mierne dlhe (makka chyba, ~36 s); model pri tvrdych 500 zrezal clenky a slovesa (#044)
 SYSTEM_V2 = """You write narration for a 30 second vertical video about a place seen on a satellite map.
 The camera lands on the place at second 0 and keeps moving all the time. A voice reads every word.
 Viewers leave in seconds 4-8 if nothing proves the first sentence or the question feels answered, and they leave at any goodbye. So the video starts with a claim that raises a question, hits a second surprise at seconds 4-8, and answers the question only at the end (it then loops back to the start).
 
 Structure, exactly 7 beats, 64 to 78 short words in total (about 420 characters, never more than 460), one or two short spoken sentences per beat (max 16 words per beat), plain English:
-1. Hook, spoken from second 0. Start by naming what the viewer sees right now ("This island...", "This lake...", "These three shapes...", "Thousands of people once lived on this tiny island.") and add the most surprising true fact: a number, an age or an impossibility. The fact must raise a question the picture alone cannot answer (why is it empty, how did it form, who made it); the answer comes only in beat 7. Write 3 different candidates in "hooks"; beat 1 text is your best one.
+- Every beat is a complete, grammatical sentence a narrator would say ("It forms a natural harbour ten kilometers long."). When you must shorten, drop a whole fact or clause, never the articles ("a", "the") or the verb: "forming harbour." and "five hundred meters, entrance." are broken.
+1. Hook, spoken from second 0. Start by naming what the viewer sees right now ("This island...", "This lake...", "These three shapes...", "Thousands of people once lived on this tiny island.") and add the most surprising true fact: a number, an age or an impossibility. The fact must raise a question the picture alone cannot answer (why is it empty, how did it form, who made it, why do ships sail into it); the answer comes only in beat 7, so the hook never contains the key word of beat 7 (if beat 7 reveals a volcano, the hook never says volcano). Write 3 different candidates in "hooks"; beat 1 text is your best one.
 2. Second hook, spoken at seconds 4-8 where viewers leave: a NEW surprising fact the hook did not say (a number, a ban, a record, what happened there), with the place name if it fits ("It is Surtsey, and it burst out of the sea off Iceland."). It must not answer the hook's question yet. Give it a "hook2" title. A photo of the place appears on this beat: give it a photo cue if the list has a photo that clearly shows the place.
 3-6. One new concrete fact per beat, each about something the camera can show while it flies over the place: its size, its depth, one part of it, what happens there, who goes there, what changed.
 7. The payoff: the fact that answers the question the hook raised, or the strongest fact you have left (the place today or a twist). This is the last line of the video: no goodbye, no summary, no question.
@@ -202,7 +204,7 @@ Hook rules (beat 1):
 - Name the thing on screen (island, lake, ring, hole, shapes, color) in the first 6 words, with "this" or "these".
 - Banned: "something strange", "weird", "mysterious", "you won't believe", "secret", "scientists are baffled", "Did you know", "Today we", any claim not in the article.
 - Never say the coordinate numbers (they are typed on screen).
-- Each candidate has a "title": 2 to 4 words, ALL CAPS, max 22 characters, shown big from second 0 ("BORN IN 1963", "BOILING RAINBOW", "MAN-MADE ISLAND", "525 M DEEP HOLE"). Plain words from the hook; if it has a number, it is the hook's own number in digits. Never invented or poetic words, never the cause (IMPACT, METEOR, VOLCANO).
+- Each candidate has a "title": 2 to 4 words, ALL CAPS, max 22 characters, shown big from second 0 ("BORN IN 1963", "BOILING RAINBOW", "MAN-MADE ISLAND", "525 M DEEP HOLE", "SHIPS SAIL INSIDE"). It is the tension of the hook (a number, a ban, a record, an impossibility), never a plain description of the picture ("CIRCULAR ISLAND", "BIG LAKE" say nothing). Plain words from the hook; if it has a number, it is the hook's own number in digits. Never invented or poetic words, never the cause (IMPACT, METEOR, VOLCANO).
 - A size in the hook is the size of the main feature (feature_km), the same number the ruler shows later.
 
 Example (a different place, 72 words):
@@ -268,12 +270,14 @@ HIT = re.compile(r"\b(struck|strikes|hit|hits|slammed|smashed|crashed|landed|imp
 TEASE = re.compile(r"\bwait (till|until|to)\b|\bstay (till|until|to the end)\b|\byou'll (soon )?(see|hear|find)\b"
                    r"|one more surprise|\bfind out\b|keep watching", re.I)
 SOFT = re.compile(r"never repeat a number|one number per beat|numbers per beat|need \d+-\d+ words|react cues|not a bare number"
-                  r"|longer than \d+ words|title '.*' needs a true number|listing or tourism line|hook2")
+                  r"|longer than \d+ words|title '.*' needs a true number|listing or tourism line|hook2|slightly too long"
+                  r"|only describes the picture")
 SIGNOFF_RX = re.compile(r"\bfollow\b|next target|next scan|orbi out|subscribe|see you|\bstay tuned\b", re.I)   # v2: ziadne rozlucenie
 
 
-def fine(errs, att):
-    return not errs or (att >= 3 and all(SOFT.search(e) for e in errs))
+def fine(errs, att, v2=False):
+    """makke chyby (styl) od 4. pokusu (v2 od 3.) nebrzdia: dalsie pokusy palia dennu kvotu Groq (200k tokenov)"""
+    return not errs or (att >= (2 if v2 else 3) and all(SOFT.search(e) for e in errs))
 
 
 def numbers(text):
@@ -470,9 +474,10 @@ def validate_v2(s, photos, ctx):
         errs.append(f"need 64-78 words, got {words}")
     chars = len(" ".join(b.get("text", "") for b in bs))
     if chars > V2_CHARS:
-        errs.append(f"the narration takes too long to say ({chars} characters, the limit is {V2_CHARS}): cut "
-                    f"{-(-(chars - V2_CHARS + 50) // 6)} words: drop one side detail from the longest beats, keep 7 beats, "
-                    f"at most 11 words per beat")
+        errs.append(f"the narration is {'slightly too long' if chars <= V2_CHARS_MAX else 'too long'} to say ({chars} "
+                    f"characters, aim for {V2_CHARS - 60}): drop one whole side fact or clause from the longest beat, "
+                    f"keep every sentence complete and grammatical (never drop 'a', 'the' or the verb), keep 7 beats")
+    errs += v_grammar(bs) + v_leak(s)
     for i, b in enumerate(bs):
         t = b.get("text", "")
         if re.search(r"\d", t):
@@ -508,13 +513,82 @@ def validate_v2(s, photos, ctx):
     if bs and (bs[0].get("photo") or bs[-1].get("photo")):
         errs.append("no photo in beat 1 or beat 7")
     errs += v_hooks(s, need_digits=False)
-    errs += v_hook2(s)
+    errs += v_hook2(s) + v_titles(s)
     q = s.get("question")
     if not (isinstance(q, list) and len(q) == 2 and all(isinstance(x, str) and 0 < len(x) <= 16 and x == x.upper() for x in q)
             and q[1].strip().endswith("?") and "?" not in q[0]):
         errs.append('"question" must be 2 ALL-CAPS lines, max 16 characters each: ONE question split over the two lines, only '
                     'the second line ends with "?" (["WOULD YOU", "LAND HERE?"])')
     return errs + v_km_cues(s, bs, photos)
+
+
+CLIP_RX = re.compile(r",\s*[a-z']+\s*$")                                # "...five hundred meters, entrance."
+BARE_RX = re.compile(r"\b(?:form|forms|forming|hide|hides|hiding|create|creates|creating|hold|holds|holding|contain|contains|"
+                     r"containing|make|makes|making|become|becomes|becoming|cover|covers|covering|reach|reaches|reaching|"
+                     r"host|hosts|hosting|guard|guards|guarding)\s+([a-z]+)\s*$", re.I)       # "...and hides volcano."
+MASSW = set("water ice salt land life gold sand steam snow rock lava fire oil gas power space sulfur acid mud air food "
+            "heat light silence history wildlife coal copper iron stone clay grass forest shelter".split())
+
+
+def v_grammar(bs):
+    """zrezane vety (model skracal na limit znakov): koniec ', slovo.' alebo sloveso + holy podstatne meno bez clena"""
+    errs = []
+    for i, b in enumerate(bs):
+        for sent in re.split(r"(?<=[.!])\s+", b.get("text", "").strip()):
+            core = sent.rstrip(".!\"' ")
+            m = CLIP_RX.search(core)
+            if m and len(core.split()) > 3:
+                errs.append(f"beat {i + 1} is a clipped sentence (ends on '{m.group(0).strip()}'): write a complete sentence, "
+                            f"or drop that fact")
+                continue
+            m = BARE_RX.search(core)
+            if m and m.group(1).lower() not in MASSW and not re.search(r"(s|ing|ed)$", m.group(1).lower()):
+                errs.append(f"beat {i + 1} misses an article ('{m.group(0)}'): write 'a/the {m.group(1)}' as a full sentence")
+    return errs
+
+
+ANSWER_RX = re.compile(r"\b(?:volcan\w*|caldera|erupt\w*|meteor\w*|asteroid\w*|comet\w*|impact\w*|glacier\w*|erosion|eroded|"
+                       r"collapse\w*|tectonic|quarantin\w*|hospital|prison\w*|war|wartime|bomb\w*|nuclear|radiation|"
+                       r"flood\w*|plague|epidemic|disease|mining|earthquake\w*|tsunami)\b", re.I)
+
+
+def leak_words(hook, last, title=""):
+    """pricina/pointa posledneho beatu, ktoru hak uz prezradi: 'hides volcano' + '... shield volcano' -> ['volcano'].
+    Len slova typu pricina (sopka, meteorit, vojna, karantena): opakovane meno alebo cislo je v poriadku."""
+    stem = lambda w: w.lower()[:6]
+    tail = {stem(w) for w in ANSWER_RX.findall(last)}
+    return sorted({w.lower() for w in ANSWER_RX.findall(hook) if stem(w) in tail})
+
+
+def v_leak(s):
+    bs = s.get("beats") or []
+    if len(bs) < 3:
+        return []
+    lk = leak_words(bs[0].get("text", ""), bs[-1].get("text", ""), str(s.get("title", "")))
+    return [f"the hook gives away the ending ('{', '.join(lk)}' is also the payoff in beat {len(bs)}): the hook raises "
+            f"the question, only the last beat answers it"] if lk else []
+
+
+TENSE_RX = re.compile(r"\d|\b(?:no|not|never|nobody|none|only|banned|forbidden|empty|abandoned|lost|dead|deadly|killer|"
+                      r"poison\w*|toxic|acid|boiling|burning|frozen|sinking|vanish\w*|hidden|inside|without|alone|zero|"
+                      r"too|best|worst|most|least|biggest|largest|deepest|highest|oldest|newest|first|last|born|man-made|fake|"
+                      r"illegal|closed|owns?|eye|ghost|battleship|twice|half|"
+                      r"one|two|three|four|five|six|seven|eight|nine|ten|hundred|thousand|million|billion|\w+est)\b", re.I)
+
+
+def v_titles(s):
+    """titulok haku = napatie, nie popis obrazu: 'CIRCULAR ISLAND' len zopakuje, co divak vidi (makka chyba)"""
+    errs = []
+    for i, h in enumerate(h for h in s.get("hooks") or [] if isinstance(h, dict)):
+        ttl, txt = str(h.get("title", "")), str(h.get("text", "")).lower()
+        tw = re.findall(r"[a-z]+", ttl.lower())
+        if tw and not TENSE_RX.search(ttl) and all(re.search(rf"\b{w}", txt) for w in tw):
+            errs.append(f"hook {i + 1} title '{ttl}' only describes the picture: show the tension (a number, a ban, "
+                        f"a record, 'SHIPS SAIL INSIDE')")
+    h = s.get("hook2")
+    if isinstance(h, dict) and h.get("title") and not TENSE_RX.search(str(h["title"])):
+        errs.append(f"hook2 title '{h['title']}' only describes the picture: use beat 2's number or surprise")
+    return errs
 
 
 def v_hook2(s):
@@ -708,11 +782,24 @@ def repair_v2(s):
         bs[2]["overlay"] = {"type": "highlight", "on": max(bs[2]["text"].split(), key=len).strip(".,!?;:'\"")}
     if len(bs) > 1 and s.get("v2", True):                     # druhy hak: cisla ako hlas, chybajuci z cisla beatu 2
         h = s.get("hook2")
+        t2 = bs[1].get("text", "")
+        st = auto_stamp(t2)
         if isinstance(h, dict) and h.get("title"):
-            h["title"] = stamp_fix(str(h["title"]), bs[1].get("text", "")).upper()
-        elif auto_stamp(bs[1].get("text", "")):
-            st = auto_stamp(bs[1]["text"])
+            h["title"] = stamp_fix(str(h["title"]), t2).upper()
+            if st and not TENSE_RX.search(h["title"]):       # "SHELTERED HARBOUR" -> cislo z beatu 2 ("10 KILOMETERS")
+                h["title"], h["on"] = st["label"], st["on"]
+            toks = [re.sub(r"[^a-z0-9']", "", w.lower()) for w in t2.split()]
+            if re.sub(r"[^a-z0-9']", "", str(h.get("on", "")).lower()) not in toks:   # "on" mimo beatu: kod, nie novy pokus
+                h["on"] = st["on"] if st else next((w.strip(".,!?;:'\"") for w in t2.split()
+                                                    if w.lower().strip(".,!?;:'\"") not in _STOPW | {"it", "is"}), t2.split()[0] if t2 else "")
+        elif st:
             s["hook2"] = {"title": st["label"], "on": st["on"]}
+    if len(bs) > 2 and v_leak(s):                             # hak prezradi pointu -> iny kandidat, ktory ju neprezradi
+        for h in s.get("hooks") or []:
+            if isinstance(h, dict) and h.get("text") and not leak_words(str(h["text"]), bs[-1].get("text", ""), str(s.get("title", ""))):
+                bs[0]["text"], s["hook_title"] = str(h["text"]), str(h.get("title", ""))
+                s["hooks"] = [h] + [x for x in s["hooks"] if x is not h]
+                break
 
 
 def write(fact, photos, scale, nxt, km=None, v2=False):
@@ -748,7 +835,7 @@ def write(fact, photos, scale, nxt, km=None, v2=False):
         if len(s.get("beats") or []) < 6:                    # rozbity navrh: zopakovat tu istu poziadavku (opravy ostanu)
             log(f"   pokus {att + 1}: rozbity navrh, znova: {json.dumps(s)[:300]}")
             continue
-        if fine(errs, att):
+        if fine(errs, att, v2):
             hooks = [h for h in s["hooks"] if isinstance(h, dict)]
             pick = llm([{"role": "system", "content": JUDGE},
                         {"role": "user", "content": f"Article:\n{fact['extract'][:2500]}\n\nCandidates:\n" + "\n".join(
@@ -767,7 +854,7 @@ def write(fact, photos, scale, nxt, km=None, v2=False):
                     b0[k] = o if o and re.sub(r"[^a-z0-9']", "", str(o.get("on", "")).lower()) in toks else None
                 log(f"   hook {best + 1}/{len(hooks)} {sc}: {b0['text']} | {s['hook_title']}")
                 errs = validate_(s, photos, ctx)             # hook moze zopakovat cislo z dalsich beatov
-                if fine(errs, att):
+                if fine(errs, att, v2):
                     narr = f"On-screen title: {s['hook_title']}\n" + "\n".join(f"Beat {i + 1}: {b['text']}" for i, b in enumerate(s["beats"]))
                     errs = llm([{"role": "system", "content": CHECK},
                                 {"role": "user", "content": f"Article:\n{fact['extract']}{side}\n\nNarration:\n{narr}"}], temp=0.1).get("problems") or []

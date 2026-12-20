@@ -46,6 +46,14 @@ BUILD = ("surtsey", "meteor_crater", "great_salt_lake")
 GOOD = [k for k in REF if k != "great_salt_lake"]   # rucny #016 opakuje cislo "two" a nema reakciu -> validator ho vrati
 
 
+H2 = {"surtsey": {"title": "BORN IN ONE ERUPTION", "on": "eruption"},
+      "meteor_crater": {"title": "BEST PRESERVED CRATER", "on": "preserved"},
+      "palm_jumeirah": {"title": "ONLY SAND AND STONE", "on": "sand"},
+      "grand_prismatic_spring": {"title": "LARGEST HOT SPRING", "on": "largest"},
+      "manicouagan_ring": {"title": "EYE OF QUEBEC", "on": "eye"},
+      "hashima_island": {"title": "BATTLESHIP ISLAND", "on": "Battleship"}}
+
+
 def draft_from_ref(slug):
     fslug, pdir = REF[slug]
     ref = load(f"specs/{slug}.json")
@@ -68,6 +76,7 @@ def draft_from_ref(slug):
     w2 = [w.strip(".,!?;:'\"") for w in beats[1]["text"].split()]
     w2 = [w for w in w2 if w and w.lower() not in W._STOPW and w.lower() not in ("it", "is")][:3]   # ako by dal model
     hook2 = {"title": " ".join(w2).upper()[:22].strip(), "on": w2[0]}
+    hook2 = H2.get(slug, hook2)                              # ako by dal dobry model: napatie z beatu 2, nie meno miesta
     s = {"title": ref["title"], "feature_km": ref["feature_km"], "beats": beats, "v2": True,
          "hooks": [{"text": beats[0]["text"], "title": ref["hook"]}, {"text": beats[0]["text"], "title": ref["hook"]}],
          "hook_title": ref["hook"], "question": ref.get("outro_text") or ["WOULD YOU", "GO THERE?"],
@@ -312,6 +321,37 @@ def _():
     assert any("hook2 title" in e for e in W.v_hook2(x))
     old = load("specs/surtsey.json")                         # stary spec bez "open": po starom (globus)
     assert E.open_pattern(old) is None
+
+
+@test("8 pisar #044: zrezane vety, hak prezradi pointu, popisny titulok, hook2 sa opravi kodom, mierne dlhe = makka chyba")
+def _():
+    d = load("drafts/deception_island.json")
+    s, photos = copy.deepcopy(d["draft"]), d["photos"]
+    ctx = {"article": " ".join(b["text"] for b in s["beats"]), "scale": None, "next": None}
+    errs = W.validate_v2(s, photos, ctx)
+    for want in ("misses an article ('hides volcano')", "misses an article ('forming harbour')", "clipped sentence (ends on ', entrance')",
+                 "gives away the ending ('volcano'", "title 'CIRCULAR ISLAND' only describes"):
+        assert any(want in e for e in errs), (want, errs)
+    assert W.v_grammar([{"text": "It forms a natural harbour ten kilometers long."}, {"text": "It lies off Dakar, Senegal."},
+                        {"text": "Ships enter through a gap called Neptune's Bellows."}, {"text": "It holds salt."}]) == []
+    assert W.leak_words("This island was poisoned for decades.", "It was used in a wartime trial.") == []
+    x = copy.deepcopy(s)                                     # hak bez pointy z kandidatov vymeni kod, nie novy pokus
+    x["hooks"] = [{"text": x["beats"][0]["text"], "title": "CIRCULAR ISLAND"},
+                  {"text": "Ships sail straight into this island every summer.", "title": "SHIPS SAIL INSIDE"}]
+    x["hook2"] = {"title": "SHELTERED HARBOUR", "on": "Harbour"}
+    x["beats"][1]["text"] = "Inside lies a harbour ten kilometers long."
+    W.repair_v2(x)
+    y = copy.deepcopy(x); y["hook2"] = {"title": "10 KILOMETERS LONG", "on": "Port"}   # "on" mimo beatu 2 -> cislo
+    W.repair_v2(y)
+    assert y["hook2"]["on"] == "ten", y["hook2"]
+    assert x["beats"][0]["text"].startswith("Ships sail") and not W.v_leak(x), x["beats"][0]
+    assert x["hook2"]["on"] == "ten" and x["hook2"]["title"] == "10 KILOMETERS LONG", x["hook2"]
+    assert not any("hook2" in e for e in W.v_hook2(x) + W.v_titles(x)), W.v_hook2(x) + W.v_titles(x)
+    long = [{"text": ("word " * 110)[:515]}]                 # 500-530 znakov: makka (od 3. pokusu prejde), nad 530 tvrda
+    e1 = [e for e in W.validate_v2({"beats": long}, [], ctx) if "too long" in e]
+    assert e1 and W.SOFT.search(e1[0]) and W.fine(e1, 2, True) and not W.fine(e1, 1, True) and not W.fine(e1, 2), e1
+    e2 = [e for e in W.validate_v2({"beats": [{"text": ("word " * 120)[:560]}]}, [], ctx) if "too long" in e]
+    assert e2 and not W.SOFT.search(e2[0]), e2
 
 
 for name, st, msg in results:
