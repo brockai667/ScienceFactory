@@ -4,21 +4,21 @@
   "feature_km": 15,
   "hooks": [
    {
-    "text": "This circular island spans fifteen kilometers and hides volcano.",
-    "title": "CIRCULAR ISLAND"
+    "text": "Ships sail straight into the middle of this island.",
+    "title": "SHIPS SAIL INSIDE"
    },
    {
-    "text": "This island holds Port Foster, a sheltered natural harbour.",
-    "title": "SHELTERED HARBOUR"
+    "text": "This island is fifteen kilometers wide, and the sea fills its middle.",
+    "title": "15 KM HOLLOW RING"
    },
    {
-    "text": "These cliffs rim the caldera, sealing the volcano inside.",
-    "title": "CALDERA WALLS"
+    "text": "This island has a harbour inside it, reached through one narrow gap.",
+    "title": "HARBOUR INSIDE"
    }
   ],
   "beats": [
    {
-    "text": "This circular island spans fifteen kilometers and hides volcano.",
+    "text": "Ships sail straight into the middle of this island.",
     "overlay": {
      "type": "rings",
      "on": "island"
@@ -27,7 +27,7 @@
     "photo": null
    },
    {
-    "text": "Port Foster stretches ten kilometers, forming harbour.",
+    "text": "Inside lies a harbour ten kilometers long, called Port Foster.",
     "overlay": null,
     "react": null,
     "photo": {
@@ -37,64 +37,64 @@
     }
    },
    {
-    "text": "Neptune's Bellows narrows to five hundred meters, entrance.",
-    "overlay": {
-     "type": "ruler",
-     "on": "five",
-     "label": "500 M"
-    },
-    "react": {
-     "expr": "surprised",
-     "on": "five"
-    },
-    "photo": null
-   },
-   {
-    "text": "Fifty seven percent glaciated, ice up to ten meters thick.",
+    "text": "Ships enter through one gap, Neptune's Bellows, just five hundred meters wide.",
     "overlay": {
      "type": "stamp",
-     "on": "Fifty",
-     "label": "57% GLACIATED"
+     "on": "five",
+     "label": "500 METERS WIDE"
     },
     "react": null,
     "photo": null
    },
    {
-    "text": "Argentina and Spain operate research stations each summer.",
+    "text": "Ice covers fifty-seven percent of the island.",
+    "overlay": {
+     "type": "stamp",
+     "on": "fifty-seven",
+     "label": "57% ICE"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Each summer, Argentina and Spain run research stations here.",
     "overlay": null,
     "react": null,
     "photo": null
    },
    {
-    "text": "Over fifteen thousand visitors come each year.",
+    "text": "More than fifteen thousand visitors sail in every year.",
     "overlay": null,
     "react": null,
     "photo": null
    },
    {
-    "text": "The island is the exposed portion of an active shield volcano thirty kilometers in diameter.",
+    "text": "It is the exposed part of an active volcano, thirty kilometers across.",
     "overlay": null,
-    "react": null,
+    "react": {
+     "expr": "surprised",
+     "on": "volcano"
+    },
     "photo": null
    }
   ],
   "hook2": {
-   "title": "SHELTERED HARBOUR",
-   "on": "Port"
+   "title": "10 KM HARBOUR",
+   "on": "ten"
   },
   "question": [
-   "WILL YOU",
-   "SAIL HERE?"
+   "WOULD YOU",
+   "SAIL IN?"
   ],
-  "description": "This circular island spans fifteen kilometers and hides volcano. Deception Island, Antarctica, hosts the natural harbour Port Foster.",
+  "description": "Ships sail straight into the middle of this island. Deception Island in Antarctica is the exposed part of an active volcano, with the harbour Port Foster inside.",
   "hashtags": [
    "#DeceptionIsland",
    "#Antarctica",
    "#Volcano",
-   "#Harbour",
+   "#PortFoster",
    "#Travel"
   ],
-  "hook_title": "CIRCULAR ISLAND",
+  "hook_title": "SHIPS SAIL INSIDE",
   "v2": true
  },
  "photos": [

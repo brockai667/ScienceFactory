@@ -1386,6 +1386,16 @@ def _extra(kind, txt, nb, m):
     if kind == "depth_sounding":
         m = re.search(r"([\d,.]+)\s*(M|METERS?|METRES?|FT|FEET)\b", st)
         return {"n": int(float(m.group(1).replace(",", ""))), "unit": "FT" if m.group(2).startswith("F") else "M"} if m else {}
+    if kind == "tape_unroll":                                         # meter ukaze cislo z vety (10 km pristav), nie velkost celeho miesta
+        m2 = re.search(r"\b(\d[\d,.]*|" + "|".join(k for k in NUMW if k not in ("twice", "double", "triple")) +
+                       r"|eleven|twelve|fifteen|twenty|thirty|forty|fifty)\s+(kilomet\w*|km|met(?:er|re)s?|miles?)\b", txt, re.I)
+        if not m2:
+            return {}
+        v = m2.group(1).lower()
+        v = NUMW.get(v) or {"eleven": 11, "twelve": 12, "fifteen": 15, "twenty": 20, "thirty": 30, "forty": 40, "fifty": 50}.get(v) \
+            or float(v.replace(",", "").rstrip("."))
+        u = m2.group(2).lower()
+        return {"label": f"{v:g} " + ("KM" if u.startswith(("kilo", "km")) else "MI" if u.startswith("mile") else "M")}
     if kind == "terminator_sweep":
         return {"dir": -1} if re.search(r"\b(sunrise|daylight|dawn)\b", txt, re.I) else {"dir": 1}
     return {}

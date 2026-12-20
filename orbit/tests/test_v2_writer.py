@@ -327,6 +327,20 @@ def _():
 def _():
     d = load("drafts/deception_island.json")
     s, photos = copy.deepcopy(d["draft"]), d["photos"]
+    fixed = copy.deepcopy(s); fixed["v2"] = True; W.repair_v2(fixed)   # rucne opraveny #044 prejde celou kontrolou
+    art = load("topics/facts/deception_island.json")["extract"]
+    assert not W.validate_v2(fixed, photos, {"article": art, "scale": None, "next": None}), W.validate_v2(fixed, photos, {"article": art, "scale": None, "next": None})
+    bad = ["This circular island spans fifteen kilometers and hides volcano.",          # navrh z behu 50628300728
+           "Port Foster stretches ten kilometers, forming harbour.",
+           "Neptune's Bellows narrows to five hundred meters, entrance.",
+           "Fifty seven percent glaciated, ice up to ten meters thick.",
+           "Argentina and Spain operate research stations each summer.",
+           "Over fifteen thousand visitors come each year.",
+           "The island is the exposed portion of an active shield volcano thirty kilometers in diameter."]
+    for b, t in zip(s["beats"], bad):
+        b["text"] = t
+    s["hooks"] = [{"text": bad[0], "title": "CIRCULAR ISLAND"}] + s["hooks"][1:]
+    s["hook2"] = {"title": "SHELTERED HARBOUR", "on": "Port"}
     ctx = {"article": " ".join(b["text"] for b in s["beats"]), "scale": None, "next": None}
     errs = W.validate_v2(s, photos, ctx)
     for want in ("misses an article ('hides volcano')", "misses an article ('forming harbour')", "clipped sentence (ends on ', entrance')",

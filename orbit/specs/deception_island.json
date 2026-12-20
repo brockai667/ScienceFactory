@@ -10,25 +10,25 @@
  },
  "source": "https://en.wikipedia.org/wiki/Deception_Island",
  "feature_km": 15.0,
- "hook": "CIRCULAR ISLAND",
+ "hook": "SHIPS SAIL INSIDE",
  "series_no": 44,
  "v2": true,
  "outro": "loop",
  "tail": 1.4,
  "fly0": 1.3,
- "description": "This circular island spans fifteen kilometers and hides volcano. Deception Island, Antarctica, hosts the natural harbour Port Foster. Imagery: Esri, Maxar, Earthstar Geographics. Photo: W. Bulach (CC BY-SA 4.0), Wikimedia Commons. Source: Wikipedia.",
+ "description": "Ships sail straight into the middle of this island. Deception Island in Antarctica is the exposed part of an active volcano, with the harbour Port Foster inside. Imagery: Esri, Maxar, Earthstar Geographics. Photo: W. Bulach (CC BY-SA 4.0), Wikimedia Commons. Source: Wikipedia.",
  "hashtags": [
   "#deceptionisland",
   "#antarctica",
   "#volcano",
-  "#harbour",
+  "#portfoster",
   "#travel",
   "#satellite",
   "#earthfromspace"
  ],
  "beats": [
   {
-   "text": "This circular island spans fifteen kilometers and hides volcano.",
+   "text": "Ships sail straight into the middle of this island.",
    "cam": {
     "lat": -62.9569,
     "lon": -60.6245,
@@ -44,7 +44,7 @@
    }
   },
   {
-   "text": "Port Foster stretches ten kilometers, forming harbour.",
+   "text": "Inside lies a harbour ten kilometers long, called Port Foster.",
    "cam": {
     "lat": -62.95151,
     "lon": -60.6245,
@@ -52,8 +52,12 @@
    },
    "fx": [
     {
-     "kind": "tape_unroll",
-     "on": "stretches"
+     "kind": "speech",
+     "on": "called"
+    },
+    {
+     "kind": "zoom_ruler_ticks",
+     "on": "kilometers"
     }
    ],
    "photo": {
@@ -65,42 +69,34 @@
    }
   },
   {
-   "text": "Neptune's Bellows narrows to five hundred meters, entrance.",
+   "text": "Ships enter through one gap, Neptune's Bellows, just five hundred meters wide.",
    "cam": {
-    "lat": -62.95976,
-    "lon": -60.63079,
-    "z": 11.6
+    "lat": -62.97875,
+    "lon": -60.67257,
+    "z": 12.8
    },
-   "ruler": {
-    "lat": -62.9569,
-    "lon": -60.6245,
-    "km": 0.5,
-    "label": "500 M",
+   "stamp": {
+    "label": "500 METERS WIDE",
     "on": "five"
-   },
-   "react": {
-    "expr": "surprised",
-    "on": "five",
-    "dur": 1.3
    }
   },
   {
-   "text": "Fifty seven percent glaciated, ice up to ten meters thick.",
+   "text": "Ice covers fifty-seven percent of the island.",
    "cam": {
-    "lat": -62.97875,
-    "lon": -60.57643,
+    "lat": -62.97732,
+    "lon": -60.57958,
     "z": 13.2
    },
    "stamp": {
-    "label": "57% GLACIATED",
-    "on": "Fifty"
+    "label": "57% ICE",
+    "on": "fifty-seven"
    }
   },
   {
-   "text": "Argentina and Spain operate research stations each summer.",
+   "text": "Each summer, Argentina and Spain run research stations here.",
    "cam": {
     "lat": -62.9569,
-    "lon": -60.68803,
+    "lon": -60.67595,
     "z": 12.4
    },
    "fx": [
@@ -112,10 +108,10 @@
    ]
   },
   {
-   "text": "Over fifteen thousand visitors come each year.",
+   "text": "More than fifteen thousand visitors sail in every year.",
    "cam": {
     "lat": -62.9569,
-    "lon": -60.57305,
+    "lon": -60.57206,
     "z": 12.0
    },
    "fx": [
@@ -127,7 +123,7 @@
    ]
   },
   {
-   "text": "The island is the exposed portion of an active shield volcano thirty kilometers in diameter.",
+   "text": "It is the exposed part of an active volcano, thirty kilometers across.",
    "cam": {
     "lat": -62.9569,
     "lon": -60.6245,
@@ -141,7 +137,12 @@
      "on": "kilometers",
      "dur": 1.5
     }
-   ]
+   ],
+   "react": {
+    "expr": "surprised",
+    "on": "volcano",
+    "dur": 1.3
+   }
   }
  ],
  "shape": [
@@ -388,8 +389,8 @@
  ],
  "open": "auto",
  "hook2": {
-  "label": "SHELTERED HARBOUR",
+  "label": "10 KM HARBOUR",
   "beat": 1,
-  "on": "Port"
+  "on": "ten"
  }
 }

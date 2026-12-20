@@ -411,11 +411,11 @@ def open_keys(spec, beats):
     if pat == "pullback":                    # zacne tesne na detaile a hned couva na cele miesto
         return [("pull", 0.0, E, d, c0)]
     if pat == "snap":                        # miesto + peciatka haku, pomaly ponor, v ~1 s prudky zoom na detail, spat
-        a = (c0[0], c0[1], c0[2] + 0.35)
-        return [("lin", 0.0, 0.36 * E, a, (c0[0], c0[1], c0[2] + 0.65)),
+        a = (c0[0], c0[1], c0[2] + 0.6)       # zaber tesnejsi nez cele miesto: velky utvar (15 km ostrov) nie je drobny
+        return [("lin", 0.0, 0.36 * E, a, (c0[0], c0[1], c0[2] + 0.85)),
                 ("snap", 0.36 * E, 0.51 * E, None, d), ("zfly", 0.7 * E, E, None, c0)]
-    a = (c0[0], c0[1], c0[2] + 0.6)           # locator: miesto zblizka, cuvne, maly globus s pinom, uder dnu na detail, spat
-    return [("lin", 0.0, 0.46 * E, a, (c0[0], c0[1], c0[2] + 0.2)),
+    a = (c0[0], c0[1], c0[2] + 0.9)           # locator: miesto zblizka, cuvne, maly globus s pinom, uder dnu na detail, spat
+    return [("lin", 0.0, 0.46 * E, a, (c0[0], c0[1], c0[2] + 0.35)),
             ("snap", 0.46 * E, 0.61 * E, None, d), ("zfly", 0.76 * E, E, None, c0)]
 
 
@@ -483,12 +483,10 @@ def camera_track(spec, beats, total, words=()):
             if c.get("hop"):                                  # let k dalsiemu cielu: von do vesmiru, presun, dnu
                 mv = min(3.2, max(2.2, 0.5 * (b["t1"] - b["t0"])))
             k0 = b["t0"] - 0.15
-            if pat and spec.get("hook2") and i == int(spec["hook2"].get("beat", 1)):   # kamera sa pohne s druhym hakom
-                k0 = max(k0, min(b["t1"] - mv, hook2_time(spec, beats, words) - 0.1))
-            h2k = k0 > b["t0"] - 0.15
-            if h2k:                                           # s druhym hakom: dlhsi plynuly pohyb (ziadne ticho po udere)
-                mv = max(mv, min(2.0, b["t1"] - k0))
-            kind = "hop" if c.get("hop") else "zfly" if h2k else "fly"
+            h2 = hook2_time(spec, beats, words) if pat and spec.get("hook2") and i == int(spec["hook2"].get("beat", 1)) else None
+            if h2 is not None:                                # druhy hak: pohyb od zaciatku beatu az cez uder (ziadne ticho
+                mv = max(mv, min(b["t1"] - k0, h2 + 1.2 - k0))   # pred hakom ani po nom, aj ked hak pada neskoro vo vete)
+            kind = "hop" if c.get("hop") else "zfly" if h2 is not None else "fly"
             keys.append((kind, k0, k0 + mv,
                          (prev["lat"], prev["lon"], prev["z"]), (c["lat"], c["lon"], c["z"])))
         prev = c
