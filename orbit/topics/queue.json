@@ -550,9 +550,11 @@
  {
   "slug": "santa_claus_indiana",
   "title": "Santa Claus, Indiana",
-  "lat": 38.11666667,
-  "lon": -86.92944444,
-  "status": "todo"
+  "lat": 38.1232,
+  "lon": -86.9389,
+  "status": "done",
+  "located": true,
+  "no": 43
  },
  {
   "slug": "bourtange",

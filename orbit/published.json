@@ -460,5 +460,16 @@
   "due": "2026-12-21T09:00:00.000Z",
   "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_north_pole_alaska.mp4",
   "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_north_pole_alaska_tiktok.mp4"
+ },
+ "santa_claus_indiana": {
+  "no": 43,
+  "services": [
+   "tiktok",
+   "youtube",
+   "instagram"
+  ],
+  "due": "2026-12-22T09:00:00.000Z",
+  "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_santa_claus_indiana.mp4",
+  "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_santa_claus_indiana_tiktok.mp4"
  }
 }

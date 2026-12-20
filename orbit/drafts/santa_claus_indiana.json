@@ -1,0 +1,266 @@
+{
+ "draft": {
+  "title": "ONLY POST OFFICE",
+  "feature_km": 10,
+  "hooks": [
+   {
+    "text": "This town has the world's only post office named Santa Claus.",
+    "title": "ONLY POST OFFICE"
+   },
+   {
+    "text": "This town has the world's only post office named Santa Claus.",
+    "title": "ONLY POST OFFICE"
+   },
+   {
+    "text": "This town has the world's only post office named Santa Claus.",
+    "title": "ONLY POST OFFICE"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This town has the world's only post office named Santa Claus.",
+    "overlay": {
+     "type": "rings",
+     "on": "town"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Santa Claus was established in eighteen hundred and forty-nine.",
+    "overlay": null,
+    "react": null,
+    "photo": {
+     "index": 0,
+     "label": "SANTA CLAUS, IN",
+     "on": "Santa"
+    }
+   },
+   {
+    "text": "Its population rose two thousand five hundred eighty-six in twenty twenty.",
+    "overlay": {
+     "type": "stamp",
+     "on": "population",
+     "label": "2020 POPULATION"
+    },
+    "react": {
+     "expr": "surprised",
+     "on": "two"
+    },
+    "photo": null
+   },
+   {
+    "text": "Christmas Lake Village covers ten square kilometers around three lakes.",
+    "overlay": {
+     "type": "ruler",
+     "on": "ten",
+     "label": "10 KM"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Santa's Candy Castle, dedicated in nineteen thirty-five, is themed attraction.",
+    "overlay": {
+     "type": "stamp",
+     "on": "nineteen",
+     "label": "1935 IS"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Each December the post office issues a Christmas cancellation postmark worldwide.",
+    "overlay": {
+     "type": "stamp",
+     "on": "December",
+     "label": "DECEMBER POSTMARK"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The town was established in eighteen hundred and fifty-four.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "question": [
+   "HOW DID THEY",
+   "BUILD THIS?"
+  ],
+  "description": "This town has the world's only post office named Santa Claus. Santa Claus, Indiana, is located in Spencer County, Indiana, United States.",
+  "hashtags": [
+   "#SantaClaus",
+   "#UnitedStates",
+   "#PostOffice",
+   "#Christmas",
+   "#Tourism"
+  ],
+  "hook_title": "ONLY POST OFFICE",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Santa Claus, IN, USA - panoramio (69).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Santa_Claus%2C_IN%2C_USA_-_panoramio_%2869%29.jpg/1920px-Santa_Claus%2C_IN%2C_USA_-_panoramio_%2869%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Santa Claus, IN, USA",
+   "credit": "Evan Nichols (Virtua…, CC BY 3.0",
+   "file": "photos/santa_claus_indiana/p0.jpg"
+  },
+  {
+   "name": "File:Santa Claus, IN, USA - panoramio (82).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Santa_Claus%2C_IN%2C_USA_-_panoramio_%2882%29.jpg/1920px-Santa_Claus%2C_IN%2C_USA_-_panoramio_%2882%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Santa Claus, IN, USA",
+   "credit": "Evan Nichols (Virtua…, CC BY 3.0"
+  },
+  {
+   "name": "File:Santa Claus, IN, USA - panoramio (83).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Santa_Claus%2C_IN%2C_USA_-_panoramio_%2883%29.jpg/1920px-Santa_Claus%2C_IN%2C_USA_-_panoramio_%2883%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Santa Claus, IN, USA",
+   "credit": "Evan Nichols (Virtua…, CC BY 3.0"
+  },
+  {
+   "name": "File:Santa Claus, IN, USA - panoramio (91).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Santa_Claus%2C_IN%2C_USA_-_panoramio_%2891%29.jpg/1920px-Santa_Claus%2C_IN%2C_USA_-_panoramio_%2891%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Santa Claus, IN, USA",
+   "credit": "Evan Nichols (Virtua…, CC BY 3.0"
+  },
+  {
+   "name": "File:Santa Claus, IN, USA - panoramio (118).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Santa_Claus%2C_IN%2C_USA_-_panoramio_%28118%29.jpg/1920px-Santa_Claus%2C_IN%2C_USA_-_panoramio_%28118%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Santa Claus, IN, USA",
+   "credit": "Evan Nichols (Virtua…, CC BY 3.0"
+  },
+  {
+   "name": "File:Santa Claus, IN, USA - panoramio (125).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Santa_Claus%2C_IN%2C_USA_-_panoramio_%28125%29.jpg/1920px-Santa_Claus%2C_IN%2C_USA_-_panoramio_%28125%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Santa Claus, IN, USA",
+   "credit": "Evan Nichols (Virtua…, CC BY 3.0"
+  }
+ ],
+ "lat": 38.1232,
+ "lon": -86.9389,
+ "shape": [
+  [
+   38.09697,
+   -86.94195
+  ],
+  [
+   38.08959,
+   -86.93985
+  ],
+  [
+   38.09313,
+   -86.92333
+  ],
+  [
+   38.08941,
+   -86.91976
+  ],
+  [
+   38.10373,
+   -86.91357
+  ],
+  [
+   38.10343,
+   -86.90404
+  ],
+  [
+   38.11824,
+   -86.90868
+  ],
+  [
+   38.12756,
+   -86.89805
+  ],
+  [
+   38.13122,
+   -86.90473
+  ],
+  [
+   38.13726,
+   -86.90135
+  ],
+  [
+   38.1386,
+   -86.90512
+  ],
+  [
+   38.13986,
+   -86.89929
+  ],
+  [
+   38.14957,
+   -86.89924
+  ],
+  [
+   38.15158,
+   -86.90464
+  ],
+  [
+   38.15691,
+   -86.89881
+  ],
+  [
+   38.15478,
+   -86.90922
+  ],
+  [
+   38.14388,
+   -86.90941
+  ],
+  [
+   38.1476,
+   -86.91895
+  ],
+  [
+   38.12599,
+   -86.91908
+  ],
+  [
+   38.12315,
+   -86.92774
+  ],
+  [
+   38.12661,
+   -86.93214
+  ],
+  [
+   38.11848,
+   -86.93056
+  ],
+  [
+   38.11837,
+   -86.97944
+  ],
+  [
+   38.11207,
+   -86.97927
+  ],
+  [
+   38.11212,
+   -86.96984
+  ],
+  [
+   38.1039,
+   -86.9685
+  ],
+  [
+   38.10482,
+   -86.95122
+  ],
+  [
+   38.09712,
+   -86.95133
+  ],
+  [
+   38.09697,
+   -86.94195
+  ]
+ ],
+ "scale": null,
+ "next": null,
+ "v2": true
+}
