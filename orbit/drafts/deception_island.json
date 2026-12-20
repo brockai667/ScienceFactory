@@ -1,0 +1,437 @@
+{
+ "draft": {
+  "title": "Deception Island",
+  "feature_km": 15,
+  "hooks": [
+   {
+    "text": "This circular island spans fifteen kilometers and hides volcano.",
+    "title": "CIRCULAR ISLAND"
+   },
+   {
+    "text": "This island holds Port Foster, a sheltered natural harbour.",
+    "title": "SHELTERED HARBOUR"
+   },
+   {
+    "text": "These cliffs rim the caldera, sealing the volcano inside.",
+    "title": "CALDERA WALLS"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This circular island spans fifteen kilometers and hides volcano.",
+    "overlay": {
+     "type": "rings",
+     "on": "island"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Port Foster stretches ten kilometers, forming harbour.",
+    "overlay": null,
+    "react": null,
+    "photo": {
+     "index": 4,
+     "label": "Whalers Bay",
+     "on": "Port"
+    }
+   },
+   {
+    "text": "Neptune's Bellows narrows to five hundred meters, entrance.",
+    "overlay": {
+     "type": "ruler",
+     "on": "five",
+     "label": "500 M"
+    },
+    "react": {
+     "expr": "surprised",
+     "on": "five"
+    },
+    "photo": null
+   },
+   {
+    "text": "Fifty seven percent glaciated, ice up to ten meters thick.",
+    "overlay": {
+     "type": "stamp",
+     "on": "Fifty",
+     "label": "57% GLACIATED"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Argentina and Spain operate research stations each summer.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Over fifteen thousand visitors come each year.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The island is the exposed portion of an active shield volcano thirty kilometers in diameter.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "hook2": {
+   "title": "SHELTERED HARBOUR",
+   "on": "Port"
+  },
+  "question": [
+   "WILL YOU",
+   "SAIL HERE?"
+  ],
+  "description": "This circular island spans fifteen kilometers and hides volcano. Deception Island, Antarctica, hosts the natural harbour Port Foster.",
+  "hashtags": [
+   "#DeceptionIsland",
+   "#Antarctica",
+   "#Volcano",
+   "#Harbour",
+   "#Travel"
+  ],
+  "hook_title": "CIRCULAR ISLAND",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Deception Island.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Deception_Island.JPG/1920px-Deception_Island.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Deception Island at Deception Pass, Washington, USA",
+   "credit": "Benjamin Cody, CC BY-SA 3.0"
+  },
+  {
+   "name": "File:A chinstrap penguin (Pygoscelis antarcticus) on Deception Island in Antarctica.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/A_chinstrap_penguin_%28Pygoscelis_antarcticus%29_on_Deception_Island_in_Antarctica.jpg/1920px-A_chinstrap_penguin_%28Pygoscelis_antarcticus%29_on_Deception_Island_in_Antarctica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "A chinstrap penguin (Pygoscelis antarcticus) on Deception Island in Antarctica.",
+   "credit": "Christopher Michel, CC BY 2.0"
+  },
+  {
+   "name": "File:South Shetland-2016-Deception Island–Chinstrap penguin (Pygoscelis antarctica) 04.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/South_Shetland-2016-Deception_Island%E2%80%93Chinstrap_penguin_%28Pygoscelis_antarctica%29_04.jpg/1920px-South_Shetland-2016-Deception_Island%E2%80%93Chinstrap_penguin_%28Pygoscelis_antarctica%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Chinstrap penguin (Pygoscelis antarctica), Deception Island, South Shetland Islands",
+   "credit": "Godot13, CC BY-SA 4.0"
+  },
+  {
+   "name": "File:South Shetland-2016-Deception Island–Chinstrap penguins (Pygoscelis antarctica) 04 on iceberg.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/South_Shetland-2016-Deception_Island%E2%80%93Chinstrap_penguins_%28Pygoscelis_antarctica%29_04_on_iceberg.jpg/1920px-South_Shetland-2016-Deception_Island%E2%80%93Chinstrap_penguins_%28Pygoscelis_antarctica%29_04_on_iceberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Chinstrap penguins (Pygoscelis antarctica), Deception Island, South Shetland Islands, on an iceberg.",
+   "credit": "Godot13, CC BY-SA 4.0"
+  },
+  {
+   "name": "File:B Deception Island - Whalers Bay.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/B_Deception_Island_-_Whalers_Bay.jpg/1920px-B_Deception_Island_-_Whalers_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "View of the remains of the former British whaling station on the Whalers Bay of Deception Island. Deception Island is one of the largest crater islands in the w",
+   "credit": "W. Bulach, CC BY-SA 4.0",
+   "file": "photos/deception_island/p4.jpg"
+  },
+  {
+   "name": "File:1 Deception Island.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/1_Deception_Island.jpg/1920px-1_Deception_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": ". View of Whalers Bay and Neptune's bellows of Deception Island crater. Deception Island (Antarctic, Bransfield Strait) is one of the largest crater islands in ",
+   "credit": "W. Bulach, CC BY-SA 4.0"
+  }
+ ],
+ "lat": -62.9569,
+ "lon": -60.6245,
+ "shape": [
+  [
+   -62.94851,
+   -60.75353
+  ],
+  [
+   -62.95671,
+   -60.75244
+  ],
+  [
+   -62.96083,
+   -60.74543
+  ],
+  [
+   -62.96695,
+   -60.75019
+  ],
+  [
+   -62.98232,
+   -60.73216
+  ],
+  [
+   -62.99492,
+   -60.72583
+  ],
+  [
+   -63.00359,
+   -60.68822
+  ],
+  [
+   -63.01543,
+   -60.6731
+  ],
+  [
+   -63.01665,
+   -60.61884
+  ],
+  [
+   -63.02166,
+   -60.60567
+  ],
+  [
+   -63.01347,
+   -60.58332
+  ],
+  [
+   -63.01439,
+   -60.56385
+  ],
+  [
+   -63.00856,
+   -60.55991
+  ],
+  [
+   -63.00443,
+   -60.56339
+  ],
+  [
+   -62.99937,
+   -60.55265
+  ],
+  [
+   -62.99444,
+   -60.61215
+  ],
+  [
+   -62.97694,
+   -60.6651
+  ],
+  [
+   -62.97415,
+   -60.69971
+  ],
+  [
+   -62.97861,
+   -60.70373
+  ],
+  [
+   -62.9796,
+   -60.7002
+  ],
+  [
+   -62.97961,
+   -60.70658
+  ],
+  [
+   -62.97382,
+   -60.70422
+  ],
+  [
+   -62.95855,
+   -60.71366
+  ],
+  [
+   -62.95141,
+   -60.69106
+  ],
+  [
+   -62.9421,
+   -60.68995
+  ],
+  [
+   -62.93491,
+   -60.67737
+  ],
+  [
+   -62.92842,
+   -60.67976
+  ],
+  [
+   -62.93028,
+   -60.68454
+  ],
+  [
+   -62.92786,
+   -60.69176
+  ],
+  [
+   -62.92546,
+   -60.6751
+  ],
+  [
+   -62.9206,
+   -60.66378
+  ],
+  [
+   -62.91668,
+   -60.67053
+  ],
+  [
+   -62.91534,
+   -60.65861
+  ],
+  [
+   -62.92,
+   -60.66139
+  ],
+  [
+   -62.9316,
+   -60.60219
+  ],
+  [
+   -62.93699,
+   -60.59504
+  ],
+  [
+   -62.93875,
+   -60.60297
+  ],
+  [
+   -62.95708,
+   -60.60144
+  ],
+  [
+   -62.96361,
+   -60.59227
+  ],
+  [
+   -62.98382,
+   -60.5807
+  ],
+  [
+   -62.98415,
+   -60.57564
+  ],
+  [
+   -62.97979,
+   -60.57875
+  ],
+  [
+   -62.98163,
+   -60.55382
+  ],
+  [
+   -62.98734,
+   -60.55163
+  ],
+  [
+   -62.99301,
+   -60.56028
+  ],
+  [
+   -62.9856,
+   -60.5359
+  ],
+  [
+   -62.98859,
+   -60.51642
+  ],
+  [
+   -62.97646,
+   -60.51764
+  ],
+  [
+   -62.96932,
+   -60.50967
+  ],
+  [
+   -62.97007,
+   -60.49812
+  ],
+  [
+   -62.96465,
+   -60.49554
+  ],
+  [
+   -62.89939,
+   -60.53059
+  ],
+  [
+   -62.89951,
+   -60.55131
+  ],
+  [
+   -62.8956,
+   -60.5559
+  ],
+  [
+   -62.89857,
+   -60.58784
+  ],
+  [
+   -62.89222,
+   -60.63336
+  ],
+  [
+   -62.89544,
+   -60.67132
+  ],
+  [
+   -62.92092,
+   -60.73932
+  ],
+  [
+   -62.93577,
+   -60.73727
+  ],
+  [
+   -62.94851,
+   -60.75353
+  ]
+ ],
+ "scale": {
+  "city": {
+   "name": "CENTRAL PARK",
+   "area_km2": 3.4,
+   "span_km": 3.9,
+   "poly_km": [
+    [
+     -1.139,
+     -1.209
+    ],
+    [
+     -1.121,
+     -1.271
+    ],
+    [
+     -0.494,
+     -1.619
+    ],
+    [
+     -0.447,
+     -1.566
+    ],
+    [
+     -0.401,
+     -1.584
+    ],
+    [
+     1.541,
+     1.902
+    ],
+    [
+     1.528,
+     1.945
+    ],
+    [
+     0.861,
+     2.313
+    ],
+    [
+     0.812,
+     2.297
+    ],
+    [
+     -1.139,
+     -1.209
+    ]
+   ]
+  },
+  "say": "Central Park",
+  "on": "Central",
+  "fact": "Central Park would fit inside it, and it is about four times as wide as Central Park"
+ },
+ "next": null,
+ "v2": true
+}

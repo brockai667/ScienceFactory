@@ -561,42 +561,49 @@
   "title": "Bourtange",
   "lat": 53.0066,
   "lon": 7.192,
-  "status": "todo"
+  "status": "skip",
+  "why": "2/5 z orbitu (model: Small village dot in vast fields)"
  },
  {
   "slug": "svalbard_global_seed_vault",
   "title": "Svalbard Global Seed Vault",
   "lat": 78.23583333,
   "lon": 15.49138889,
-  "status": "todo"
+  "status": "skip",
+  "why": "1/5 z orbitu (model: No distinct feature visible, plain terrain.)"
  },
  {
   "slug": "blood_falls",
   "title": "Blood Falls",
   "lat": -77.71666667,
   "lon": 162.26666667,
-  "status": "todo"
+  "status": "skip",
+  "why": "2/5 z orbitu (model: No distinct red plume visible, just ice and rock.)"
  },
  {
   "slug": "mcmurdo_dry_valleys",
   "title": "McMurdo Dry Valleys",
   "lat": -77.46666667,
   "lon": 162.51666667,
-  "status": "todo"
+  "status": "skip",
+  "why": "2/5 z orbitu (model: Blurry, indistinct terrain, no clear feature.)"
  },
  {
   "slug": "mount_erebus",
   "title": "Mount Erebus",
   "lat": -77.52972222,
   "lon": 167.15333333,
-  "status": "todo"
+  "status": "skip",
+  "why": "1/5 z orbitu (model: Feature completely obscured by clouds.)"
  },
  {
   "slug": "deception_island",
   "title": "Deception Island",
-  "lat": -62.95833333,
-  "lon": -60.64166667,
-  "status": "todo"
+  "lat": -62.9569,
+  "lon": -60.6245,
+  "status": "done",
+  "located": true,
+  "no": 44
  },
  {
   "slug": "clearwater_lakes",

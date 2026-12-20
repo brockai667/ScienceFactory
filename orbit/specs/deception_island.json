@@ -1,0 +1,395 @@
+{
+ "title": "Deception Island",
+ "coords": "62.9569 S, 60.6245 W",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "music": "cine_616.mp3",
+ "start": {
+  "lat": -62.9569,
+  "lon": -60.6245
+ },
+ "source": "https://en.wikipedia.org/wiki/Deception_Island",
+ "feature_km": 15.0,
+ "hook": "CIRCULAR ISLAND",
+ "series_no": 44,
+ "v2": true,
+ "outro": "loop",
+ "tail": 1.4,
+ "fly0": 1.3,
+ "description": "This circular island spans fifteen kilometers and hides volcano. Deception Island, Antarctica, hosts the natural harbour Port Foster. Imagery: Esri, Maxar, Earthstar Geographics. Photo: W. Bulach (CC BY-SA 4.0), Wikimedia Commons. Source: Wikipedia.",
+ "hashtags": [
+  "#deceptionisland",
+  "#antarctica",
+  "#volcano",
+  "#harbour",
+  "#travel",
+  "#satellite",
+  "#earthfromspace"
+ ],
+ "beats": [
+  {
+   "text": "This circular island spans fifteen kilometers and hides volcano.",
+   "cam": {
+    "lat": -62.9569,
+    "lon": -60.6245,
+    "z": 11.0
+   },
+   "rings": {
+    "lat": -62.9569,
+    "lon": -60.6245,
+    "km": [
+     9.0
+    ],
+    "on": "island"
+   }
+  },
+  {
+   "text": "Port Foster stretches ten kilometers, forming harbour.",
+   "cam": {
+    "lat": -62.95151,
+    "lon": -60.6245,
+    "z": 11.8
+   },
+   "fx": [
+    {
+     "kind": "tape_unroll",
+     "on": "stretches"
+    }
+   ],
+   "photo": {
+    "file": "photos/deception_island/p4.jpg",
+    "label": "WHALERS BAY",
+    "credit": "W. Bulach, CC BY-SA 4.0",
+    "on": "Port",
+    "dur": 2.4
+   }
+  },
+  {
+   "text": "Neptune's Bellows narrows to five hundred meters, entrance.",
+   "cam": {
+    "lat": -62.95976,
+    "lon": -60.63079,
+    "z": 11.6
+   },
+   "ruler": {
+    "lat": -62.9569,
+    "lon": -60.6245,
+    "km": 0.5,
+    "label": "500 M",
+    "on": "five"
+   },
+   "react": {
+    "expr": "surprised",
+    "on": "five",
+    "dur": 1.3
+   }
+  },
+  {
+   "text": "Fifty seven percent glaciated, ice up to ten meters thick.",
+   "cam": {
+    "lat": -62.97875,
+    "lon": -60.57643,
+    "z": 13.2
+   },
+   "stamp": {
+    "label": "57% GLACIATED",
+    "on": "Fifty"
+   }
+  },
+  {
+   "text": "Argentina and Spain operate research stations each summer.",
+   "cam": {
+    "lat": -62.9569,
+    "lon": -60.68803,
+    "z": 12.4
+   },
+   "fx": [
+    {
+     "kind": "scan",
+     "on": null,
+     "fallback": true
+    }
+   ]
+  },
+  {
+   "text": "Over fifteen thousand visitors come each year.",
+   "cam": {
+    "lat": -62.9569,
+    "lon": -60.57305,
+    "z": 12.0
+   },
+   "fx": [
+    {
+     "kind": "pulse",
+     "on": null,
+     "fallback": true
+    }
+   ]
+  },
+  {
+   "text": "The island is the exposed portion of an active shield volcano thirty kilometers in diameter.",
+   "cam": {
+    "lat": -62.9569,
+    "lon": -60.6245,
+    "z": 11.4
+   },
+   "moves": [
+    {
+     "lat": -62.9569,
+     "lon": -60.6245,
+     "z": 10.4,
+     "on": "kilometers",
+     "dur": 1.5
+    }
+   ]
+  }
+ ],
+ "shape": [
+  [
+   -62.94851,
+   -60.75353
+  ],
+  [
+   -62.95671,
+   -60.75244
+  ],
+  [
+   -62.96083,
+   -60.74543
+  ],
+  [
+   -62.96695,
+   -60.75019
+  ],
+  [
+   -62.98232,
+   -60.73216
+  ],
+  [
+   -62.99492,
+   -60.72583
+  ],
+  [
+   -63.00359,
+   -60.68822
+  ],
+  [
+   -63.01543,
+   -60.6731
+  ],
+  [
+   -63.01665,
+   -60.61884
+  ],
+  [
+   -63.02166,
+   -60.60567
+  ],
+  [
+   -63.01347,
+   -60.58332
+  ],
+  [
+   -63.01439,
+   -60.56385
+  ],
+  [
+   -63.00856,
+   -60.55991
+  ],
+  [
+   -63.00443,
+   -60.56339
+  ],
+  [
+   -62.99937,
+   -60.55265
+  ],
+  [
+   -62.99444,
+   -60.61215
+  ],
+  [
+   -62.97694,
+   -60.6651
+  ],
+  [
+   -62.97415,
+   -60.69971
+  ],
+  [
+   -62.97861,
+   -60.70373
+  ],
+  [
+   -62.9796,
+   -60.7002
+  ],
+  [
+   -62.97961,
+   -60.70658
+  ],
+  [
+   -62.97382,
+   -60.70422
+  ],
+  [
+   -62.95855,
+   -60.71366
+  ],
+  [
+   -62.95141,
+   -60.69106
+  ],
+  [
+   -62.9421,
+   -60.68995
+  ],
+  [
+   -62.93491,
+   -60.67737
+  ],
+  [
+   -62.92842,
+   -60.67976
+  ],
+  [
+   -62.93028,
+   -60.68454
+  ],
+  [
+   -62.92786,
+   -60.69176
+  ],
+  [
+   -62.92546,
+   -60.6751
+  ],
+  [
+   -62.9206,
+   -60.66378
+  ],
+  [
+   -62.91668,
+   -60.67053
+  ],
+  [
+   -62.91534,
+   -60.65861
+  ],
+  [
+   -62.92,
+   -60.66139
+  ],
+  [
+   -62.9316,
+   -60.60219
+  ],
+  [
+   -62.93699,
+   -60.59504
+  ],
+  [
+   -62.93875,
+   -60.60297
+  ],
+  [
+   -62.95708,
+   -60.60144
+  ],
+  [
+   -62.96361,
+   -60.59227
+  ],
+  [
+   -62.98382,
+   -60.5807
+  ],
+  [
+   -62.98415,
+   -60.57564
+  ],
+  [
+   -62.97979,
+   -60.57875
+  ],
+  [
+   -62.98163,
+   -60.55382
+  ],
+  [
+   -62.98734,
+   -60.55163
+  ],
+  [
+   -62.99301,
+   -60.56028
+  ],
+  [
+   -62.9856,
+   -60.5359
+  ],
+  [
+   -62.98859,
+   -60.51642
+  ],
+  [
+   -62.97646,
+   -60.51764
+  ],
+  [
+   -62.96932,
+   -60.50967
+  ],
+  [
+   -62.97007,
+   -60.49812
+  ],
+  [
+   -62.96465,
+   -60.49554
+  ],
+  [
+   -62.89939,
+   -60.53059
+  ],
+  [
+   -62.89951,
+   -60.55131
+  ],
+  [
+   -62.8956,
+   -60.5559
+  ],
+  [
+   -62.89857,
+   -60.58784
+  ],
+  [
+   -62.89222,
+   -60.63336
+  ],
+  [
+   -62.89544,
+   -60.67132
+  ],
+  [
+   -62.92092,
+   -60.73932
+  ],
+  [
+   -62.93577,
+   -60.73727
+  ],
+  [
+   -62.94851,
+   -60.75353
+  ]
+ ],
+ "open": "auto",
+ "hook2": {
+  "label": "SHELTERED HARBOUR",
+  "beat": 1,
+  "on": "Port"
+ }
+}
