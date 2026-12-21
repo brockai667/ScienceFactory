@@ -608,9 +608,11 @@
  {
   "slug": "clearwater_lakes",
   "title": "Clearwater Lakes",
-  "lat": 56.13333333,
-  "lon": -74.3,
-  "status": "todo"
+  "lat": 56.142,
+  "lon": -74.5546,
+  "status": "done",
+  "located": true,
+  "no": 45
  },
  {
   "slug": "meteor_crater",
