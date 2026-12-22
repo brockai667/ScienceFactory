@@ -1,0 +1,156 @@
+{
+ "title": "Wolfe Creek Crater",
+ "coords": "19.1712 S, 127.7951 E",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "music": "cine_616.mp3",
+ "start": {
+  "lat": -19.1712,
+  "lon": 127.7951
+ },
+ "source": "https://en.wikipedia.org/wiki/Wolfe_Creek_Crater",
+ "feature_km": 0.875,
+ "hook": "60 METRES DEEP",
+ "series_no": 46,
+ "v2": true,
+ "outro": "loop",
+ "tail": 1.4,
+ "fly0": 1.3,
+ "description": "This crater is a perfect circle almost nine hundred metres across. Wolfe Creek Crater lies in Western Australia and was first seen from the air in 1947. Imagery: Esri, Maxar, Earthstar Geographics. Photo: Paul George (CC BY-SA 4.0), Wikimedia Commons. Source: Wikipedia.",
+ "hashtags": [
+  "#wolfecreek",
+  "#westernaustralia",
+  "#meteorite",
+  "#impactcrater",
+  "#australia",
+  "#satellite",
+  "#earthfromspace"
+ ],
+ "beats": [
+  {
+   "text": "This rim stands sixty metres above the floor, a bowl.",
+   "cam": {
+    "lat": -19.1712,
+    "lon": 127.7951,
+    "z": 16.16
+   },
+   "rings": {
+    "lat": -19.1712,
+    "lon": 127.7951,
+    "km": [
+     0.525
+    ],
+    "on": "rim"
+   }
+  },
+  {
+   "text": "This crater was first spotted from the air in nineteen forty-seven.",
+   "cam": {
+    "lat": -19.17142,
+    "lon": 127.79534,
+    "z": 16.96
+   },
+   "photo": {
+    "file": "photos/wolfe_creek_crater/p4.jpg",
+    "label": "LOCAL VEGETATION",
+    "credit": "Paul George, CC BY-SA 4.0",
+    "on": "spotted",
+    "dur": 2.4
+   }
+  },
+  {
+   "text": "This rim stands sixty metres above the floor, a bowl.",
+   "cam": {
+    "lat": -19.16991,
+    "lon": 127.79647,
+    "z": 17.56
+   },
+   "fx": [
+    {
+     "kind": "scan",
+     "on": null,
+     "fallback": true
+    }
+   ]
+  },
+  {
+   "text": "The impactor measured fifteen metres and weighed about fourteen thousand tonnes.",
+   "cam": {
+    "lat": -19.17019,
+    "lon": 127.7951,
+    "z": 17.96
+   },
+   "stamp": {
+    "label": "15 METRES",
+    "on": "fifteen"
+   },
+   "impact": {
+    "on": "impactor"
+   },
+   "react": {
+    "expr": "surprised",
+    "on": "fourteen",
+    "dur": 1.3
+   }
+  },
+  {
+   "text": "Researchers now date the blast to under one hundred twenty thousand years.",
+   "cam": {
+    "lat": -19.16966,
+    "lon": 127.79347,
+    "z": 18.36
+   },
+   "stamp": {
+    "label": "120,000 YEARS",
+    "on": "under"
+   },
+   "fx": [
+    {
+     "kind": "shockwave_ring",
+     "on": "blast"
+    }
+   ]
+  },
+  {
+   "text": "The Djaru call it Kandimalal, recalling a rainbow snake that formed rim.",
+   "cam": {
+    "lat": -19.17137,
+    "lon": 127.79492,
+    "z": 16.76
+   },
+   "highlight": {
+    "on": "Kandimalal"
+   },
+   "fx": [
+    {
+     "kind": "speech",
+     "on": "call"
+    }
+   ]
+  },
+  {
+   "text": "Today the crater remains one of the clearest meteorite scars on Earth.",
+   "cam": {
+    "lat": -19.1712,
+    "lon": 127.7951,
+    "z": 16.56
+   },
+   "moves": [
+    {
+     "lat": -19.1712,
+     "lon": 127.7951,
+     "z": 15.56,
+     "on": "meteorite",
+     "dur": 1.5
+    }
+   ]
+  }
+ ],
+ "shape": null,
+ "open": "auto",
+ "hook2": {
+  "label": "1947 DISCOVERY",
+  "beat": 1,
+  "on": "spotted"
+ }
+}

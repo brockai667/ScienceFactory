@@ -624,9 +624,11 @@
  {
   "slug": "wolfe_creek_crater",
   "title": "Wolfe Creek Crater",
-  "lat": -19.17166667,
-  "lon": 127.79555556,
-  "status": "todo"
+  "lat": -19.1712,
+  "lon": 127.7951,
+  "status": "written",
+  "located": true,
+  "no": 46
  },
  {
   "slug": "kaali_crater",

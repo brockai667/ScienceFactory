@@ -1,0 +1,139 @@
+{
+ "draft": {
+  "title": "Wolfe Creek Crater",
+  "feature_km": 0.875,
+  "hooks": [
+   {
+    "text": "This crater is a perfect circle almost nine hundred metres across.",
+    "title": "NEARLY NINE HUNDRED"
+   },
+   {
+    "text": "This crater was first spotted from the air in nineteen forty‑seven.",
+    "title": "1947 DISCOVERY"
+   },
+   {
+    "text": "This rim stands sixty metres above the floor, a bowl.",
+    "title": "SIXTY METRES DEEP"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This rim stands sixty metres above the floor, a bowl.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "This crater was first spotted from the air in nineteen forty-seven.",
+    "overlay": null,
+    "react": null,
+    "photo": {
+     "index": 4,
+     "label": "LOCAL VEGETATION",
+     "on": "spotted"
+    }
+   },
+   {
+    "text": "This rim stands sixty metres above the floor, a bowl.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The impactor measured fifteen metres and weighed about fourteen thousand tonnes.",
+    "overlay": {
+     "type": "stamp",
+     "on": "fifteen",
+     "label": "15 METRES"
+    },
+    "react": {
+     "expr": "surprised",
+     "on": "fourteen"
+    },
+    "photo": null
+   },
+   {
+    "text": "Researchers now date the blast to under one hundred twenty thousand years.",
+    "overlay": {
+     "type": "stamp",
+     "on": "under",
+     "label": "120,000 YEARS"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The Djaru call it Kandimalal, recalling a rainbow snake that formed rim.",
+    "overlay": {
+     "type": "highlight",
+     "on": "Kandimalal"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Today the crater remains one of the clearest meteorite scars on Earth.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "hook2": {
+   "title": "1947 DISCOVERY",
+   "on": "spotted"
+  },
+  "question": [
+   "WOULD YOU",
+   "VISIT HERE?"
+  ],
+  "description": "This crater is a perfect circle almost nine hundred metres across. Wolfe Creek Crater lies in Western Australia and was first seen from the air in 1947.",
+  "hashtags": [
+   "#WolfeCreek",
+   "#WesternAustralia",
+   "#Meteorite",
+   "#ImpactCrater",
+   "#Australia"
+  ],
+  "hook_title": "SIXTY METRES DEEP",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:ISS031-E-126518 - View of Earth.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/ISS031-E-126518_-_View_of_Earth.jpg/1920px-ISS031-E-126518_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "View of Earth taken during ISS Expedition 31.",
+   "credit": "Earth Science and Remote Sensing Unit, L"
+  },
+  {
+   "name": "File:ISS031-E-126519 - View of Earth.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/ISS031-E-126519_-_View_of_Earth.jpg/1920px-ISS031-E-126519_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "View of Earth taken during ISS Expedition 31.",
+   "credit": "Earth Science and Remote Sensing Unit, L"
+  },
+  {
+   "name": "File:ISS031-E-128048 - View of Earth.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/ISS031-E-128048_-_View_of_Earth.jpg/1920px-ISS031-E-128048_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "View of Earth taken during ISS Expedition 31.",
+   "credit": "Earth Science and Remote Sensing Unit, L"
+  },
+  {
+   "name": "File:ISS031-E-128049 - View of Earth.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/ISS031-E-128049_-_View_of_Earth.jpg/1920px-ISS031-E-128049_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "View of Earth taken during ISS Expedition 31.",
+   "credit": "Earth Science and Remote Sensing Unit, L"
+  },
+  {
+   "name": "File:Dodonaea coriacea George.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Dodonaea_coriacea_George.jpg/1920px-Dodonaea_coriacea_George.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Dodonaea coriacea near Wolfe Creek Meteorite Crater",
+   "credit": "Paul George, CC BY-SA 4.0",
+   "file": "photos/wolfe_creek_crater/p4.jpg"
+  }
+ ],
+ "lat": -19.1712,
+ "lon": 127.7951,
+ "shape": null,
+ "scale": null,
+ "next": null,
+ "v2": true
+}
