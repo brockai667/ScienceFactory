@@ -635,14 +635,17 @@
   "title": "Kaali crater",
   "lat": 58.37277778,
   "lon": 22.66944444,
-  "status": "todo"
+  "status": "skip",
+  "why": "1/5 z orbitu (model: No visible craters, just farmland and forest.)"
  },
  {
   "slug": "lonar_lake",
   "title": "Lonar Lake",
   "lat": 19.975,
   "lon": 76.5075,
-  "status": "todo"
+  "status": "skip",
+  "fails": 2,
+  "why": "scenar 2x nepresiel kontrolou"
  },
  {
   "slug": "gosses_bluff_impact_structure",
