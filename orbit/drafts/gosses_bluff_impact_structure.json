@@ -1,0 +1,155 @@
+{
+ "draft": {
+  "title": "GOSSES BLUFF",
+  "feature_km": 5,
+  "hooks": [
+   {
+    "text": "This five‑kilometre crater formed fourteen hundred million years ago.",
+    "title": "OLD AS EARTH"
+   },
+   {
+    "text": "This five‑kilometre uplift rises one hundred eighty metres high.",
+    "title": "HIGH RELIEF"
+   },
+   {
+    "text": "This circular ring marks the centre of an ancient cosmic collision.",
+    "title": "SACRED STORY"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This five-kilometre uplift rises one hundred eighty metres high.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It is known as Tnorala, and the impact idea emerged in the nineteen sixties.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The uplift rises one hundred eighty metres above the surrounding desert.",
+    "overlay": {
+     "type": "ruler",
+     "on": "one",
+     "label": "180 METRES"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Shatter cones discovered here proved the impact origin in the nineteen sixties.",
+    "overlay": {
+     "type": "stamp",
+     "on": "Shatter",
+     "label": "SHATTER CONES"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Two abandoned petroleum wells sit near the centre of the ring.",
+    "overlay": {
+     "type": "highlight",
+     "on": "ring"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Aboriginal Dreamtime tells of a baby basket falling, raising the rocks.",
+    "overlay": {
+     "type": "stamp",
+     "on": "Dreamtime",
+     "label": "BABY BASKET"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Today the feature is the eroded relic of the crater's central uplift.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "hook2": {
+   "title": "19 SIXTIES",
+   "on": "sixties"
+  },
+  "question": [
+   "WOULD YOU",
+   "STEP INSIDE?"
+  ],
+  "description": "This five‑kilometre crater formed fourteen hundred million years ago. Gosses Bluff lies in the Northern Territory of Australia.",
+  "hashtags": [
+   "#GossesBluff",
+   "#NorthernTerritory",
+   "#Australia",
+   "#ImpactCrater",
+   "#AboriginalCulture"
+  ],
+  "hook_title": "HIGH RELIEF",
+  "v2": true
+ },
+ "photos": [],
+ "lat": -23.8191,
+ "lon": 132.3097,
+ "shape": null,
+ "scale": {
+  "city": {
+   "name": "CENTRAL PARK",
+   "area_km2": 3.4,
+   "span_km": 3.9,
+   "poly_km": [
+    [
+     -1.139,
+     -1.209
+    ],
+    [
+     -1.121,
+     -1.271
+    ],
+    [
+     -0.494,
+     -1.619
+    ],
+    [
+     -0.447,
+     -1.566
+    ],
+    [
+     -0.401,
+     -1.584
+    ],
+    [
+     1.541,
+     1.902
+    ],
+    [
+     1.528,
+     1.945
+    ],
+    [
+     0.861,
+     2.313
+    ],
+    [
+     0.812,
+     2.297
+    ],
+    [
+     -1.139,
+     -1.209
+    ]
+   ]
+  },
+  "say": "Central Park",
+  "on": "Central",
+  "fact": "Central Park would fit inside it"
+ },
+ "next": null,
+ "v2": true
+}

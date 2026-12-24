@@ -650,9 +650,11 @@
  {
   "slug": "gosses_bluff_impact_structure",
   "title": "Gosses Bluff impact structure",
-  "lat": -23.82083333,
-  "lon": 132.30777778,
-  "status": "todo"
+  "lat": -23.8191,
+  "lon": 132.3097,
+  "status": "done",
+  "located": true,
+  "no": 47
  },
  {
   "slug": "aorounga_crater",
