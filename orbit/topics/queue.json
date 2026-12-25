@@ -661,35 +661,41 @@
   "title": "Aorounga crater",
   "lat": 19.1,
   "lon": 19.25,
-  "status": "todo"
+  "status": "skip",
+  "fails": 2,
+  "why": "scenar 2x nepresiel kontrolou"
  },
  {
   "slug": "popigai_impact_structure",
   "title": "Popigai impact structure",
   "lat": 71.65,
   "lon": 111.18333333,
-  "status": "todo"
+  "status": "skip",
+  "why": "2/5 z orbitu (model: Faint circular rim, mostly obscured by terrain.)"
  },
  {
   "slug": "chicxulub_crater",
   "title": "Chicxulub crater",
   "lat": 21.4,
   "lon": -89.5,
-  "status": "todo"
+  "status": "skip",
+  "why": "1/5 z orbitu (model: Crater buried, no visible structure.)"
  },
  {
   "slug": "sudbury_basin",
   "title": "Sudbury Basin",
   "lat": 46.6,
   "lon": -81.18333333,
-  "status": "todo"
+  "status": "skip",
+  "why": "1/5 z orbitu (model: No visible crater, just forest and fields.)"
  },
  {
   "slug": "pingualuit_crater",
   "title": "Pingualuit crater",
   "lat": 61.2775,
   "lon": -73.66,
-  "status": "todo"
+  "status": "todo",
+  "fails": 1
  },
  {
   "slug": "yellowstone_caldera",
