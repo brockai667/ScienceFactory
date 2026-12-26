@@ -1,0 +1,152 @@
+{
+ "title": "Krakatoa",
+ "coords": "6.1250 S, 105.4078 E",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "music": "cine_616.mp3",
+ "start": {
+  "lat": -6.125,
+  "lon": 105.4078
+ },
+ "source": "https://en.wikipedia.org/wiki/Krakatoa",
+ "feature_km": 7.0,
+ "hook": "COMMUNITY LOST",
+ "series_no": 48,
+ "v2": true,
+ "outro": "loop",
+ "tail": 1.4,
+ "fly0": 1.3,
+ "description": "This caldera stretches seven kilometres across the Sunda Strait, empty since eighteen eighty three. Krakatoa lies in the Sunda Strait, Indonesia. Imagery: Esri, Maxar, Earthstar Geographics. Photo: Sémhur, Wikimedia Commons. Source: Wikipedia.",
+ "hashtags": [
+  "#krakatoa",
+  "#indonesia",
+  "#volcano",
+  "#eruption",
+  "#history",
+  "#satellite",
+  "#earthfromspace"
+ ],
+ "beats": [
+  {
+   "text": "This island once held a thriving community before the sky tore it apart.",
+   "cam": {
+    "lat": -6.125,
+    "lon": 105.4078,
+    "z": 13.23
+   },
+   "rings": {
+    "lat": -6.125,
+    "lon": 105.4078,
+    "km": [
+     4.2
+    ],
+    "on": "island"
+   }
+  },
+  {
+   "text": "The explosion was heard three thousand six hundred kilometres away.",
+   "cam": {
+    "lat": -6.12248,
+    "lon": 105.4078,
+    "z": 14.03
+   },
+   "stamp": {
+    "label": "3,600 KM AWAY",
+    "on": "three"
+   },
+   "fx": [
+    {
+     "kind": "shockwave_ring",
+     "on": "explosion"
+    }
+   ],
+   "react": {
+    "expr": "surprised",
+    "on": "three",
+    "dur": 1.3
+   },
+   "photo": {
+    "file": "photos/krakatoa/p0.jpg",
+    "label": "1883 ERUPTION",
+    "credit": "Sémhur",
+    "on": "kilometres",
+    "dur": 2.4
+   }
+  },
+  {
+   "text": "It expelled twenty five cubic kilometres of rock.",
+   "cam": {
+    "lat": -6.11768,
+    "lon": 105.40043,
+    "z": 14.63
+   },
+   "stamp": {
+    "label": "25 CUBIC KM",
+    "on": "twenty"
+   }
+  },
+  {
+   "text": "Over thirty six thousand died.",
+   "cam": {
+    "lat": -6.125,
+    "lon": 105.39996,
+    "z": 14.23
+   },
+   "fx": [
+    {
+     "kind": "scan",
+     "on": null,
+     "fallback": true
+    }
+   ]
+  },
+  {
+   "text": "Anak Krakatoa emerged in nineteen twenty seven, growing five metres yearly.",
+   "cam": {
+    "lat": -6.14216,
+    "lon": 105.4078,
+    "z": 15.43
+   },
+   "stamp": {
+    "label": "1927 EMERGED",
+    "on": "nineteen"
+   }
+  },
+  {
+   "text": "The December two thousand eighteen collapse lowered the cone to one hundred ten metres.",
+   "cam": {
+    "lat": -6.1313,
+    "lon": 105.41414,
+    "z": 15.03
+   },
+   "stamp": {
+    "label": "2018 COLLAPSE",
+    "on": "December"
+   }
+  },
+  {
+   "text": "The latest eruption began on four September twenty twenty six.",
+   "cam": {
+    "lat": -6.125,
+    "lon": 105.4078,
+    "z": 13.63
+   },
+   "moves": [
+    {
+     "lat": -6.125,
+     "lon": 105.4078,
+     "z": 12.63,
+     "on": "September",
+     "dur": 1.5
+    }
+   ]
+  }
+ ],
+ "shape": null,
+ "open": "auto",
+ "hook2": {
+  "label": "3,600 KM AWAY",
+  "beat": 1,
+  "on": "kilometres"
+ }
+}

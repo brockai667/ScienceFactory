@@ -694,22 +694,26 @@
   "title": "Pingualuit crater",
   "lat": 61.2775,
   "lon": -73.66,
-  "status": "todo",
-  "fails": 1
+  "status": "skip",
+  "fails": 2,
+  "why": "scenar 2x nepresiel kontrolou"
  },
  {
   "slug": "yellowstone_caldera",
   "title": "Yellowstone Caldera",
   "lat": 44.4,
   "lon": -110.7,
-  "status": "todo"
+  "status": "skip",
+  "why": "2/5 z orbitu (model: Subtle terrain, no distinct caldera shape visible.)"
  },
  {
   "slug": "krakatoa",
   "title": "Krakatoa",
-  "lat": -6.102,
-  "lon": 105.423,
-  "status": "todo"
+  "lat": -6.125,
+  "lon": 105.4078,
+  "status": "written",
+  "located": true,
+  "no": 48
  },
  {
   "slug": "mount_vesuvius",

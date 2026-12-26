@@ -1,0 +1,201 @@
+{
+ "draft": {
+  "title": "KRAKATAO CALDERA",
+  "feature_km": 7,
+  "hooks": [
+   {
+    "text": "This caldera stretches seven kilometres across the Sunda Strait, empty since eighteen eighty three.",
+    "title": "EMPTY SINCE 1883"
+   },
+   {
+    "text": "This island once held a thriving community before the sky tore it apart.",
+    "title": "COMMUNITY LOST"
+   },
+   {
+    "text": "These three volcanic peaks loom over a sea that remembers fire.",
+    "title": "FIERY MEMORY"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This island once held a thriving community before the sky tore it apart.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The explosion was heard three thousand six hundred kilometres away.",
+    "overlay": {
+     "type": "stamp",
+     "on": "three",
+     "label": "3,600 KM AWAY"
+    },
+    "react": {
+     "expr": "surprised",
+     "on": "three"
+    },
+    "photo": {
+     "index": 0,
+     "label": "1883 ERUPTION",
+     "on": "kilometres"
+    }
+   },
+   {
+    "text": "It expelled twenty five cubic kilometres of rock.",
+    "overlay": {
+     "type": "stamp",
+     "on": "twenty",
+     "label": "25 CUBIC KM"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Over thirty six thousand died.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Anak Krakatoa emerged in nineteen twenty seven, growing five metres yearly.",
+    "overlay": {
+     "type": "stamp",
+     "on": "nineteen",
+     "label": "1927 EMERGED"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The December two thousand eighteen collapse lowered the cone to one hundred ten metres.",
+    "overlay": {
+     "type": "stamp",
+     "on": "December",
+     "label": "2018 COLLAPSE"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The latest eruption began on four September twenty twenty six.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "hook2": {
+   "title": "3,600 KM AWAY",
+   "on": "kilometres"
+  },
+  "question": [
+   "WOULD YOU",
+   "LAND HERE?"
+  ],
+  "description": "This caldera stretches seven kilometres across the Sunda Strait, empty since eighteen eighty three. Krakatoa lies in the Sunda Strait, Indonesia.",
+  "hashtags": [
+   "#Krakatoa",
+   "#Indonesia",
+   "#Volcano",
+   "#Eruption",
+   "#History"
+  ],
+  "hook_title": "COMMUNITY LOST",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Krakatoa NasaWorldWind 2000.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Krakatoa_NasaWorldWind_2000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "Krakatoa archipelago, viewed from space. The photograph was taken between 1999 and 2003, probably in 2001, because there was an eruption in from july to septemb",
+   "credit": "Sémhur",
+   "file": "photos/krakatoa/p0.jpg"
+  },
+  {
+   "name": "File:Krakatoa eruption 2008.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Krakatoa_eruption_2008.jpg/1920px-Krakatoa_eruption_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Krakatoa eruption",
+   "credit": "Thomas.Schiet"
+  },
+  {
+   "name": "File:Krakatoa eruption lithograph.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Krakatoa_eruption_lithograph.jpg/1920px-Krakatoa_eruption_lithograph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "An 1888 lithograph of the 1883 eruption of Krakatoa.",
+   "credit": "Lithograph: Parker & Coward, Britain;"
+  },
+  {
+   "name": "File:Rakata-1.JPG",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Rakata-1.JPG/1920px-Rakata-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Island of Rakata, a part of Krakatau archipelago",
+   "credit": "Lord Mountbatten, CC BY-SA 3.0"
+  },
+  {
+   "name": "File:Krakatoa, Indonesia Tanah Airku, p12.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Krakatoa%2C_Indonesia_Tanah_Airku%2C_p12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "Krakatoa",
+   "credit": "Uncredited"
+  },
+  {
+   "name": "File:Hypselodoris krakatoa 2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Hypselodoris_krakatoa_2.jpg/1920px-Hypselodoris_krakatoa_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Hypselodoris krakatoa",
+   "credit": "Steve Childs, CC BY 2.0"
+  }
+ ],
+ "lat": -6.125,
+ "lon": 105.4078,
+ "shape": null,
+ "scale": {
+  "city": {
+   "name": "CENTRAL PARK",
+   "area_km2": 3.4,
+   "span_km": 3.9,
+   "poly_km": [
+    [
+     -1.139,
+     -1.209
+    ],
+    [
+     -1.121,
+     -1.271
+    ],
+    [
+     -0.494,
+     -1.619
+    ],
+    [
+     -0.447,
+     -1.566
+    ],
+    [
+     -0.401,
+     -1.584
+    ],
+    [
+     1.541,
+     1.902
+    ],
+    [
+     1.528,
+     1.945
+    ],
+    [
+     0.861,
+     2.313
+    ],
+    [
+     0.812,
+     2.297
+    ],
+    [
+     -1.139,
+     -1.209
+    ]
+   ]
+  },
+  "say": "Central Park",
+  "on": "Central",
+  "fact": "Central Park would fit inside it, and it is about two times as wide as Central Park"
+ },
+ "next": null,
+ "v2": true
+}
