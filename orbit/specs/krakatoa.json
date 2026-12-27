@@ -16,7 +16,7 @@
  "outro": "loop",
  "tail": 1.4,
  "fly0": 1.3,
- "description": "Krakatoa almost destroyed itself in a single day in 1883. It lies in the Sunda Strait, Indonesia. Imagery: Esri, Maxar, Earthstar Geographics. Photo: Lithograph: Parker & Coward, Britain;, Wikimedia Commons. Source: Wikipedia.",
+ "description": "Krakatoa almost destroyed itself in a single day in 1883. It lies in the Sunda Strait, Indonesia. Imagery: Esri, Maxar, Earthstar Geographics. Photo: Parker & Coward, 1888, Wikimedia Commons. Source: Wikipedia.",
  "hashtags": [
   "#krakatoa",
   "#indonesia",
@@ -54,6 +54,12 @@
     "label": "4,800 KM AWAY",
     "on": "four"
    },
+   "fx": [
+    {
+     "kind": "shockwave_ring",
+     "on": "explosion"
+    }
+   ],
    "react": {
     "expr": "surprised",
     "on": "four",
@@ -62,7 +68,7 @@
    "photo": {
     "file": "photos/krakatoa/p2.jpg",
     "label": "1883 ERUPTION",
-    "credit": "Lithograph: Parker & Coward, Britain;",
+    "credit": "Parker & Coward, 1888",
     "on": "kilometres",
     "dur": 2.4
    }
