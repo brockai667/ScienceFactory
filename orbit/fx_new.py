@@ -1094,7 +1094,7 @@ def fx_shockwave_ring(c):
         k = np.exp(-((d - r) / wd) ** 2)
         off = amp * k * np.sin((d - r) / wd * 3)
         mx = E._xx[y0:y1, x0:x1] - dx / d * off; my = E._yy[y0:y1, x0:x1] - dy / d * off
-        sub = cv2.remap(c.fr, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        sub = cv2.remap(c.fr, np.asarray(mx, np.float32), np.asarray(my, np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
         sub += (k * 60 * (1 - u) * a)[..., None]
         c.fr[y0:y1, x0:x1] = sub
     E.glow_lines(c.fr, [ring_pts(c.cx, c.cy, r, n=160)], (255, 255, 255), max(2, int(10 * (1 - u))), closed=True, alpha=a * (1 - u))
