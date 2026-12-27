@@ -720,14 +720,17 @@
   "title": "Mount Vesuvius",
   "lat": 40.82138889,
   "lon": 14.42611111,
-  "status": "todo"
+  "status": "skip",
+  "fails": 2,
+  "why": "scenar 2x nepresiel kontrolou"
  },
  {
   "slug": "ol_doinyo_lengai",
   "title": "Ol Doinyo Lengai",
   "lat": -2.764,
   "lon": 35.914,
-  "status": "todo"
+  "status": "todo",
+  "fails": 1
  },
  {
   "slug": "erta_ale",
