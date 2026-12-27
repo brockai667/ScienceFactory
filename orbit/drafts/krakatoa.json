@@ -1,15 +1,11 @@
 {
  "draft": {
-  "title": "KRAKATAO CALDERA",
+  "title": "KRAKATOA",
   "feature_km": 7,
   "hooks": [
    {
-    "text": "This caldera stretches seven kilometres across the Sunda Strait, empty since eighteen eighty three.",
-    "title": "EMPTY SINCE 1883"
-   },
-   {
-    "text": "This island once held a thriving community before the sky tore it apart.",
-    "title": "COMMUNITY LOST"
+    "text": "This island almost destroyed itself in a single day in eighteen eighty three.",
+    "title": "BLOWN APART IN 1883"
    },
    {
     "text": "These three volcanic peaks loom over a sea that remembers fire.",
@@ -18,24 +14,24 @@
   ],
   "beats": [
    {
-    "text": "This island once held a thriving community before the sky tore it apart.",
+    "text": "This island almost destroyed itself in a single day in eighteen eighty three.",
     "overlay": null,
     "react": null,
     "photo": null
    },
    {
-    "text": "The explosion was heard three thousand six hundred kilometres away.",
+    "text": "The explosion was heard four thousand eight hundred kilometres away.",
     "overlay": {
      "type": "stamp",
-     "on": "three",
-     "label": "3,600 KM AWAY"
+     "on": "four",
+     "label": "4,800 KM AWAY"
     },
     "react": {
      "expr": "surprised",
-     "on": "three"
+     "on": "four"
     },
     "photo": {
-     "index": 0,
+     "index": 2,
      "label": "1883 ERUPTION",
      "on": "kilometres"
     }
@@ -84,14 +80,14 @@
    }
   ],
   "hook2": {
-   "title": "3,600 KM AWAY",
+   "title": "4,800 KM AWAY",
    "on": "kilometres"
   },
   "question": [
    "WOULD YOU",
    "LAND HERE?"
   ],
-  "description": "This caldera stretches seven kilometres across the Sunda Strait, empty since eighteen eighty three. Krakatoa lies in the Sunda Strait, Indonesia.",
+  "description": "Krakatoa almost destroyed itself in a single day in 1883. It lies in the Sunda Strait, Indonesia.",
   "hashtags": [
    "#Krakatoa",
    "#Indonesia",
@@ -99,7 +95,7 @@
    "#Eruption",
    "#History"
   ],
-  "hook_title": "COMMUNITY LOST",
+  "hook_title": "BLOWN APART IN 1883",
   "v2": true
  },
  "photos": [
