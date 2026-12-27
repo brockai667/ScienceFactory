@@ -10,13 +10,13 @@
  },
  "source": "https://en.wikipedia.org/wiki/Krakatoa",
  "feature_km": 7.0,
- "hook": "COMMUNITY LOST",
+ "hook": "BLOWN APART IN 1883",
  "series_no": 48,
  "v2": true,
  "outro": "loop",
  "tail": 1.4,
  "fly0": 1.3,
- "description": "This caldera stretches seven kilometres across the Sunda Strait, empty since eighteen eighty three. Krakatoa lies in the Sunda Strait, Indonesia. Imagery: Esri, Maxar, Earthstar Geographics. Photo: Sémhur, Wikimedia Commons. Source: Wikipedia.",
+ "description": "Krakatoa almost destroyed itself in a single day in 1883. It lies in the Sunda Strait, Indonesia. Imagery: Esri, Maxar, Earthstar Geographics. Photo: Lithograph: Parker & Coward, Britain;, Wikimedia Commons. Source: Wikipedia.",
  "hashtags": [
   "#krakatoa",
   "#indonesia",
@@ -28,7 +28,7 @@
  ],
  "beats": [
   {
-   "text": "This island once held a thriving community before the sky tore it apart.",
+   "text": "This island almost destroyed itself in a single day in eighteen eighty three.",
    "cam": {
     "lat": -6.125,
     "lon": 105.4078,
@@ -44,31 +44,25 @@
    }
   },
   {
-   "text": "The explosion was heard three thousand six hundred kilometres away.",
+   "text": "The explosion was heard four thousand eight hundred kilometres away.",
    "cam": {
     "lat": -6.12248,
     "lon": 105.4078,
     "z": 14.03
    },
    "stamp": {
-    "label": "3,600 KM AWAY",
-    "on": "three"
+    "label": "4,800 KM AWAY",
+    "on": "four"
    },
-   "fx": [
-    {
-     "kind": "shockwave_ring",
-     "on": "explosion"
-    }
-   ],
    "react": {
     "expr": "surprised",
-    "on": "three",
+    "on": "four",
     "dur": 1.3
    },
    "photo": {
-    "file": "photos/krakatoa/p0.jpg",
+    "file": "photos/krakatoa/p2.jpg",
     "label": "1883 ERUPTION",
-    "credit": "Sémhur",
+    "credit": "Lithograph: Parker & Coward, Britain;",
     "on": "kilometres",
     "dur": 2.4
    }
@@ -145,7 +139,7 @@
  "shape": null,
  "open": "auto",
  "hook2": {
-  "label": "3,600 KM AWAY",
+  "label": "4,800 KM AWAY",
   "beat": 1,
   "on": "kilometres"
  }
