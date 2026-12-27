@@ -1,0 +1,145 @@
+{
+ "draft": {
+  "title": "RARE CARBONATE",
+  "feature_km": 1.8,
+  "hooks": [
+   {
+    "text": "This volcano erupts carbonatitic lava.",
+    "title": "RARE CARBONATE"
+   },
+   {
+    "text": "This volcano’s summit rises over one thousand eight hundred metres above the rift.",
+    "title": "HIGH SUMMIT"
+   },
+   {
+    "text": "This volcano is the only Earth volcano that has erupted natrocarbonatite.",
+    "title": "ONLY CARBONATITE"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This volcano erupts carbonatitic lava.",
+    "overlay": {
+     "type": "rings",
+     "on": "volcano"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It is the only volcano on Earth that has erupted natrocarbonatite.",
+    "overlay": null,
+    "react": {
+     "expr": "surprised",
+     "on": "only"
+    },
+    "photo": {
+     "index": 2,
+     "label": "Aerial view",
+     "on": "volcano"
+    }
+   },
+   {
+    "text": "The cone rises more than one thousand eight hundred metres.",
+    "overlay": {
+     "type": "stamp",
+     "on": "one",
+     "label": "1,800 METRES"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Small cones with sizes ranging from two metres to over ten metres occur in the crater.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Eruptions in two thousand seven and two thousand eight affected the region.",
+    "overlay": {
+     "type": "stamp",
+     "on": "two",
+     "label": "11,008 AFFECTED"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The Maasai call it the Mountain of God.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Its carbonatitic magma is unusually low temperature.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "hook2": {
+   "title": "ONLY CARBONATITE",
+   "on": "only"
+  },
+  "question": [
+   "COULD YOU",
+   "STAND HERE?"
+  ],
+  "description": "This volcano erupts carbonatitic lava. Ol Doinyo Lengai, Tanzania, is the only volcano that has erupted natrocarbonatite.",
+  "hashtags": [
+   "#OlDoinyoLengai",
+   "#Tanzania",
+   "#Volcano",
+   "#Natrocarbonatite",
+   "#Geology"
+  ],
+  "hook_title": "RARE CARBONATE",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Lengai from Natron.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Lengai_from_Natron.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "Mount Lengai seen from Lake Natron, Northern Tanzania",
+   "credit": "Clem23, CC BY-SA 3.0"
+  },
+  {
+   "name": "File:Ol Doinyo Lengai, November 2008.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Ol_Doinyo_Lengai%2C_November_2008.jpg/1920px-Ol_Doinyo_Lengai%2C_November_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Aerial view of Ol Doinyo Lengai, taken from a Cessna 206 in November 2008.",
+   "credit": "Cessna 206 from Africa, CC BY 2.0"
+  },
+  {
+   "name": "File:Aerial view of Ol Doinyo Lengai erupting in 2008.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Aerial_view_of_Ol_Doinyo_Lengai_erupting_in_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "Ol Doinyo Lengai Volcano erupting mountain in Tanzania. Spectacular view from Cessna.",
+   "credit": "Cessna 206 from Africa, CC BY 2.0",
+   "file": "photos/ol_doinyo_lengai/p2.jpg"
+  },
+  {
+   "name": "File:Ol Doinyo Lengai After Explosive Eruptions.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ol_Doinyo_Lengai_After_Explosive_Eruptions.jpg/1920px-Ol_Doinyo_Lengai_After_Explosive_Eruptions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "After explosive eruptions, ash covers the surrounding landscape. The explosive eruptions built a cone over 100 meters high that enclosed a steep-walled crater. ",
+   "credit": "Robert Simmon"
+  },
+  {
+   "name": "File:Plume from Ol Doinyo Lengai.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Plume_from_Ol_Doinyo_Lengai.jpg/1920px-Plume_from_Ol_Doinyo_Lengai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Image of the volcano sending a plume of ash and steam southward. The volcanic plume appears pale blue-grey, distinct near the summit, and growing more diffuse t",
+   "credit": "Jesse Allen"
+  },
+  {
+   "name": "File:Ol Doinyo Lengai (Jan 2011).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ol_Doinyo_Lengai_%28Jan_2011%29.jpg/1920px-Ol_Doinyo_Lengai_%28Jan_2011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Crater of Ol Doinyo Lengai in January 2011. Lake Natron in the background.",
+   "credit": "Albert Backer, CC BY-SA 3.0"
+  }
+ ],
+ "lat": -2.7605,
+ "lon": 35.9146,
+ "shape": null,
+ "scale": null,
+ "next": null,
+ "v2": true
+}

@@ -1,0 +1,154 @@
+{
+ "title": "Ol Doinyo Lengai",
+ "coords": "2.7605 S, 35.9146 E",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "music": "cine_616.mp3",
+ "start": {
+  "lat": -2.7605,
+  "lon": 35.9146
+ },
+ "source": "https://en.wikipedia.org/wiki/Ol_Doinyo_Lengai",
+ "feature_km": 1.8,
+ "hook": "RARE CARBONATE",
+ "series_no": 49,
+ "v2": true,
+ "outro": "loop",
+ "outro_text": [
+  "COULD YOU",
+  "STAND HERE?"
+ ],
+ "tail": 1.4,
+ "fly0": 1.3,
+ "description": "This volcano erupts carbonatitic lava. Ol Doinyo Lengai, Tanzania, is the only volcano that has erupted natrocarbonatite. Could you stand here? Imagery: Esri, Maxar, Earthstar Geographics. Photo: Cessna 206 from Africa (CC BY 2.0), Wikimedia Commons. Source: Wikipedia.",
+ "hashtags": [
+  "#oldoinyolengai",
+  "#tanzania",
+  "#volcano",
+  "#natrocarbonatite",
+  "#geology",
+  "#satellite",
+  "#earthfromspace"
+ ],
+ "beats": [
+  {
+   "text": "This volcano erupts carbonatitic lava.",
+   "cam": {
+    "lat": -2.7605,
+    "lon": 35.9146,
+    "z": 15.2
+   },
+   "rings": {
+    "lat": -2.7605,
+    "lon": 35.9146,
+    "km": [
+     1.08
+    ],
+    "on": "volcano"
+   }
+  },
+  {
+   "text": "It is the only volcano on Earth that has erupted natrocarbonatite.",
+   "cam": {
+    "lat": -2.7605,
+    "lon": 35.91395,
+    "z": 16.0
+   },
+   "fx": [
+    {
+     "kind": "ash_cloud",
+     "on": "erupted"
+    }
+   ],
+   "react": {
+    "expr": "surprised",
+    "on": "only",
+    "dur": 1.3
+   },
+   "photo": {
+    "file": "photos/ol_doinyo_lengai/p2.jpg",
+    "label": "AERIAL VIEW",
+    "credit": "Cessna 206 from Africa, CC BY 2.0",
+    "on": "volcano",
+    "dur": 2.4
+   }
+  },
+  {
+   "text": "The cone rises more than one thousand eight hundred metres.",
+   "cam": {
+    "lat": -2.76281,
+    "lon": 35.9146,
+    "z": 16.2
+   },
+   "stamp": {
+    "label": "1,800 METRES",
+    "on": "one"
+   }
+  },
+  {
+   "text": "Small cones with sizes ranging from two metres to over ten metres occur in the crater.",
+   "cam": {
+    "lat": -2.75843,
+    "lon": 35.9146,
+    "z": 17.0
+   },
+   "fx": [
+    {
+     "kind": "scan",
+     "on": null,
+     "fallback": true
+    }
+   ]
+  },
+  {
+   "text": "Eruptions in two thousand seven and two thousand eight affected the region.",
+   "cam": {
+    "lat": -2.75789,
+    "lon": 35.91722,
+    "z": 17.4
+   },
+   "stamp": {
+    "label": "11,008 AFFECTED",
+    "on": "two"
+   }
+  },
+  {
+   "text": "The Maasai call it the Mountain of God.",
+   "cam": {
+    "lat": -2.75821,
+    "lon": 35.91231,
+    "z": 16.6
+   },
+   "fx": [
+    {
+     "kind": "speech",
+     "on": "call"
+    }
+   ]
+  },
+  {
+   "text": "Its carbonatitic magma is unusually low temperature.",
+   "cam": {
+    "lat": -2.7605,
+    "lon": 35.9146,
+    "z": 15.6
+   },
+   "moves": [
+    {
+     "lat": -2.7605,
+     "lon": 35.9146,
+     "z": 14.6,
+     "on": "temperature",
+     "dur": 1.5
+    }
+   ]
+  }
+ ],
+ "shape": null,
+ "open": "auto",
+ "hook2": {
+  "label": "ONLY CARBONATITE",
+  "beat": 1,
+  "on": "only"
+ }
+}

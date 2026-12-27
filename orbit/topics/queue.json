@@ -727,10 +727,12 @@
  {
   "slug": "ol_doinyo_lengai",
   "title": "Ol Doinyo Lengai",
-  "lat": -2.764,
-  "lon": 35.914,
-  "status": "todo",
-  "fails": 1
+  "lat": -2.7605,
+  "lon": 35.9146,
+  "status": "done",
+  "fails": 1,
+  "located": true,
+  "no": 49
  },
  {
   "slug": "erta_ale",
