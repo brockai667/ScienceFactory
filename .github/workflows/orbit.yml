@@ -2,7 +2,7 @@ name: Curio ORBIT (denne - scenar z Wikipedie, render, publikovanie)
 
 on:
   schedule:
-    - cron: "20 1 * * *"   # ~2:20 Bratislava (rezerva na meskanie cronu), video je v TikTok appke pred 10:00; Buffer YT+IG o 10:00
+    - cron: "20 9 * * *"   # DEN DOPREDU (user 27. 12.): 10:20 Bratislava + meskanie cronu (do 6 h) -> diel na ZAJTRA 10:00 je v TikTok feede davno pred nocnym nahravanim o 4:00
   workflow_dispatch:
     inputs:
       topic:
@@ -27,6 +27,10 @@ on:
         default: false
       unpublish:
         description: "Stiahnut naplanovane diely na prerobenie (slugy oddelene medzerou), nic nepisat ani nerenderovat"
+        type: string
+        default: ""
+      slot:
+        description: "Hodina zverejnenia (Bratislava), napr. 18 = este dnes o 18:00; prazdne = 10"
         type: string
         default: ""
       retry:
@@ -137,6 +141,7 @@ jobs:
         env:
           BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ORBIT_SLOT_HOUR: ${{ github.event.inputs.slot }}
         run: python orbit/publish.py "${{ steps.write.outputs.slug }}"
 
       - name: Upload video + scenar
