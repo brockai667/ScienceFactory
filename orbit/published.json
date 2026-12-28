@@ -526,5 +526,15 @@
   "due": "2026-12-28T09:00:00.000Z",
   "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_ol_doinyo_lengai.mp4",
   "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_ol_doinyo_lengai_tiktok.mp4"
+ },
+ "erta_ale": {
+  "no": 50,
+  "services": [
+   "tiktok",
+   "instagram"
+  ],
+  "due": "2026-12-29T09:00:00.000Z",
+  "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_erta_ale.mp4",
+  "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_erta_ale_tiktok.mp4"
  }
 }

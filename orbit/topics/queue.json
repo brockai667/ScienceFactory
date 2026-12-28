@@ -737,9 +737,11 @@
  {
   "slug": "erta_ale",
   "title": "Erta Ale",
-  "lat": 13.60638889,
-  "lon": 40.66138889,
-  "status": "todo"
+  "lat": 13.6067,
+  "lon": 40.6615,
+  "status": "done",
+  "located": true,
+  "no": 50
  },
  {
   "slug": "mount_nyiragongo",

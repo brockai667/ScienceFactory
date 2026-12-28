@@ -1,0 +1,152 @@
+{
+ "draft": {
+  "title": "Erta Ale – Ethiopia’s Burning Giant",
+  "feature_km": 0.6,
+  "hooks": [
+   {
+    "text": "This volcano has burned continuously since at least nineteen hundred six.",
+    "title": "CONTINUOUS LAVA"
+   },
+   {
+    "text": "This volcano has burned continuously since at least nineteen hundred six.",
+    "title": "CONTINUOUS LAVA"
+   },
+   {
+    "text": "This volcano has burned continuously since at least nineteen hundred six.",
+    "title": "CONTINUOUS LAVA"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This volcano has burned continuously since at least nineteen hundred six.",
+    "overlay": {
+     "type": "rings",
+     "on": "volcano"
+    },
+    "react": {
+     "expr": "surprised",
+     "on": "continuously"
+    },
+    "photo": null
+   },
+   {
+    "text": "The lava lake has existed since at least nineteen hundred six.",
+    "overlay": null,
+    "react": null,
+    "photo": {
+     "index": 0,
+     "label": "LAVA LAKE 2001",
+     "on": "lava"
+    }
+   },
+   {
+    "text": "The summit rises six hundred thirteen metres above the desert floor.",
+    "overlay": {
+     "type": "stamp",
+     "on": "six",
+     "label": "613 METRES"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Erta Ale sits on a triple junction where three tectonic plates split apart.",
+    "overlay": {
+     "type": "highlight",
+     "on": "triple"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "A major eruption in two thousand five killed two hundred fifty livestock.",
+    "overlay": {
+     "type": "stamp",
+     "on": "two",
+     "label": "2005 ERUPTION"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It is the most regularly visited volcano in the Danakil Depression despite deadly raids.",
+    "overlay": {
+     "type": "stamp",
+     "on": "most",
+     "label": "MOST VISITED"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It lies in the Danakil Depression, an area below sea level.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "hook2": {
+   "title": "LONGEST LAVA LAKE",
+   "on": "lava"
+  },
+  "question": [
+   "WOULD YOU",
+   "STAND HERE?"
+  ],
+  "description": "This volcano has burned continuously since at least nineteen hundred six. Erta Ale, Ethiopia's active shield volcano, sits in the Danakil Desert.",
+  "hashtags": [
+   "#ErtaAle",
+   "#Ethiopia",
+   "#Volcano",
+   "#LavaLake",
+   "#Geology"
+  ],
+  "hook_title": "CONTINUOUS LAVA",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Erta-ale lac-de-lave 2001.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Erta-ale_lac-de-lave_2001.jpg/1920px-Erta-ale_lac-de-lave_2001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Lava lake in Erta Ale volcano in Ethiopia in 2001",
+   "credit": "Hervé Sthioul, CC BY 2.5",
+   "file": "photos/erta_ale/p0.jpg"
+  },
+  {
+   "name": "File:Erta Ale.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Erta_Ale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "Erta Ale is an active shield volcano located in the Afar Region of northeastern Ethiopia, within the Danakil Desert. It is the most active volcano in Ethiopia.",
+   "credit": "filippo_jean, CC BY-SA 2.0"
+  },
+  {
+   "name": "File:Panorámica del volcán Erta Ale 03.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Panor%C3%A1mica_del_volc%C3%A1n_Erta_Ale_03.jpg/1920px-Panor%C3%A1mica_del_volc%C3%A1n_Erta_Ale_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "panorámica del lago del lava del volcán Erta Ale tomada en noviembre de 2012",
+   "credit": "Enrique Pidal, CC BY-SA 4.0"
+  },
+  {
+   "name": "File:Panorámica del volcán Erta Ale 01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Panor%C3%A1mica_del_volc%C3%A1n_Erta_Ale_01.jpg/1920px-Panor%C3%A1mica_del_volc%C3%A1n_Erta_Ale_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "panorámica del lago del lava del volcán Erta Ale tomada en noviembre de 2012",
+   "credit": "Enrique Pidal, CC BY-SA 4.0"
+  },
+  {
+   "name": "File:Panorámica del volcán Erta Ale 02.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Panor%C3%A1mica_del_volc%C3%A1n_Erta_Ale_02.jpg/1920px-Panor%C3%A1mica_del_volc%C3%A1n_Erta_Ale_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "panorámica del lago del lava del volcán Erta Ale tomada en noviembre de 2012",
+   "credit": "Enrique Pidal, CC BY-SA 4.0"
+  },
+  {
+   "name": "File:Erta Ale - panoramio.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Erta_Ale_-_panoramio.jpg/1920px-Erta_Ale_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Erta Ale",
+   "credit": "Jan Markiewicz, CC BY-SA 3.0"
+  }
+ ],
+ "lat": 13.6067,
+ "lon": 40.6615,
+ "shape": null,
+ "scale": null,
+ "next": null,
+ "v2": true
+}

@@ -1,0 +1,150 @@
+{
+ "title": "Erta Ale",
+ "coords": "13.6067 N, 40.6615 E",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "music": "cine_616.mp3",
+ "start": {
+  "lat": 13.6067,
+  "lon": 40.6615
+ },
+ "source": "https://en.wikipedia.org/wiki/Erta_Ale",
+ "feature_km": 0.6,
+ "hook": "CONTINUOUS LAVA",
+ "series_no": 50,
+ "v2": true,
+ "outro": "loop",
+ "tail": 1.4,
+ "fly0": 1.3,
+ "description": "This volcano has burned continuously since at least nineteen hundred six. Erta Ale, Ethiopia's active shield volcano, sits in the Danakil Desert. Imagery: Esri, Maxar, Earthstar Geographics. Photo: Hervé Sthioul (CC BY 2.5), Wikimedia Commons. Source: Wikipedia.",
+ "hashtags": [
+  "#ertaale",
+  "#ethiopia",
+  "#volcano",
+  "#lavalake",
+  "#geology",
+  "#satellite",
+  "#earthfromspace"
+ ],
+ "beats": [
+  {
+   "text": "This volcano has burned continuously since at least nineteen hundred six.",
+   "cam": {
+    "lat": 13.6067,
+    "lon": 40.6615,
+    "z": 16.74
+   },
+   "rings": {
+    "lat": 13.6067,
+    "lon": 40.6615,
+    "km": [
+     0.36
+    ],
+    "on": "volcano"
+   },
+   "react": {
+    "expr": "surprised",
+    "on": "continuously",
+    "dur": 1.3
+   }
+  },
+  {
+   "text": "The lava lake has existed since at least nineteen hundred six.",
+   "cam": {
+    "lat": 13.6067,
+    "lon": 40.66128,
+    "z": 17.54
+   },
+   "fx": [
+    {
+     "kind": "lava_glow",
+     "on": "lava"
+    }
+   ],
+   "photo": {
+    "file": "photos/erta_ale/p0.jpg",
+    "label": "LAVA LAKE 2001",
+    "credit": "Hervé Sthioul, CC BY 2.5",
+    "on": "lava",
+    "dur": 2.4
+   }
+  },
+  {
+   "text": "The summit rises six hundred thirteen metres above the desert floor.",
+   "cam": {
+    "lat": 13.60592,
+    "lon": 40.66231,
+    "z": 17.74
+   },
+   "stamp": {
+    "label": "613 METRES",
+    "on": "six"
+   }
+  },
+  {
+   "text": "Erta Ale sits on a triple junction where three tectonic plates split apart.",
+   "cam": {
+    "lat": 13.60659,
+    "lon": 40.66138,
+    "z": 17.14
+   },
+   "highlight": {
+    "on": "triple"
+   },
+   "fx": [
+    {
+     "kind": "cracks",
+     "on": "split"
+    }
+   ]
+  },
+  {
+   "text": "A major eruption in two thousand five killed two hundred fifty livestock.",
+   "cam": {
+    "lat": 13.60753,
+    "lon": 40.66065,
+    "z": 18.54
+   },
+   "stamp": {
+    "label": "2005 ERUPTION",
+    "on": "two"
+   }
+  },
+  {
+   "text": "It is the most regularly visited volcano in the Danakil Depression despite deadly raids.",
+   "cam": {
+    "lat": 13.60547,
+    "lon": 40.6615,
+    "z": 18.94
+   },
+   "stamp": {
+    "label": "MOST VISITED",
+    "on": "most"
+   }
+  },
+  {
+   "text": "It lies in the Danakil Depression, an area below sea level.",
+   "cam": {
+    "lat": 13.6067,
+    "lon": 40.6615,
+    "z": 17.14
+   },
+   "moves": [
+    {
+     "lat": 13.6067,
+     "lon": 40.6615,
+     "z": 16.14,
+     "on": "Depression",
+     "dur": 1.5
+    }
+   ]
+  }
+ ],
+ "shape": null,
+ "open": "auto",
+ "hook2": {
+  "label": "LONGEST LAVA LAKE",
+  "beat": 1,
+  "on": "lava"
+ }
+}
