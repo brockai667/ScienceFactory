@@ -299,25 +299,27 @@ MULT = {"hundred": 100, "thousand": 1000, "million": 10 ** 6, "billion": 10 ** 9
 
 
 def digits(label):
-    """'ONE HUNDRED THIRTY EIGHT KM3' -> '138 KM3' (stitok je kratky, slova by sa zrezali)."""
-    out, tot, cur, num = [], 0, 0, False
+    """'ONE HUNDRED THIRTY EIGHT KM3' -> '138 KM3' (stitok je kratky, slova by sa zrezali). "and" patri do cisla len za
+    hundred/thousand/...: 'two thousand seven and two thousand eight' su DVE cisla (#049 ukazal 11,008)."""
+    out, tot, cur, num, last = [], 0, 0, False, ""
     for w in re.split(r"[\s-]+", label.strip()) + [""]:
         lw = w.lower()
-        if lw in UNITS or lw in MULT or (num and lw == "and"):
-            num = True
+        more = lw in UNITS or lw in MULT or (lw == "and" and last in MULT)
+        if num and (not more or (lw in UNITS and 0 < UNITS.get(last, 0) < 10)):      # "twenty six two missiles" = 26 a 2
+            n = tot + cur
+            out.append(f"{n // 10 ** 9} BILLION" if n >= 10 ** 9 and n % 10 ** 9 == 0 else
+                       f"{n // 10 ** 6} MILLION" if n >= 10 ** 6 and n % 10 ** 6 == 0 else f"{n:,}")
+            tot, cur, num = 0, 0, False
+        if more and (num or lw != "and"):
+            num, last = True, lw
             if lw in UNITS:
                 cur += UNITS[lw]
             elif lw == "hundred":
                 cur = (cur or 1) * 100
             elif lw in MULT:
                 tot, cur = tot + (cur or 1) * MULT[lw], 0
-            continue
-        if num:
-            n = tot + cur
-            out.append(f"{n // 10 ** 9} BILLION" if n >= 10 ** 9 and n % 10 ** 9 == 0 else
-                       f"{n // 10 ** 6} MILLION" if n >= 10 ** 6 and n % 10 ** 6 == 0 else f"{n:,}")
-            tot, cur, num = 0, 0, False
-        if w:
+        elif w:
+            last = ""
             out.append(w)
     return " ".join(out)
 
@@ -677,16 +679,35 @@ _ONE = "one|two|three|four|five|six|seven|eight|nine"
 _TEEN = "ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen"
 _TENS = "twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety"
 YEARW_RX = re.compile(rf"\b({_TEEN}|twenty)[ -](?:oh[ -]({_ONE})|({_TENS})(?:[ -]({_ONE}))?|({_TEEN}))\b", re.I)
-NUM_RX = r"\d[\d,]*(?: (?:MILLION|BILLION))?"
+NUM_RX = r"\d+(?:,\d{3})*(?:\.\d+|S\b)?(?: (?:MILLION|BILLION))?"
 _NW = f"{_ONE}|{_TEEN}|{_TENS}|zero|hundred|thousand|million|billion"
-NUMRUN_RX = re.compile(rf"\b(?:{_NW})(?:[ -](?:and[ -])?(?:{_NW}))*\b", re.I)
+_BIG = "hundred|thousand|million|billion"
+_AND = rf"(?:(?<=hundred)|(?<=thousand)|(?<=million)|(?<=billion))[ -]and(?![ -](?:{_NW})[ -](?:thousand|million|billion)\b)"
+_TENS1 = "".join(f"(?<!{x})" for x in _ONE.split("|"))                      # za jednotkou uz len hundred/thousand/...
+NUMRUN_RX = re.compile(rf"(?:(?<!\d[ -])|(?!{_BIG}))\b(?:{_NW})(?:{_TENS1}[ -](?:{_NW})|[ -](?:{_BIG})|{_AND}[ -](?:{_NW}))*\b", re.I)
+POINT_RX = re.compile(rf"\b((?:{_NW})(?:[ -](?:{_NW}))*)[ -]point((?:[ -](?:{_ONE}|zero))+)\b", re.I)          # "one point seven" -> 1.7
+DECADES = dict(zip("hundreds twenties thirties forties fifties sixties seventies eighties nineties".split(), [0, *range(20, 100, 10)]))
+DECADE_RX = re.compile(rf"\b({_TEEN}|twenty)[ -]({'|'.join(DECADES)})\b", re.I)                               # "nineteen sixties" -> 1960s
+YEARPRE_RX = re.compile(r"\b(?:in|since|by|until|till|from|to|and|between|after|before|during|around|late|early|january|february|"
+                        r"march|april|may|june|july|august|september|october|november|december)[ -]$", re.I)
+UNITW_RX = re.compile(r"[ -]+(?:square|cubic|percent|degrees|years?|people|residents|inhabitants|visitors|met(?:re|er)s?|"
+                      r"kilomet(?:re|er)s?|km|miles?|feet|foot|yards?|hectares?|acres?|tonnes?|tons?|times)\b", re.I)
+
+
+def is_year(t, m):
+    """'in two thousand seven' alebo 'in eighteen hundred and forty-nine' = rok (bez ciarky), '... metres' = pocet"""
+    return bool(re.match(rf"(?:two thousand[ -](?:and[ -])?(?!(?:{_NW})[ -](?:{_BIG}))(?:{_NW})|(?:{_TEEN})[ -]hundred)\b", m.group(0), re.I)
+                and YEARPRE_RX.search(t[:m.start()]) and not UNITW_RX.match(t, m.end()))
 
 
 def num_label(t):
     """slova -> cislice: 'nineteen sixty-six' -> 1966, 'one thousand nine hundred acres' -> '1,900 acres', 'FOUR KM' -> '4 KM'"""
     u = lambda w: UNITS[w.lower()] if w else 0
+    t = DECADE_RX.sub(lambda m: f"{u(m.group(1)) * 100 + DECADES[m.group(2).lower()]}s", t)
     t = YEARW_RX.sub(lambda m: str(u(m.group(1)) * 100 + u(m.group(2)) + u(m.group(3)) + u(m.group(4)) + u(m.group(5))), t)
-    return NUMRUN_RX.sub(lambda m: m.group(0) if m.group(0).lower() == "one" else digits(m.group(0)), t)   # "ONE FAMILY" ostava
+    t = POINT_RX.sub(lambda m: digits(m.group(1)) + "." + "".join(str(u(x)) for x in re.findall(r"[a-z]+", m.group(2), re.I)), t)
+    return NUMRUN_RX.sub(lambda m: m.group(0) if m.group(0).lower() == "one" else                        # "ONE FAMILY" ostava
+                         digits(m.group(0)).replace(",", "") if is_year(t, m) else digits(m.group(0)), t)
 
 
 NOUNIT_RX = re.compile(rf"\b(?:{_NW})\s+(?:wide|long|deep|high|tall|across|thick)\b", re.I)    # "one hundred twenty nine wide"
@@ -701,7 +722,8 @@ def auto_stamp(text):
     'forty percent salt' -> '40% SALT'. Roky a cislo bez podstatneho mena sa neberu. None = v beate nic vhodne."""
     for m in NUMRUN_RX.finditer(text):
         w = m.group(0)
-        if w.lower() == "one" or YEARW_RX.match(text, m.start()):
+        if (w.lower() == "one" and not re.match(r"[ -]point\b", text[m.end():], re.I)) or YEARW_RX.match(text, m.start()) \
+                or DECADE_RX.match(text, m.start()) or is_year(text, m) or re.search(r"\bpoint[ -]$", text[:m.start()], re.I):
             continue
         num, end = digits(w), m.end()
         d = re.match(rf"[ -]point((?:[ -](?:{_ONE}|zero))+)", text[end:], re.I)
@@ -731,6 +753,9 @@ def stamp_fix(label, text):
     lab, bt = num_label(label).upper(), num_label(text)
     ln, bn = re.findall(NUM_RX, lab), re.findall(NUM_RX, bt.upper())
     bare = lambda x: x.replace(",", "")
+    for x in ln:                                             # "2,018 COLLAPSE" k "in december two thousand eighteen" -> 2018
+        if "," in x and bare(x) in bn:
+            lab = lab.replace(x, bare(x), 1)
     if not ln or not bn or (all(bare(x) in map(bare, bn) for x in ln) and re.search(r"[A-Z]{2}", re.sub(NUM_RX, "", lab))):
         return lab
     bt = bt.upper()
@@ -741,6 +766,17 @@ def stamp_fix(label, text):
             break
         out.append(w)
     return " ".join(out[:3]).upper()
+
+
+def is_length(label, text):
+    """pravitko smie merat len dlzku: rozhoduje jednotka, ktoru hlas povie za tym cislom ("110" + "110 metres" ano,
+    "135 KM" + "135 square kilometres" nie), inak jednotka v stitku"""
+    unit, lab = r"(?:km|m|mi|ft|kilomet\w+|met\w+|miles?|feet|foot|yards?)\b", num_label(label)
+    n = re.search(r"\d[\d,]*(?:\.\d+)?", lab)
+    said = n and re.search(rf"(?<![\d,.]){re.escape(n.group(0))}\s+(\w+)", num_label(text))
+    if said and re.match(rf"square|cubic|{unit}", said.group(1), re.I):
+        return bool(re.match(unit, said.group(1), re.I))
+    return bool(n and re.search(rf"\d\s*{unit}", lab, re.I))
 
 
 def repair_v2(s):
@@ -759,6 +795,8 @@ def repair_v2(s):
             b["overlay"]["type"] = "stamp"
         if (b.get("overlay") or {}).get("type") == "stamp" and b["overlay"].get("label"):
             b["overlay"]["label"] = stamp_fix(str(b["overlay"]["label"]), b.get("text", ""))
+        if (b.get("overlay") or {}).get("type") == "ruler" and not is_length(str(b["overlay"].get("label", "")), b.get("text", "")):
+            b["overlay"] = auto_stamp(b.get("text", ""))     # 135 km2 ako pravitko "135 KM" (#041), pocet obyvatelov (#042)
     for e in v_labels(bs, v2=True):
         m = re.match(r"beat (\d+) ", e)
         if m:
@@ -1347,6 +1385,15 @@ def v2_credit(c):
     return f"{m.group(1)} ({m.group(2)})" if m else c
 
 
+def own_hook(s):
+    """popis zacina hakom; ked vyhral iny kandidat, prvu vetu zamietnuteho nahradi skutocny 1. zaber (#047: '1400 million years')"""
+    desc, b0 = s.get("description", "").strip(), s["beats"][0]["text"]
+    k = lambda t: re.sub(r"[^a-z0-9]", "", str(t).lower())
+    first, _, rest = desc.partition(". ")
+    lost = {k(h.get("text")) for h in s.get("hooks") or [] if isinstance(h, dict)} - {k(b0), ""}
+    return f"{b0} {rest}".strip() if k(first) in lost else desc
+
+
 def build_v2(fact, s, photos, shape=None, no=None):
     lat, lon = fact["lat"], fact["lon"]
     km = float(s["feature_km"])
@@ -1377,7 +1424,7 @@ def build_v2(fact, s, photos, shape=None, no=None):
     cr = list(dict.fromkeys(v2_credit(p["credit"]) for p in used))
     q = [str(x).strip().upper() for x in s.get("question") or []][:2]
     ask = bool(no) and no % 2 == 1 and len(q) == 2           # A/B test: otazka na konci len pri neparnych dieloch
-    desc = s.get("description", "").strip()
+    desc = own_hook(s)
     desc = (desc + (" " + proper(q[0].capitalize() + " " + q[1].lower(), fact["title"] + " " + fact.get("extract", "")) if ask else "") + " Imagery: Esri, Maxar, Earthstar Geographics."
             + (f" Photo{'s' if len(cr) > 1 else ''}: {', '.join(cr)}, Wikimedia Commons." if cr else "") + " Source: Wikipedia.")
     tags = []

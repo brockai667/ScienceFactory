@@ -368,6 +368,36 @@ def _():
     assert e2 and not W.SOFT.search(e2[0]), e2
 
 
+@test("9 cisla na obrazovke = cisla hlasu (#026, #036, #041, #042, #045, #047, #049), popis nezacina zamietnutym hakom")
+def _():
+    lab = lambda t: (W.auto_stamp(t) or {}).get("label")
+    two = "Eruptions in two thousand seven and two thousand eight affected the region."
+    assert W.num_label(two) == "Eruptions in 2007 and 2008 affected the region." and lab(two) is None, (W.num_label(two), lab(two))
+    assert W.stamp_fix("2007-2008 ERUPTIONS", two) == "2007-2008 ERUPTIONS"
+    assert W.num_label("1.7 BILLION YEARS") == "1.7 BILLION YEARS" and W.num_label("460 MILLION YEARS") == "460 MILLION YEARS"
+    assert W.num_label("NINETEEN SIXTIES") == "1960s" and lab("The idea emerged in the nineteen sixties.") is None
+    assert W.num_label("In March two thousand twenty six two missiles missed.") == "In March 2026 2 missiles missed."
+    assert W.num_label("Established in eighteen hundred and forty-nine.") == "Established in 1849."
+    assert W.num_label("It rises two thousand and ten metres, one hundred and five wide.") == "It rises 2,010 metres, 105 wide."
+    ring = "The land ring around the lagoon is one point seven square kilometres."
+    assert lab(ring) == W.stamp_fix("7 SQUARE KILOMETRES", ring) == "1.7 SQUARE KILOMETRES"
+    assert W.stamp_fix("1927 EMERGED", "Anak Krakatoa emerged in nineteen twenty seven, growing yearly.") == "1927 EMERGED"
+    for label, text, want in (("135 KM", "The island covers one hundred thirty five square kilometres.", "135 SQUARE KILOMETRES"),
+                              ("2,243", "The city had a population of two thousand two hundred forty-three in two thousand twenty.", None),
+                              ("110", "The figure stretches one hundred ten metres, carved into chalk.", "110"),
+                              ("15 KM", "Its northern basin is fifteen kilometres wide at its widest point.", "15 KM"),
+                              ("9.4 KM", "Its base circles nine point four kilometers around.", "9.4 KM")):
+        x = {"v2": True, "beats": [{"text": "This island is quiet."}, {"text": "It lies far away."},
+                                   {"text": text, "overlay": {"type": "ruler", "on": text.split()[1], "label": label}}]}
+        W.repair_v2(x)
+        o = x["beats"][2]["overlay"]
+        assert (o or {}).get("label") == want and (o is None or (o["type"] == "ruler") == (want == label) or o["type"] == "highlight"), (label, o)
+    s = {"description": "This crater formed fourteen hundred million years ago. It lies in Australia.", "beats": [{"text": "This uplift is high."}],
+         "hooks": [{"text": "This crater formed fourteen hundred million years ago."}, {"text": "This uplift is high."}]}
+    assert W.own_hook(s) == "This uplift is high. It lies in Australia."
+    assert W.own_hook(dict(s, description="Krakatoa blew up. It lies in Indonesia.")) == "Krakatoa blew up. It lies in Indonesia."
+
+
 for name, st, msg in results:
     print(f"{st}  {name}" + (f"\n      {msg}" if msg else ""))
 sys.exit(1 if any(st != "PASS" for _, st, _ in results) else 0)

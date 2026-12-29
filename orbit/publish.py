@@ -3,23 +3,31 @@ python orbit/publish.py <slug> [--dry-run]     opakovane spustenie doplni len ch
 python orbit/publish.py --retry               doplni Buffer pri starsich dieloch (napr. po vymene tokenu)
 python orbit/publish.py --check-stop           exit 1, ak uz vyslo STOP_AFTER videi (fabrika caka na verdikt)
 python orbit/publish.py --retime              po zmene SLOT_HOUR presunie naplanovane Buffer posty + TikTok feed
-Stav: orbit/published.json {slug: {no, due, video, services}}."""
+Ked su nastavene YOUTUBE_*, na YouTube sa nahrava priamo (orbit/yt_direct.py); Buffer len ked to YouTube jasne odmietne.
+Stav: orbit/published.json {slug: {no, due, video, services, yt_id?}}."""
 import datetime
 import json
 import os
 import subprocess
 import sys
+import tempfile
+
+import requests
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, ROOT)
+sys.path.insert(0, HERE)
+import yt_direct as yt   # noqa: E402
 
 PUB = os.path.join(HERE, "published.json")
 FEED = os.path.join(HERE, "tiktok.json")
 QUEUE = os.path.join(HERE, "topics", "queue.json")
 SLOT_HOUR = int(os.environ.get("ORBIT_SLOT_HOUR") or 10)        # Bratislava; 1 video denne (TikTok z appky v rovnaky cas)
-STOP_AFTER = 50                                              # #001-#010 test, #011-#020 rucna seria v2, od #021 pise fabrika sama (25. 11. 2026); po #050 stop a porovnat cisla
+STOP_AFTER = 80   # 27. 12. 2026: dalsich 30 dielov (YouTube median 1081), potom znova porovnat cisla
 TAG = "orbit"                                                # GitHub Release s videami (verejny, zadarmo)
+YT_CHANNEL = "UCmRfvAQKGLBRxpAF4A0b2Kw"                      # Curio; priame nahratie inam nejde
+YT_BACKFILL_DAYS = 7                                         # starsim dielom sa chybajuci YouTube uz nedoplna
 
 
 def load(p, default):
@@ -54,6 +62,28 @@ def texts(spec):
     head = "" if spec.get("v2") else f"{spec['beats'][0]['text']}\n\n"   # v2: popis uz zacina hakom
     caption = f"{head}{spec['description']}\n\n{tags}"
     return title, caption
+
+
+def only_youtube(e):
+    """hotovemu dielu chyba uz len YouTube a da sa nahrat priamo: termin, Instagram ani TikTok feed sa nemenia"""
+    return bool(yt.zapnute() and e.get("video") and e.get("due")) and {"tiktok", "youtube", "instagram"} - set(e["services"]) == {"youtube"}
+
+
+def youtube_direct(e, mp4, title, caption):
+    """nahra diel rovno na YouTube (bez Buffera) a vrati ID videa; ked mp4 nie je po ruke (starsi diel), stiahne ho z Release"""
+    import push_to_buffer as pb
+    due = datetime.datetime.fromisoformat(e["due"].replace("Z", "+00:00"))
+    with tempfile.TemporaryDirectory() as tmp:
+        if not os.path.exists(mp4):
+            mp4 = os.path.join(tmp, "video.mp4")
+            try:
+                r = requests.get(e["video"], timeout=600)
+                r.raise_for_status()
+            except requests.RequestException as ex:
+                raise yt.Odmietnute(f"video sa neda stiahnut: {str(ex)[:150]}")
+            with open(mp4, "wb") as f:
+                f.write(r.content)
+        return yt.nahraj(mp4, title, caption, due, YT_CHANNEL, pb.YT_CATEGORY)
 
 
 def main():
@@ -102,7 +132,7 @@ def retime(pub):
         t = old.replace(hour=SLOT_HOUR, minute=0)
         e["due"] = (t.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
                     if t >= now + datetime.timedelta(minutes=30) else next_due({k: v for k, v in pub.items() if k != slug}))
-        e["services"] = [s for s in e["services"] if s == "tiktok"]
+        e["services"] = [s for s in e["services"] if s == "tiktok" or (s == "youtube" and e.get("yt_id"))]
         save(PUB, pub)
         bad += publish(slug, pub, False)
     return 1 if bad else 0
@@ -125,6 +155,8 @@ def unpublish(pub, slugs):
         if not e:
             print(f"  {slug}: nie je v published.json"); continue
         due = datetime.datetime.fromisoformat(e["due"].replace("Z", "+00:00"))
+        if e.get("yt_id"):
+            print(f"  {slug}: POZOR, video {e['yt_id']} je nahrate priamo na YouTube, treba ho zmazat rucne v YouTube Studiu")
         if due < now + datetime.timedelta(minutes=10):
             print(f"  {slug}: uz vysiel / vychadza, nestahujem"); bad += 1; continue
         for p in posts:
@@ -147,7 +179,12 @@ def publish(slug, pub, dry):
     title, caption = texts(spec)
     e = pub.setdefault(slug, {"no": spec.get("series_no"), "services": []})
     now = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=30)
-    if not e.get("due") or (len(e["services"]) < 3 and datetime.datetime.fromisoformat(e["due"].replace("Z", "+00:00")) < now):
+    only = only_youtube(e)
+    if only:
+        if datetime.datetime.fromisoformat(e["due"].replace("Z", "+00:00")) < now - datetime.timedelta(days=YT_BACKFILL_DAYS):
+            print(f"{slug}: chyba YouTube, ale termin je starsi ako {YT_BACKFILL_DAYS} dni, nedoplnam")
+            return 0
+    elif not e.get("due") or (len(e["services"]) < 3 and datetime.datetime.fromisoformat(e["due"].replace("Z", "+00:00")) < now):
         e["due"] = next_due({k: v for k, v in pub.items() if k != slug})     # zmeskany termin -> dalsi volny den
     print(f"{slug}: {title} | {e['due']}")
     if dry:
@@ -160,10 +197,11 @@ def publish(slug, pub, dry):
         e["tiktok"] = pb.upload_github_release(cfg, tt, tag=TAG)
         pb.upload_github_release(cfg, cover, tag=TAG, ctype="image/jpeg")
         save(PUB, pub)
-    feed = load(FEED, {"episodes": {}})                       # TikTok: appka si video stiahne a nahra
-    feed["episodes"][str(e["no"])] = {"id": slug, "title": f"ORBIT #{e['no']:03d}: {spec['title']}",
-                                     "text": caption, "video": e["tiktok"], "due": e["due"]}
-    save(FEED, feed)
+    if not only:
+        feed = load(FEED, {"episodes": {}})                   # TikTok: appka si video stiahne a nahra
+        feed["episodes"][str(e["no"])] = {"id": slug, "title": f"ORBIT #{e['no']:03d}: {spec['title']}",
+                                         "text": caption, "video": e["tiktok"], "due": e["due"]}
+        save(FEED, feed)
     if "tiktok" not in e["services"]:
         e["services"].append("tiktok")
     fails = []
@@ -172,14 +210,29 @@ def publish(slug, pub, dry):
         svc = c["service"].lower()
         if svc in e["services"]:
             continue
+        why = ""
+        if svc == "youtube" and yt.zapnute():                 # najprv priamo: Buffer YouTube od 29. 12. 2026 odmieta, alebo prijme a nevyda
+            try:
+                e["yt_id"] = youtube_direct(e, mp4, title, caption)
+                e["services"].append(svc)
+                e.pop("yt_nejasne", None)
+                print(f"  youtube priamo: OK {e['yt_id']}"); continue
+            except yt.Odmietnute as ex:
+                why = f"priamo {ex}"
+            except Exception as ex:                           # nevieme, ci video doslo: dalsi beh overi podla nazvu
+                e["yt_nejasne"] = True
+                why = f"priamo, nejasny vysledok: {str(ex)[:200]}"
+            if e.get("yt_nejasne") or datetime.datetime.fromisoformat(e["due"].replace("Z", "+00:00")) < now:
+                fails.append(f"youtube: {why}"); continue     # Buffer by video zdvojil, alebo termin uz presiel
+            why += "; Buffer "
         if not token:
-            fails.append(f"{svc}: chyba BUFFER_TOKEN"); continue
+            fails.append(f"{svc}: {why}chyba BUFFER_TOKEN"); continue
         ok, msg = pb.create_post(token, svc, c["id"], caption, e["video"], title, e["due"])
         print(f"  buffer {svc}: {'OK' if ok else msg}")
         if ok:
             e["services"].append(svc)
         else:
-            fails.append(f"{svc}: {msg}")
+            fails.append(f"{svc}: {why}{msg}")
     save(PUB, pub)
     q = load(QUEUE, [])
     for x in q:
