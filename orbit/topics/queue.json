@@ -746,9 +746,12 @@
  {
   "slug": "mount_nyiragongo",
   "title": "Mount Nyiragongo",
-  "lat": -1.52194444,
-  "lon": 29.24944444,
-  "status": "todo"
+  "lat": -1.521,
+  "lon": 29.2485,
+  "status": "done",
+  "fails": 1,
+  "located": true,
+  "no": 51
  },
  {
   "slug": "ijen",

@@ -533,8 +533,18 @@
    "tiktok",
    "instagram"
   ],
-  "due": "2026-12-29T09:00:00.000Z",
+  "due": "2026-12-30T09:00:00.000Z",
   "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_erta_ale.mp4",
   "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_erta_ale_tiktok.mp4"
+ },
+ "mount_nyiragongo": {
+  "no": 51,
+  "services": [
+   "tiktok",
+   "instagram"
+  ],
+  "due": "2026-12-31T09:00:00.000Z",
+  "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_mount_nyiragongo.mp4",
+  "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_mount_nyiragongo_tiktok.mp4"
  }
 }

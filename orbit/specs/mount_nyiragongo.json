@@ -1,0 +1,158 @@
+{
+ "title": "Mount Nyiragongo",
+ "coords": "1.5210 S, 29.2485 E",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "music": "cine_616.mp3",
+ "start": {
+  "lat": -1.521,
+  "lon": 29.2485
+ },
+ "source": "https://en.wikipedia.org/wiki/Mount_Nyiragongo",
+ "feature_km": 2.0,
+ "hook": "HIGH CRATER",
+ "series_no": 51,
+ "v2": true,
+ "outro": "loop",
+ "outro_text": [
+  "WOULD YOU",
+  "CLIMB HERE?"
+ ],
+ "tail": 1.4,
+ "fly0": 1.3,
+ "description": "This volcano holds a lava lake two kilometres wide, burning nonstop. Mount Nyiragongo in the Democratic Republic of the Congo erupts with one of the fastest lava flows on Earth. Would you climb here? Imagery: Esri, Maxar, Earthstar Geographics. Photo: Cai Tjeenk Willink (CC BY-SA 3.0), Wikimedia Commons. Source: Wikipedia.",
+ "hashtags": [
+  "#mountnyiragongo",
+  "#drc",
+  "#volcano",
+  "#lavalake",
+  "#africa",
+  "#satellite",
+  "#earthfromspace"
+ ],
+ "beats": [
+  {
+   "text": "This crater rim rises to three thousand four hundred seventy metres.",
+   "cam": {
+    "lat": -1.521,
+    "lon": 29.2485,
+    "z": 15.04
+   },
+   "rings": {
+    "lat": -1.521,
+    "lon": 29.2485,
+    "km": [
+     1.2
+    ],
+    "on": "crater"
+   }
+  },
+  {
+   "text": "It is Mount Nyiragongo, and its lake once reached six hundred metres depth.",
+   "cam": {
+    "lat": -1.52049,
+    "lon": 29.24799,
+    "z": 15.84
+   },
+   "fx": [
+    {
+     "kind": "depth",
+     "on": "it"
+    }
+   ],
+   "photo": {
+    "file": "photos/mount_nyiragongo/p0.jpg",
+    "label": "LAVA GLOW AT NIGHT",
+    "credit": "Cai Tjeenk Willink, CC BY-SA 3.0",
+    "on": "lake",
+    "dur": 2.4
+   }
+  },
+  {
+   "text": "The crater rim rises to three thousand four hundred seventy metres.",
+   "cam": {
+    "lat": -1.51831,
+    "lon": 29.2485,
+    "z": 16.44
+   },
+   "stamp": {
+    "label": "3,470 METRES",
+    "on": "three"
+   }
+  },
+  {
+   "text": "Lava once raced down slopes at one hundred kilometres per hour.",
+   "cam": {
+    "lat": -1.521,
+    "lon": 29.24796,
+    "z": 15.44
+   },
+   "highlight": {
+    "on": "Lava"
+   },
+   "fx": [
+    {
+     "kind": "clock_spin",
+     "on": "hour",
+     "label": "HOURS"
+    }
+   ],
+   "react": {
+    "expr": "surprised",
+    "on": "Lava",
+    "dur": 1.3
+   }
+  },
+  {
+   "text": "After the two thousand two eruption, the lake slowly rose.",
+   "cam": {
+    "lat": -1.521,
+    "lon": 29.25145,
+    "z": 16.04
+   },
+   "fx": [
+    {
+     "kind": "scan",
+     "on": null,
+     "fallback": true
+    }
+   ]
+  },
+  {
+   "text": "Nyiragongo and Nyamuragira cause forty percent of Africa's eruptions.",
+   "cam": {
+    "lat": -1.52332,
+    "lon": 29.2485,
+    "z": 16.84
+   },
+   "stamp": {
+    "label": "40 PERCENT",
+    "on": "Nyiragongo"
+   }
+  },
+  {
+   "text": "The nineteen seventy-seven eruption emptied the lake in under an hour.",
+   "cam": {
+    "lat": -1.521,
+    "lon": 29.2485,
+    "z": 15.44
+   },
+   "moves": [
+    {
+     "lat": -1.521,
+     "lon": 29.2485,
+     "z": 14.44,
+     "on": "hour",
+     "dur": 1.5
+    }
+   ]
+  }
+ ],
+ "shape": null,
+ "open": "auto",
+ "hook2": {
+  "label": "600 METRES DEPTH",
+  "beat": 1,
+  "on": "depth"
+ }
+}

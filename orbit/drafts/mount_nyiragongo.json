@@ -1,0 +1,145 @@
+{
+ "draft": {
+  "title": "ENDLESS LAVA",
+  "feature_km": 2,
+  "hooks": [
+   {
+    "text": "This volcano holds a lava lake two kilometres wide, burning nonstop.",
+    "title": "ENDLESS LAVA"
+   },
+   {
+    "text": "This glowing lake burns bright at night.",
+    "title": "GLORING LAKE"
+   },
+   {
+    "text": "This crater rim rises to three thousand four hundred seventy metres.",
+    "title": "HIGH CRATER"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This crater rim rises to three thousand four hundred seventy metres.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It is Mount Nyiragongo, and its lake once reached six hundred metres depth.",
+    "overlay": null,
+    "react": null,
+    "photo": {
+     "index": 0,
+     "label": "LAVA GLOW AT NIGHT",
+     "on": "lake"
+    }
+   },
+   {
+    "text": "The crater rim rises to three thousand four hundred seventy metres.",
+    "overlay": {
+     "type": "stamp",
+     "on": "three",
+     "label": "3,470 METRES"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Lava once raced down slopes at one hundred kilometres per hour.",
+    "overlay": {
+     "type": "highlight",
+     "on": "Lava"
+    },
+    "react": {
+     "expr": "surprised",
+     "on": "Lava"
+    },
+    "photo": null
+   },
+   {
+    "text": "After the two thousand two eruption, the lake slowly rose.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Nyiragongo and Nyamuragira cause forty percent of Africa's eruptions.",
+    "overlay": {
+     "type": "stamp",
+     "on": "Nyiragongo",
+     "label": "40 PERCENT"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The nineteen seventy-seven eruption emptied the lake in under an hour.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "hook2": {
+   "title": "600 METRES DEPTH",
+   "on": "depth"
+  },
+  "question": [
+   "WOULD YOU",
+   "CLIMB HERE?"
+  ],
+  "description": "This volcano holds a lava lake two kilometres wide, burning nonstop. Mount Nyiragongo in the Democratic Republic of the Congo erupts with one of the fastest lava flows on Earth.",
+  "hashtags": [
+   "#MountNyiragongo",
+   "#DRC",
+   "#Volcano",
+   "#LavaLake",
+   "#Africa"
+  ],
+  "hook_title": "HIGH CRATER",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Nyiragongo by Night.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Nyiragongo_by_Night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "The glow from the lava lake of the Nyiragongo volcano can clearly be seen at night",
+   "credit": "Cai Tjeenk Willink, CC BY-SA 3.0",
+   "file": "photos/mount_nyiragongo/p0.jpg"
+  },
+  {
+   "name": "File:Lava Lake Nyiragongo Volcano.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Lava_Lake_Nyiragongo_Volcano.jpg/1920px-Lava_Lake_Nyiragongo_Volcano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Lava Lake of the Nyiragongo Volcano in Virunga National Park in Eastern DRC",
+   "credit": "Cai Tjeenk Willink, CC BY-SA 3.0"
+  },
+  {
+   "name": "File:Lava Lake Nyiragongo 2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Lava_Lake_Nyiragongo_2.jpg/1920px-Lava_Lake_Nyiragongo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Lava Lake of the Nyiragongo Volcano in Virunga National Park in Eastern DRC",
+   "credit": "Cai Tjeenk Willink (Caitjeenk), CC BY-SA 3.0"
+  },
+  {
+   "name": "File:Nyiragongo Lava Lake.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Nyiragongo_Lava_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "Nyriragongo Lava Lake. The Nyiragongo has a continously boiling lava lake easily visible from the edge of the crater, Virunga National Park.",
+   "credit": "Cai Tjeenk Willink, CC BY-SA 3.0"
+  },
+  {
+   "name": "File:Nyiragongo banner.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Nyiragongo_banner.jpg/1920px-Nyiragongo_banner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Lava Lake of the Nyiragongo Volcano in Virunga National Park in Eastern DRC",
+   "credit": "Lava_Lake_Nyiragongo_2.jpg: Cai Tjeenk W, CC BY-SA 3.0"
+  },
+  {
+   "name": "File:An aerial view of the towering volcanic peak of Mt. Nyiragongo.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/An_aerial_view_of_the_towering_volcanic_peak_of_Mt._Nyiragongo.jpg/1920px-An_aerial_view_of_the_towering_volcanic_peak_of_Mt._Nyiragongo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "An aerial view of the towering volcanic peak of Mount Nyiragongo.",
+   "credit": "MONUSCO / Neil Wetmore, CC BY-SA 2.0"
+  }
+ ],
+ "lat": -1.521,
+ "lon": 29.2485,
+ "shape": null,
+ "scale": null,
+ "next": null,
+ "v2": true
+}
