@@ -756,9 +756,11 @@
  {
   "slug": "ijen",
   "title": "Ijen",
-  "lat": -8.06277778,
-  "lon": 114.26194444,
-  "status": "todo"
+  "lat": -8.0579,
+  "lon": 114.2431,
+  "status": "done",
+  "located": true,
+  "no": 52
  },
  {
   "slug": "sakurajima",

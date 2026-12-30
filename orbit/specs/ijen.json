@@ -1,0 +1,147 @@
+{
+ "title": "Ijen",
+ "coords": "8.0579 S, 114.2431 E",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "music": "cine_616.mp3",
+ "start": {
+  "lat": -8.0579,
+  "lon": 114.2431
+ },
+ "source": "https://en.wikipedia.org/wiki/Ijen",
+ "feature_km": 20.0,
+ "hook": "20 KM CALDERA",
+ "series_no": 52,
+ "v2": true,
+ "outro": "loop",
+ "tail": 1.4,
+ "fly0": 1.3,
+ "description": "This turquoise lake sits within a twenty kilometre wide caldera. Ijen volcano in East Java, Indonesia, hosts intense sulfur mining and the world’s largest blue‑fire field. Imagery: Esri, Maxar, Earthstar Geographics. Photo: Aditya Suseno (CC0), Wikimedia Commons. Source: Wikipedia.",
+ "hashtags": [
+  "#ijen",
+  "#indonesia",
+  "#volcano",
+  "#sulfurmining",
+  "#bluefire",
+  "#satellite",
+  "#earthfromspace"
+ ],
+ "beats": [
+  {
+   "text": "This turquoise lake sits within a twenty kilometre wide caldera.",
+   "cam": {
+    "lat": -8.0579,
+    "lon": 114.2431,
+    "z": 11.71
+   },
+   "rings": {
+    "lat": -8.0579,
+    "lon": 114.2431,
+    "km": [
+     12.0
+    ],
+    "on": "lake"
+   }
+  },
+  {
+   "text": "It is Ijen, and miners haul ninety kilogram sulfur baskets daily.",
+   "cam": {
+    "lat": -8.0579,
+    "lon": 114.23584,
+    "z": 12.51
+   },
+   "react": {
+    "expr": "surprised",
+    "on": "ninety",
+    "dur": 1.3
+   },
+   "photo": {
+    "file": "photos/ijen/p2.jpg",
+    "label": "ACID LAKE",
+    "credit": "Aditya Suseno, CC0",
+    "on": "Ijen",
+    "dur": 2.4
+   }
+  },
+  {
+   "text": "The surrounding caldera spans twenty kilometres across.",
+   "cam": {
+    "lat": -8.06171,
+    "lon": 114.23925,
+    "z": 12.31
+   },
+   "ruler": {
+    "lat": -8.0579,
+    "lon": 114.2431,
+    "km": 20.0,
+    "label": "20 KM",
+    "on": "twenty"
+   }
+  },
+  {
+   "text": "The lake is two hundred metres deep, steaming sulfur gas above.",
+   "cam": {
+    "lat": -8.02585,
+    "lon": 114.21073,
+    "z": 13.91
+   },
+   "fx": [
+    {
+     "kind": "depth",
+     "on": "the"
+    }
+   ]
+  },
+  {
+   "text": "Miners extract fourteen tons of sulfur each day.",
+   "cam": {
+    "lat": -8.07734,
+    "lon": 114.26274,
+    "z": 13.11
+   },
+   "stamp": {
+    "label": "14 TONS",
+    "on": "fourteen"
+   }
+  },
+  {
+   "text": "Blue flames rise up to five metres, burning at six hundred degrees.",
+   "cam": {
+    "lat": -8.00948,
+    "lon": 114.2431,
+    "z": 12.71
+   },
+   "stamp": {
+    "label": "5 METRES",
+    "on": "five"
+   }
+  },
+  {
+   "text": "The eerie blue fire is sulfuric gas igniting as it escapes the crater.",
+   "cam": {
+    "lat": -8.0579,
+    "lon": 114.2431,
+    "z": 12.11
+   },
+   "moves": [
+    {
+     "lat": -8.0579,
+     "lon": 114.2431,
+     "z": 11.11,
+     "on": "igniting",
+     "dur": 1.5
+    }
+   ],
+   "highlight": {
+    "on": "blue"
+   }
+  }
+ ],
+ "shape": null,
+ "open": "auto",
+ "hook2": {
+  "label": "90 KILOGRAM SULFUR",
+  "beat": 1,
+  "on": "ninety"
+ }
+}

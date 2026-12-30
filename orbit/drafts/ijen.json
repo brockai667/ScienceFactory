@@ -1,0 +1,149 @@
+{
+ "draft": {
+  "title": "Ijen Volcano",
+  "feature_km": 20,
+  "hooks": [
+   {
+    "text": "This crater lake glows blue and its acid level is below three.",
+    "title": "BLUE ACID LAKE"
+   },
+   {
+    "text": "This turquoise lake sits within a twenty kilometre wide caldera.",
+    "title": "TWENTY KM CALDERA"
+   },
+   {
+    "text": "This sulfur basket weighs up to ninety kilograms, carried by miners from the crater.",
+    "title": "NINETY KG BASKET"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This turquoise lake sits within a twenty kilometre wide caldera.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It is Ijen, and miners haul ninety kilogram sulfur baskets daily.",
+    "overlay": null,
+    "react": {
+     "expr": "surprised",
+     "on": "ninety"
+    },
+    "photo": {
+     "index": 2,
+     "label": "Acid Lake",
+     "on": "Ijen"
+    }
+   },
+   {
+    "text": "The surrounding caldera spans twenty kilometres across.",
+    "overlay": {
+     "type": "ruler",
+     "on": "twenty",
+     "label": "20 KM"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The lake is two hundred metres deep, steaming sulfur gas above.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Miners extract fourteen tons of sulfur each day.",
+    "overlay": {
+     "type": "stamp",
+     "on": "fourteen",
+     "label": "14 TONS"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Blue flames rise up to five metres, burning at six hundred degrees.",
+    "overlay": {
+     "type": "stamp",
+     "on": "five",
+     "label": "5 METRES"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The eerie blue fire is sulfuric gas igniting as it escapes the crater.",
+    "overlay": {
+     "type": "highlight",
+     "on": "blue"
+    },
+    "react": null,
+    "photo": null
+   }
+  ],
+  "hook2": {
+   "title": "90 KILOGRAM SULFUR",
+   "on": "ninety"
+  },
+  "question": [
+   "WOULD YOU",
+   "ENTER THIS?"
+  ],
+  "description": "This crater lake glows blue and its acid level is below three. Ijen volcano in East Java, Indonesia, hosts intense sulfur mining and the world’s largest blue‑fire field.",
+  "hashtags": [
+   "#Ijen",
+   "#Indonesia",
+   "#Volcano",
+   "#SulfurMining",
+   "#BlueFire"
+  ],
+  "hook_title": "TWENTY KM CALDERA",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:DSC000260 Kawah Ijen crater View from caldeira (6226528740).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/DSC000260_Kawah_Ijen_crater_View_from_caldeira_%286226528740%29.jpg/1920px-DSC000260_Kawah_Ijen_crater_View_from_caldeira_%286226528740%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Sulfarate , sulfur oxyd, is carried by the local people from long time ago in the real bad condition, The way from the lower area in the crater and the caldeira",
+   "credit": "DANIEL JULIE from Paris, France, CC BY 2.0"
+  },
+  {
+   "name": "File:Kawah Ijen Sulphur Miners.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Kawah_Ijen_Sulphur_Miners.jpg/1920px-Kawah_Ijen_Sulphur_Miners.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Kawah Ijen Sulphur Miners",
+   "credit": "Aditya Suseno, CC0"
+  },
+  {
+   "name": "File:Kawah Ijen Acid Lake.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Kawah_Ijen_Acid_Lake.jpg/1920px-Kawah_Ijen_Acid_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Kawah Ijen Acid Lake",
+   "credit": "Aditya Suseno, CC0",
+   "file": "photos/ijen/p2.jpg"
+  },
+  {
+   "name": "File:Kawah Ijen 2015-10-17.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Kawah_Ijen_2015-10-17.jpg/1920px-Kawah_Ijen_2015-10-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Kawah Ijen 2015-10-17",
+   "credit": "Aditya Suseno, CC0"
+  },
+  {
+   "name": "File:Tamansari, Licin, Banyuwangi Regency, East Java, Indonesia - panoramio.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Tamansari%2C_Licin%2C_Banyuwangi_Regency%2C_East_Java%2C_Indonesia_-_panoramio.jpg/1920px-Tamansari%2C_Licin%2C_Banyuwangi_Regency%2C_East_Java%2C_Indonesia_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Tamansari, Licin, Banyuwangi Regency, East Java, Indonesia",
+   "credit": "sang anggarajasa fat…, CC BY 3.0"
+  },
+  {
+   "name": "File:Merapi Banyuwangi East Java - panoramio.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Merapi_Banyuwangi_East_Java_-_panoramio.jpg/1920px-Merapi_Banyuwangi_East_Java_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Merapi Banyuwangi East Java",
+   "credit": "sang anggarajasa fat…, CC BY 3.0"
+  }
+ ],
+ "lat": -8.0579,
+ "lon": 114.2431,
+ "shape": null,
+ "scale": null,
+ "next": null,
+ "v2": true
+}
