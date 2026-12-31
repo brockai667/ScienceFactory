@@ -1,0 +1,148 @@
+{
+ "draft": {
+  "title": "Sakurajima: Island to Peninsula",
+  "feature_km": 8,
+  "hooks": [
+   {
+    "text": "This peninsula was once an island and now has a few thousand residents.",
+    "title": "THOUSANDS LIVE"
+   },
+   {
+    "text": "These volcanic peaks rise from a sea of ash that drifts across Kagoshima daily.",
+    "title": "ASH CLOUD"
+   },
+   {
+    "text": "This landform was forged by an eruption that reshaped the coastline in a single year.",
+    "title": "ONE YEAR CHANGE"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This peninsula was once an island and now has a few thousand residents.",
+    "overlay": {
+     "type": "rings",
+     "on": "peninsula"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "In twenty sixteen experts warned a major eruption could occur within thirty years.",
+    "overlay": null,
+    "react": null,
+    "photo": {
+     "index": 1,
+     "label": "VIEW",
+     "on": "experts"
+    }
+   },
+   {
+    "text": "The volcanic surface covers about seventy seven square kilometres.",
+    "overlay": {
+     "type": "stamp",
+     "on": "seventy",
+     "label": "77 SQUARE KILOMETRES"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Kita-dake rises to one thousand one hundred seventeen metres above sea level.",
+    "overlay": {
+     "type": "highlight",
+     "on": "Kita-dake"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The nineteen fourteen blast filled the strait, turning the island into a peninsula.",
+    "overlay": {
+     "type": "stamp",
+     "on": "nineteen",
+     "label": "1914 ERUPTION"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Fertile ash soil yields giant basketball sized radishes grown by locals.",
+    "overlay": null,
+    "react": {
+     "expr": "surprised",
+     "on": "giant"
+    },
+    "photo": null
+   },
+   {
+    "text": "Thus the eruption permanently turned this island into a peninsula.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "hook2": {
+   "title": "2016 WARNING",
+   "on": "experts"
+  },
+  "question": [
+   "WOULD YOU",
+   "LIVE HERE?"
+  ],
+  "description": "This peninsula was once an island and now has a few thousand residents. Sakurajima, a volcanic peninsula in Kagoshima Prefecture, Japan, erupts ash daily.",
+  "hashtags": [
+   "#Sakurajima",
+   "#Japan",
+   "#Volcano",
+   "#Peninsula",
+   "#Geology"
+  ],
+  "hook_title": "THOUSANDS LIVE",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Sakurajima55.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Sakurajima55.jpg/1920px-Sakurajima55.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Sakurajima Kagoshima-ken, Japan.",
+   "credit": "TANAKA Juuyoh (talk), CC BY 3.0"
+  },
+  {
+   "name": "File:Sakurajima view.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Sakurajima_view.jpg/1920px-Sakurajima_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Sakurajima view",
+   "credit": "NMaia, CC BY-SA 4.0",
+   "file": "photos/sakurajima/p1.jpg"
+  },
+  {
+   "name": "File:Sakurajima from Yu no Hira.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Sakurajima_from_Yu_no_Hira.jpg/1920px-Sakurajima_from_Yu_no_Hira.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Sakurajima from Yu no Hira",
+   "credit": "NMaia, CC BY-SA 4.0"
+  },
+  {
+   "name": "File:Sakurajima seen from a Cessna plane.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Sakurajima_seen_from_a_Cessna_plane.jpg/1920px-Sakurajima_seen_from_a_Cessna_plane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "セスナ機から見た桜島",
+   "credit": "ブルーノ・プラス, CC BY-SA 4.0"
+  },
+  {
+   "name": "File:Sakurajima-2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Sakurajima-2.jpg/1920px-Sakurajima-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Sakurajima",
+   "credit": "Drivephotographer, CC0"
+  },
+  {
+   "name": "File:2025-03-01 Sakurajima and Sakura.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/2025-03-01_Sakurajima_and_Sakura.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "A kawazu-zakura tree blooming in the foreground, with Sakurajima behind.",
+   "credit": "The Modern Polymath, CC BY-SA 4.0"
+  }
+ ],
+ "lat": 31.5806,
+ "lon": 130.658,
+ "shape": null,
+ "scale": null,
+ "next": null,
+ "v2": true
+}

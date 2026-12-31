@@ -562,5 +562,17 @@
   "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_ijen.mp4",
   "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_ijen_tiktok.mp4",
   "yt_id": "P4x3XaMZvV8"
+ },
+ "sakurajima": {
+  "no": 53,
+  "services": [
+   "tiktok",
+   "youtube",
+   "instagram"
+  ],
+  "due": "2027-01-02T09:00:00.000Z",
+  "video": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_sakurajima.mp4",
+  "tiktok": "https://github.com/brockai667/ScienceFactory/releases/download/orbit/orbit_sakurajima_tiktok.mp4",
+  "yt_id": "11_CCfLHI40"
  }
 }

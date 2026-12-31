@@ -765,9 +765,11 @@
  {
   "slug": "sakurajima",
   "title": "Sakurajima",
-  "lat": 31.58055556,
-  "lon": 130.65805556,
-  "status": "todo"
+  "lat": 31.5806,
+  "lon": 130.658,
+  "status": "done",
+  "located": true,
+  "no": 53
  },
  {
   "slug": "anak_krakatoa",
