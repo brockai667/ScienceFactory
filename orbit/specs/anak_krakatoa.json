@@ -1,0 +1,145 @@
+{
+ "title": "Anak Krakatoa",
+ "coords": "6.1029 S, 105.4222 E",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "music": "cine_616.mp3",
+ "start": {
+  "lat": -6.1029,
+  "lon": 105.4222
+ },
+ "source": "https://en.wikipedia.org/wiki/Anak_Krakatoa",
+ "feature_km": 0.1,
+ "hook": "RAISED 1927",
+ "series_no": 54,
+ "v2": true,
+ "outro": "loop",
+ "tail": 1.4,
+ "fly0": 1.3,
+ "description": "This volcanic island rose from the sea in nineteen twenty seven. Anak Krakatoa lies in Indonesia’s Sunda Strait. Imagery: Esri, Maxar, Earthstar Geographics. Photo: Jesse Allen and Robert Simmon, Wikimedia Commons. Source: Wikipedia.",
+ "hashtags": [
+  "#anakkrakatoa",
+  "#indonesia",
+  "#volcano",
+  "#sundastrait",
+  "#eruption",
+  "#satellite",
+  "#earthfromspace"
+ ],
+ "beats": [
+  {
+   "text": "This volcanic island rose from the sea in nineteen twenty seven.",
+   "cam": {
+    "lat": -6.1029,
+    "lon": 105.4222,
+    "z": 17.5
+   },
+   "rings": {
+    "lat": -6.1029,
+    "lon": 105.4222,
+    "km": [
+     0.06
+    ],
+    "on": "island"
+   }
+  },
+  {
+   "text": "An eruption on twenty second December twenty eighteen caused a deadly tsunami.",
+   "cam": {
+    "lat": -6.10287,
+    "lon": 105.42217,
+    "z": 18.3
+   },
+   "react": {
+    "expr": "surprised",
+    "on": "deadly",
+    "dur": 1.3
+   },
+   "photo": {
+    "file": "photos/anak_krakatoa/p1.jpg",
+    "label": "ASH PLUME",
+    "credit": "Jesse Allen and Robert Simmon",
+    "on": "eruption",
+    "dur": 2.4
+   }
+  },
+  {
+   "text": "The island reached three hundred thirty eight meters before collapsing.",
+   "cam": {
+    "lat": -6.10311,
+    "lon": 105.4222,
+    "z": 19.0
+   },
+   "stamp": {
+    "label": "338 METERS",
+    "on": "three"
+   }
+  },
+  {
+   "text": "It lies in the Sunda Strait between Java and Sumatra.",
+   "cam": {
+    "lat": -6.10298,
+    "lon": 105.42228,
+    "z": 18.9
+   },
+   "fx": [
+    {
+     "kind": "scan",
+     "on": null,
+     "fallback": true
+    }
+   ]
+  },
+  {
+   "text": "Scientists keep a three kilometre safety zone around the cone.",
+   "cam": {
+    "lat": -6.10274,
+    "lon": 105.42236,
+    "z": 19.0
+   },
+   "stamp": {
+    "label": "3 KILOMETRE SAFETY",
+    "on": "three"
+   }
+  },
+  {
+   "text": "The cone is made of andesite, dacite and basalt.",
+   "cam": {
+    "lat": -6.10307,
+    "lon": 105.42203,
+    "z": 18.5
+   },
+   "fx": [
+    {
+     "kind": "pulse",
+     "on": null,
+     "fallback": true
+    }
+   ]
+  },
+  {
+   "text": "It is the reborn child of the eighteen eighty-three Krakatoa blast.",
+   "cam": {
+    "lat": -6.1029,
+    "lon": 105.4222,
+    "z": 17.9
+   },
+   "moves": [
+    {
+     "lat": -6.1029,
+     "lon": 105.4222,
+     "z": 16.9,
+     "on": "eighty-three",
+     "dur": 1.5
+    }
+   ]
+  }
+ ],
+ "shape": null,
+ "open": "auto",
+ "hook2": {
+  "label": "DEADLY 2018 TSUNAMI",
+  "beat": 1,
+  "on": "eruption"
+ }
+}

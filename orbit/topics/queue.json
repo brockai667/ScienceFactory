@@ -774,9 +774,11 @@
  {
   "slug": "anak_krakatoa",
   "title": "Anak Krakatoa",
-  "lat": -6.102,
-  "lon": 105.423,
-  "status": "todo"
+  "lat": -6.1029,
+  "lon": 105.4222,
+  "status": "done",
+  "located": true,
+  "no": 54
  },
  {
   "slug": "hunga_tonga_hunga_ha_apai",

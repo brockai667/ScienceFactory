@@ -1,0 +1,145 @@
+{
+ "draft": {
+  "title": "ANAK KRAKATAU",
+  "feature_km": 0.1,
+  "hooks": [
+   {
+    "text": "This volcanic island rose from the sea in nineteen twenty seven.",
+    "title": "RAISED 1927"
+   },
+   {
+    "text": "This island erupted continuously for decades, sending ash clouds across Java.",
+    "title": "DECADES OF ASH"
+   },
+   {
+    "text": "This volcanic peak survived a massive sector collapse in twenty eighteen.",
+    "title": "SURVIVED 2018"
+   }
+  ],
+  "beats": [
+   {
+    "text": "This volcanic island rose from the sea in nineteen twenty seven.",
+    "overlay": {
+     "type": "rings",
+     "on": "island"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "An eruption on twenty second December twenty eighteen caused a deadly tsunami.",
+    "overlay": null,
+    "react": {
+     "expr": "surprised",
+     "on": "deadly"
+    },
+    "photo": {
+     "index": 1,
+     "label": "ASH PLUME",
+     "on": "eruption"
+    }
+   },
+   {
+    "text": "The island reached three hundred thirty eight meters before collapsing.",
+    "overlay": {
+     "type": "stamp",
+     "on": "three",
+     "label": "338 METERS"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It lies in the Sunda Strait between Java and Sumatra.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "Scientists keep a three kilometre safety zone around the cone.",
+    "overlay": {
+     "type": "stamp",
+     "on": "three",
+     "label": "3 KILOMETRE SAFETY"
+    },
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "The cone is made of andesite, dacite and basalt.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   },
+   {
+    "text": "It is the reborn child of the eighteen eighty-three Krakatoa blast.",
+    "overlay": null,
+    "react": null,
+    "photo": null
+   }
+  ],
+  "hook2": {
+   "title": "DEADLY 2018 TSUNAMI",
+   "on": "eruption"
+  },
+  "question": [
+   "WOULD YOU",
+   "STAND HERE?"
+  ],
+  "description": "This volcanic island rose from the sea in nineteen twenty seven. Anak Krakatoa lies in Indonesia’s Sunda Strait.",
+  "hashtags": [
+   "#AnakKrakatoa",
+   "#Indonesia",
+   "#Volcano",
+   "#SundaStrait",
+   "#Eruption"
+  ],
+  "hook_title": "RAISED 1927",
+  "v2": true
+ },
+ "photos": [
+  {
+   "name": "File:Krakatoa NasaWorldWind 2000.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Krakatoa_NasaWorldWind_2000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "Krakatoa archipelago, viewed from space. The photograph was taken between 1999 and 2003, probably in 2001, because there was an eruption in from july to septemb",
+   "credit": "Sémhur"
+  },
+  {
+   "name": "File:Krakatau ali 2010321 lrg.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Krakatau_ali_2010321_lrg.jpg/1920px-Krakatau_ali_2010321_lrg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Satellite image of Krakatoa Volcano in Indonesia. Plumes of volcanic ash. 17 November, 2010.",
+   "credit": "Jesse Allen and Robert Simmon",
+   "file": "photos/anak_krakatoa/p1.jpg"
+  },
+  {
+   "name": "File:Anak Krakatau, janauary 2016.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Anak_Krakatau%2C_janauary_2016.jpg/1920px-Anak_Krakatau%2C_janauary_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Anak Krakatau, janauary 2016",
+   "credit": "Tyke, CC BY-SA 4.0"
+  },
+  {
+   "name": "File:Anak Krakatau, Indonesia 2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Anak_Krakatau%2C_Indonesia_2.jpg/1920px-Anak_Krakatau%2C_Indonesia_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "Contains modified Copernicus Sentinel data [2019], processed by Sentinel Hub Anak Krakatau, Indonesia",
+   "credit": "SentinelHub, CC BY 2.0"
+  },
+  {
+   "name": "File:2019-04-23, Sentinel-2B L1C (40711566883).jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/2019-04-23%2C_Sentinel-2B_L1C_%2840711566883%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "desc": "Today, 2018-04-23, #Sentinel2 has acquired another spectacular view of #AnakKrakatau #volcano 1/2",
+   "credit": "Annamaria Luongo, CC BY 2.0"
+  },
+  {
+   "name": "File:ISS031-E-122708 - View of Earth.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/ISS031-E-122708_-_View_of_Earth.jpg/1920px-ISS031-E-122708_-_View_of_Earth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "desc": "View of Earth taken during ISS Expedition 31.",
+   "credit": "Earth Science and Remote Sensing Unit, L"
+  }
+ ],
+ "lat": -6.1029,
+ "lon": 105.4222,
+ "shape": null,
+ "scale": null,
+ "next": null,
+ "v2": true
+}
